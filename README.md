@@ -59,5 +59,6 @@ python3 tests/test_roundtrip.py && python3 tests/test_conversion.py && python3 t
 
 ## Licencja
 
-Do decyzji właściciela (propozycja: dane CC BY 4.0, narzędzia MIT). `engine/openvta_rdzen.py` to wyciąg
+Dane (`vocabulary/`, `mappings/`, `overlays/`, `teams/`, `sources/`): **CC BY 4.0** — [LICENSE-DATA.md](LICENSE-DATA.md).
+Narzędzia (`tools/`, `tests/`, `engine/`): **MIT** — [LICENSE](LICENSE). `engine/openvta_rdzen.py` to wyciąg
 z konwertera OpenVTA 1.3.

@@ -10,6 +10,7 @@
 - Tablica konwersji zespołu (`tools/conversion_table.py`) i pilotaż na słowniku v1.7 (`teams/ekolabynet_v1_7/`).
 - Kolumny `core_link` i `contexts` w wpisach (zarezerwowane); zasady: zespół zachowuje nawyki, korzysta z integracji,
   rdzeń korzysta z dopływu; zatwierdzanie elastyczne.
+- Licencje: dane CC BY 4.0 (`LICENSE-DATA.md`), narzędzia MIT (`LICENSE`).
 
 ## 0.1.0 — 2026-12-08
 
