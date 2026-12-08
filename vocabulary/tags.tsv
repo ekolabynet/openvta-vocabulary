@@ -1,42 +1,42 @@
-# Pojęcia rdzenia = znaczniki profilu zał. 5 (konwerter 1.3). Etykiety robocze [R]; definicje do uzupełnienia.
-tag	zone	causal_role	label_pl	zal5_rule	status	definition_pl
-x_prace_ziemne_pct	S	stressor_input	prace ziemne w strefie korzeniowej	progi	accepted	
-x_nasyp_m	S	stressor_input	nasyp, zasypanie podstawy	stala	accepted	
-x_nabiegi_uszk	S	structural_mediator	uszkodzenie nabiegów korzeniowych	stala	accepted	
-x_nabiegi_pct	S	structural_mediator	przerwanie nabiegów albo korzeni	progi	accepted	
-x_nabiegi_wydatne	S	endogenous_response	wydatne nabiegi korzeniowe	falszywy	accepted	
-x_nekroza_pct	P	structural_mediator	martwica kory	progi	accepted	
-x_ubytek_pow	P	structural_mediator	ubytek powierzchniowy	wg_przyczyny	accepted	
-x_rozklad_pct	P	structural_mediator	rozkład drewna (próchnienie)	progi	accepted	
-x_rozklad_podejrzenie	W	structural_mediator	podejrzenie ubytku wewnętrznego	brak_grupy	accepted	
-x_barani_rogi	P	endogenous_response	tkanka przyranna (barani róg)	modyfikator	accepted	
-x_ubytek_rynnowy	P	structural_mediator	ubytek szczelinowy albo rynnowy	jak	accepted	
-x_pekniecie_pien	P	structural_mediator	pęknięcie pnia	pekniecie	accepted	
-x_butelkowatosc	P	endogenous_response	zgrubienie butelkowate albo beczkowate	stala	accepted	
-x_dzieciol	P	stressor_input	rozkucie przez dzięcioła	stala	accepted	
-x_rozwidlenie	P	structural_mediator	rozwidlenie (wada budowy)	rozwidlenie	accepted	
-x_wyciek	B	structural_mediator	wyciek, wysięk	brak_grupy	accepted	
-x_grzyb	B	stressor_input	owocniki grzybów	grzyb	accepted	
-x_susz_galeziowy	K	vitality_state	posusz gałęziowy	susz	accepted	
-x_susz_konarowy	K	vitality_state	posusz konarowy	susz	accepted	
-x_ciecia	K	management	rany po cięciach	zarastanie	accepted	
-x_pekniecie_galaz	K	structural_mediator	pęknięcie gałęzi	stala	accepted	
-x_pekniecie_konar	K	structural_mediator	pęknięcie konaru	stala	accepted	
-x_rozklad_korona	K	structural_mediator	ubytek wgłębny w koronie	stala	accepted	
-x_zagrozenie_zlamaniem	W	management	zagrożenie złamaniem albo wywrotem	falszywy	accepted	
-x_ostaniec	W	management	ostaniec, ogłowienie	flaga	accepted	
-x_gniazdo	B	stressor_input	gniazdo	flaga	accepted	
-x_gniazdowate_rozgal	K	endogenous_response	gniazdowate rozgałęzienia	falszywy	accepted	
-x_budka	B	management	budka lęgowa	flaga	accepted	
-x_dziupla	P	structural_mediator	dziupla	flaga	accepted	
-x_wiazanie	W	management	wiązanie, odciąg	flaga	accepted	
-x_cialo_obce	P	stressor_input	wrośnięte ciało obce	poza_zal5	accepted	
-x_pochylenie	P	endogenous_response	pochylenie	poza_zal5	accepted	
-x_defoliacja	K	vitality_state	korona luźna albo ażurowa	poza_zal5	accepted	
-x_jemiola	B	stressor_input	jemioła	poza_zal5	accepted	
-x_martwe	K	vitality_state	drzewo martwe	stala	accepted	
-x_wskazanie	W	management	wskazanie, zalecenie	wskazanie	accepted	
-x_zabieg_historia	K	management	wcześniejsze zabiegi (podkrzesanie, redukcja)	informacja	accepted	
-x_galaz_zawieszona	K	structural_mediator	gałąź zawieszona	poza_zal5	accepted	
-x_wywrot	S	status	wywrot	poza_zal5	accepted	
-x_mlode	W	status	młode drzewo	flaga	accepted	
+# Pojęcia rdzenia = znaczniki profilu zał. 5 (konwerter 1.3). letter_v1: reguły liter v1 (etap 2); vm_axis: oś OpenVTAgramu. Etykiety robocze [R]; definicje do uzupełnienia.
+tag	zone	causal_role	letter_v1	vm_axis	label_pl	zal5_rule	status	definition_pl
+x_prace_ziemne_pct	S	stressor_input			prace ziemne w strefie korzeniowej	progi	accepted	
+x_nasyp_m	S	stressor_input			nasyp, zasypanie podstawy	stala	accepted	
+x_nabiegi_uszk	S	structural_mediator	I	M	uszkodzenie nabiegów korzeniowych	stala	accepted	
+x_nabiegi_pct	S	structural_mediator	I	M	przerwanie nabiegów albo korzeni	progi	accepted	
+x_nabiegi_wydatne	S	endogenous_response			wydatne nabiegi korzeniowe	falszywy	accepted	
+x_nekroza_pct	P	structural_mediator			martwica kory	progi	accepted	
+x_ubytek_pow	P	structural_mediator			ubytek powierzchniowy	wg_przyczyny	accepted	
+x_rozklad_pct	P	structural_mediator	I	M	rozkład drewna (próchnienie)	progi	accepted	
+x_rozklad_podejrzenie	W	structural_mediator	I	M	podejrzenie ubytku wewnętrznego	brak_grupy	accepted	
+x_barani_rogi	P	endogenous_response			tkanka przyranna (barani róg)	modyfikator	accepted	
+x_ubytek_rynnowy	P	structural_mediator			ubytek szczelinowy albo rynnowy	jak	accepted	
+x_pekniecie_pien	P	structural_mediator	I	M	pęknięcie pnia	pekniecie	accepted	
+x_butelkowatosc	P	endogenous_response			zgrubienie butelkowate albo beczkowate	stala	accepted	
+x_dzieciol	P	stressor_input			rozkucie przez dzięcioła	stala	accepted	
+x_rozwidlenie	P	structural_mediator	H	M	rozwidlenie (wada budowy)	rozwidlenie	accepted	
+x_wyciek	B	structural_mediator			wyciek, wysięk	brak_grupy	accepted	
+x_grzyb	B	stressor_input	I	M	owocniki grzybów	grzyb	accepted	
+x_susz_galeziowy	K	vitality_state	F	V	posusz gałęziowy	susz	accepted	
+x_susz_konarowy	K	vitality_state	G	V	posusz konarowy	susz	accepted	
+x_ciecia	K	management			rany po cięciach	zarastanie	accepted	
+x_pekniecie_galaz	K	structural_mediator	I	M	pęknięcie gałęzi	stala	accepted	
+x_pekniecie_konar	K	structural_mediator	I	M	pęknięcie konaru	stala	accepted	
+x_rozklad_korona	K	structural_mediator	I	M	ubytek wgłębny w koronie	stala	accepted	
+x_zagrozenie_zlamaniem	W	management	H	M	zagrożenie złamaniem albo wywrotem	falszywy	accepted	
+x_ostaniec	W	management			ostaniec, ogłowienie	flaga	accepted	
+x_gniazdo	B	stressor_input			gniazdo	flaga	accepted	
+x_gniazdowate_rozgal	K	endogenous_response			gniazdowate rozgałęzienia	falszywy	accepted	
+x_budka	B	management			budka lęgowa	flaga	accepted	
+x_dziupla	P	structural_mediator			dziupla	flaga	accepted	
+x_wiazanie	W	management			wiązanie, odciąg	flaga	accepted	
+x_cialo_obce	P	stressor_input			wrośnięte ciało obce	poza_zal5	accepted	
+x_pochylenie	P	endogenous_response	H	M	pochylenie	poza_zal5	accepted	
+x_defoliacja	K	vitality_state	E	V	korona luźna albo ażurowa	poza_zal5	accepted	
+x_jemiola	B	stressor_input	D	M	jemioła	poza_zal5	accepted	
+x_martwe	K	vitality_state	J	V	drzewo martwe	stala	accepted	
+x_wskazanie	W	management			wskazanie, zalecenie	wskazanie	accepted	
+x_zabieg_historia	K	management			wcześniejsze zabiegi (podkrzesanie, redukcja)	informacja	accepted	
+x_galaz_zawieszona	K	structural_mediator			gałąź zawieszona	poza_zal5	accepted	
+x_wywrot	S	status			wywrot	poza_zal5	accepted	
+x_mlode	W	status			młode drzewo	flaga	accepted	

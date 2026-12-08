@@ -1,0 +1,289 @@
+# Brzmienia zespołu „ekolabynet_v1_7” bez pojęcia OpenVTA i bez taksonu — do oceny znaczenia.
+cand_id	class	shortcut	text	engine_tags	organ	match_entry	match_text	uses	operators	origin	shortcut_clash	nearest	gbif	decision	decision_note
+c0003	opisowe	pop	20% obwodu pnia		pień	e0003	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0164	opisowe	zzw	Zarząd Zieleni Warszawy			e0164	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0166	opisowe	brl	bardzo rozległy			e0166	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0167	opisowe	bw	bardzo wysokie			e0167	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0168	opisowe	co	cokół ogrodzenia			e0168	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0173	opisowe	doz	do zachowania			e0173	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0174	opisowe	dkd	• drzewo o kruchym drewnie			e0174	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0175	opisowe	ds	drzewo sąsiednie			e0175	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0176	opisowe	fi	fizjologiczny			e0176	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0177	opisowe	fb	fundament budynku			e0177	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0178	opisowe	fu	fundament urządzeń			e0178	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0179	opisowe	iod	i odgięty do 15°N od wysokości 2m			e0179	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0180	opisowe	iop	i odgięty do pionu od wysokości 2m			e0180	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0181	opisowe	iood	i odgięty ostro do 15°N od wysokości 2m			e0181	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0182	opisowe	kpw	• karpa po wyciętym drzewie			e0182	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0183	opisowe	ka	• korona asymetryczna		korona	e0183	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0186	opisowe	kda	• korona dołem asymetryczna		korona	e0186	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0188	opisowe	kg	• korona gęsta		korona	e0188	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0189	opisowe	kj	• korona jednostronna		korona	e0189	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0191	opisowe	kn	• korona nieregularna		korona	e0191	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0192	opisowe	kng	• korona nieregularna, • gęsta,		korona	e0192	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0194	opisowe	kow	• korona osadzona wysoko		korona	e0194	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0195	opisowe	kr	• korona regularna		korona	e0195	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0196	opisowe	krg	• korona regularna, • gęsta,		korona	e0196	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0198	opisowe	ksa	• korona silnie asymetryczna		korona	e0198	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0199	opisowe	kk	• korona skondensowana		korona	e0199	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0200	opisowe	ksp	• korona spłaszczona w osi N-S		korona	e0200	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0201	opisowe	ks	• korona szczątkowa		korona	e0201	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0203	opisowe	li	liczny			e0203	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0205	opisowe	mb	materiały budowlane			e0205	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0206	opisowe	mc	mur ceglany			e0206	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0207	opisowe	m	• męski			e0207	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0208	opisowe	n	na pniu nr		pień	e0208	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0210	opisowe	nw	na wysokości			e0210	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0211	opisowe	nw	na wysokości 1m			e0211	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0212	opisowe	na	nawierzchnię asfaltową			e0212	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0213	opisowe	nb	nawierzchnię betonową			e0213	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0214	opisowe	nt	nawierzchnię tłuczniową			e0214	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0215	opisowe	nkb	nawierzchnię z kostki betonowej			e0215	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0216	opisowe	npb	nawierzchnię z płyt betonowych			e0216	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0218	opisowe	nz	nawierzchnię żwirową			e0218	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0219	opisowe	nli	nieliczne			e0219	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0220	opisowe	op	odpady pobudowlane			e0220	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0221	opisowe	ops	oszacowane na podstawie średnicy		podstawa	e0221	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0222	opisowe	p	pień		pień	e0222	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0225	opisowe	ple	pod linią energetyczną			e0225	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0226	opisowe	pow	powierzchniowy			e0226	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0227	opisowe	pgds	przygnieciony przez drzewo sąsiednie			e0227	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0230	opisowe	rnsw	• rośnie na stoku zbiornika wodnego 1m nad poziomem lustra wody			e0230	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0231	opisowe	si	silnie			e0231	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0232	opisowe	siy	silny			e0232	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0233	opisowe	smb	składowanie materiałów budowlanych			e0233	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0234	opisowe	sb	słup betonowy			e0234	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0235	opisowe	twm	tylko w miejscu obserwacji			e0235	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0236	opisowe	tdg	typowe dla gatunku			e0236	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0237	opisowe	u	ubytek			e0237	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0238	opisowe	kz	w kolizji z			e0238	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0239	opisowe	wmk	w miejscu kolizji			e0239	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0240	opisowe	wo	w odziomku		odziomek	e0240	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0241	opisowe	wwa	wielopniowa			e0241	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0242	opisowe	wma	• większość masy korony położona asymetrycznie		korona	e0242	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0243	opisowe	wkl	wklęśnięcia			e0243	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0245	opisowe	wyb	wybrzuszenia			e0245	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0247	opisowe	zmc	z murem ceglanym			e0247	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0249	opisowe	zoro	zadrzewienie ozdobne z runem okrajowym			e0249	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0250	opisowe	zsro	zadrzewienie spontaniczne z runem okrajowym			e0250	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0251	opisowe	zp	zagęszczenie podłoża			e0251	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0253	opisowe	zkro	zwarte zakrzewienie z runem okrajowym na obrzeżach			e0253	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0254	opisowe	snp	średnica najgrubszego pedu 23cm,			e0254	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0255	opisowe	zf	żywopłot formowany			e0255	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0256	opisowe	wiw	wklęśnięcia i wybrzuszenia			e0256	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0257	opisowe	as	• asymetryczna			e0257	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0259	opisowe	ba	bardzo			e0259	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0261	opisowe	dpnb	• bardzo silne deformacje pnia			e0261	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0267	opisowe	cpp	• częściowo porośnięty Humulus lupulus			e0267	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0268	opisowe	cp	• część przewodników		przewodnik	e0268	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0269	opisowe	cpm	• część przewodników martwa		przewodnik	e0269	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0270	opisowe	cpz	• część przewodników zamiera		przewodnik	e0270	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0271	opisowe	cpzow	• część przewodników zamiera od wierzchołka		przewodnik	e0271	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0272	opisowe	dn	• deformacje nawierzchni w odległości do 5m w stronę			e0272	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0273	opisowe	dpn	• deformacje pnia		pień	e0273	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0274	opisowe	dpnww	• deformacje pnia (wklęśnięcia i wybrzuszenia)		pień	e0274	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0275	opisowe	dpnw	• deformacje pnia (wklęśnięcia)		pień	e0275	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0279	opisowe	dpnp	• deformacje podłużne pnia		pień	e0279	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0280	opisowe	dpnpp	• deformacje poprzeczne pnia		pień	e0280	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0281	opisowe	dpw	• deformacje przewodnika		przewodnik	e0281	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0285	opisowe	dni	• drzewo nie istnieje			e0285	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0286	opisowe	dkdb	• drzewo o bardzo kruchym drewnie			e0286	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0287	opisowe	do	• drzewo osłabione			e0287	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0288	opisowe	dppd	• drzewo poza pasem drogowym			e0288	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0290	opisowe	dsc	• drzewo szczególnie cenne,			e0290	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0291	opisowe	du	• drzewo usunięte z korzeniami			e0291	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0293	opisowe	dw	• drzewo wycięte			e0293	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0294	opisowe	dzz	• drzewo zaczyna zamierać			e0294	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0295	opisowe	dz	• drzewo zamiera			e0295	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0296	opisowe	dzmf	• drzewo zrośnięte z dwóch osobnikow (męski i żeński)			e0296	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0297	opisowe	dzfm	• drzewo zrośnięte z dwóch osobnikow (żeński i męski)			e0297	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0298	opisowe	dlp	• drzewostan lokalnie przegęszczony,			e0298	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0302	opisowe	fk	• forma krzewiasta			e0302	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0303	opisowe	fn	• forma naturalna			e0303	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0304	opisowe	fnw	• forma naturalna wielopniowa			e0304	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0305	opisowe	fpin	• forma niskopienna,			e0305	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0308	opisowe	fpiw	• forma pienna wielopniowa,			e0308	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0309	opisowe	fpi	• forma pienna,			e0309	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0310	opisowe	fpw	• forma pienna,			e0310	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0314	opisowe	gd	• grupy drzew			e0314	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0315	opisowe	gk	• grupy krzewów			e0315	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0316	opisowe	jpz	• jeden z przewodników złamany na wysokości 4m		przewodnik	e0316	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0318	opisowe	j	• jednostronna			e0318	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0319	opisowe	js	jednostronne			e0319	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0323	opisowe	kmpn	• kolizje między pniami			e0323	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0324	opisowe	kmp	• kolizje między przewodnikami		przewodnik	e0324	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0325	opisowe	kw	• konar wygoniony na wysokości 5m w stronę		konar	e0325	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0326	opisowe	k	• korona		korona	e0326	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0327	opisowe	kdr	• korona do redukcji		korona	e0327	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0328	opisowe	knw	• korona na wysokości		korona	e0328	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0329	opisowe	kkzb	• korona w kolizji z budynkiem		korona	e0329	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0330	opisowe	kkze	• korona w kolizji z elewacją		korona	e0330	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0331	opisowe	kwo	• korona w odległości 4m od podstawy		korona	e0331	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0332	opisowe	kwy	• korona wychylona do 10N, 8E, 6S, 3W,		korona	e0332	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0333	opisowe	kwy	• korona wychylona do 5N, 5E, 5S, 5W,		korona	e0333	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0335	opisowe	kz2c	• korona złożona z 2 części (3+6m)		korona	e0335	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0337	opisowe	ktoc	• koronę częściowo tworzą odrosty		korona	e0337	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0338	opisowe	kto	• koronę tworzą odrosty		korona	e0338	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0339	opisowe	ktow	• koronę tworzą wieloletnie odrosty		korona	e0339	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0340	opisowe	kp	• korzenie powierzchniowe w promieniu 1.0m		korzenie	e0340	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0341	opisowe	kp	• korzenie powierzchniowe w promieniu 1.0m na NW i W		korzenie	e0341	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0342	opisowe	kd	• korzeń duszący od strony N		korzenie	e0342	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0349	opisowe	lon	• liczne odrosty u podstawy			e0349	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0352	opisowe	lzow	• liczne pędy zamierają od wierzchołka			e0352	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0368	opisowe	msn	• miejsce szczepienia u nasady			e0368	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0369	opisowe	msw	• miejsce szczepieńia na wysokości 1m			e0369	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0371	opisowe	pms	• możliwa pozostałość miejsca szczepienia,			e0371	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0374	opisowe	mno	• młode nasadzenie, opalikowanie		podstawa	e0374	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0375	opisowe	mnou	• młode nasadzenie, opalikowanie uszkodzone		podstawa	e0375	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0378	opisowe	mpz	• młode przyrosty zamierają			e0378	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0381	opisowe	np	• nasadzenia prywatne		podstawa	e0381	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0382	opisowe	no	• naturalny odrost korzeniowy drzewa sąsiedniego,		korzenie	e0382	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0383	opisowe	nss	• nie stanowi skupiska w myśl ustawy o ochronie przyrody,			e0383	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0387	opisowe	nzow	• nieliczne pędy zamierają od wierzchołka			e0387	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0390	opisowe	ng	• nieregularna, • gęsta			e0390	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0393	opisowe	nn	• nowe nasadzenia		podstawa	e0393	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0394	opisowe	nnoz	• nowe nasadzenia, • opalikowanie zdemontowane		podstawa	e0394	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0395	opisowe	nno	• nowe nasadzenia, • opalikowanie, • opasek brak		podstawa	e0395	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0397	opisowe	ooo	• obwody pni oszacowane na podstawie średnicy			e0397	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0398	opisowe	od	• odgięty do 15°N na wysokości 2m			e0398	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0399	opisowe	odp	• odgięty do pionu na wysokości 2m			e0399	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0400	opisowe	oup	• odrosty u podstawy		podstawa	e0400	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0401	opisowe	ozp	• odrosty z pnia		pień	e0401	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0402	opisowe	nko	• odsłonięte nabiegi korzeniowe,		korzenie	e0402	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0403	opisowe	osk	• odsłonięty system korzeniowy		korzenie	e0403	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0404	opisowe	okzb	• odziomek w kolizji z budynkiem		odziomek	e0404	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0405	opisowe	okze	• odziomek w kolizji z elewacją		odziomek	e0405	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0412	opisowe	ow	• osadzona wysoko			e0412	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0414	opisowe	opm	• ostatni pień martwy		pień	e0414	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0421	opisowe	ozb	• otoczenie zakryte przez odpady pobudowlane			e0421	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0425	opisowe	ok	• owocowanie kompensacyjne			e0425	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0426	opisowe	pkzb	• pien w kolizji z budynkiem		pień	e0426	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0427	opisowe	p	• pień		pień	e0427	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0432	opisowe	pkze	• pień w kolizji z elewacją		pień	e0432	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0433	opisowe	ppks	• pień w potencjalnej kolizji ze skrajnią drogową		pień	e0433	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0435	opisowe	plw	• pień łukowato wygięty na wysokości 1m		pień	e0435	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0436	opisowe	plp	• pień łukowato wygięty u podstawy w stronę		pień	e0436	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0440	opisowe	prs	• pnie rozchylają się 15°N+S		pień	e0440	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0441	opisowe	ppr	• pnie rozchylone promieniscie pod kątem 15°		pień	e0441	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0442	opisowe	prp	• pnie rozchylone promieniście		pień	e0442	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0443	opisowe	prp	• pnie rozchylone promieniście pod kątem 15°		pień	e0443	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0444	opisowe	pss	• pnie skręcone spiralnie		pień	e0444	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0446	opisowe	plnn	• pnie łukowato wygięte u nasady		pień	e0446	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0470	opisowe	pw	• podlewany workiem			e0470	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0471	opisowe	pkzd	• podstawa w kolizji z drzewem sąsiednim		podstawa	e0471	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0475	opisowe	pln	• pomiar lokalizacji pnia od strony N		pień	e0475	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0476	opisowe	pls	• pomiar lokalizacji pnia od strony S		pień	e0476	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0477	opisowe	pnw	• pomiar obwodow pni na wysokości 0.5m			e0477	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0478	opisowe	pzpp	• pomiar obwodow pni łącznie z pędami pnącza			e0478	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0480	opisowe	por	• porośnięty			e0480	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0481	opisowe	pch	• porośnięty chmielem 50%			e0481	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0482	opisowe	ppcv	• porośnięty przez Clematis vitalba			e0482	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0483	opisowe	ppef	• porośnięty przez Euonymus fortunei			e0483	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0484	opisowe	pphh	• porośnięty przez Hedera helix			e0484	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0485	opisowe	pphl	• porośnięty przez Humulus lupulus			e0485	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0486	opisowe	pppi	• porośnięty przez Parthenocissus inserta			e0486	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0487	opisowe	ppi	• porośnięty przez Parthenocissus inserta w 50%			e0487	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0506	opisowe	pto	• poza terenem opracowania			e0506	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0507	opisowe	psp1b	• pozostałości ściętego przez bobry pnia o średnicy 5 cm			e0507	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0509	opisowe	pmp1	• pozostałości martwego pnia o średnicy		pień	e0509	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0510	opisowe	pmp	• pozostałości martwych pni o średnicy			e0510	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0514	opisowe	pwlp	• pozostałości wyłamanych pni o średnicy			e0514	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0519	opisowe	pzk	• pozostałości złamanych konarów		konar	e0519	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0520	opisowe	psp1	• pozostałości ściętego pnia o średnicy 5 cm		pień	e0520	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0521	opisowe	psp	• pozostałości ściętych pni o średnicy			e0521	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0522	opisowe	pfw	• prowadzenie w formie wielopniowej			e0522	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0532	opisowe	pm	• przewodnik martwy		przewodnik	e0532	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0533	opisowe	pu	• przewodnik uszkodzony		przewodnik	e0533	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0534	opisowe	pz	• przewodnik zdeformowany		przewodnik	e0534	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0535	opisowe	pk	• przyrosty karłowate			e0535	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0536	opisowe	psi	• przyrosty silne			e0536	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0537	opisowe	ps	• przyrosty słabe			e0537	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0539	opisowe	rg	• regularna, • gęsta			e0539	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0542	opisowe	rbk	• resztki pobudowlane w zasięgu korony			e0542	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0545	opisowe	rnw	• rozłamany na wysokości 0.5m na 2 części,			e0545	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0546	opisowe	rnk	• rośnie na krawędzi niewielkiego wzniesienia			e0546	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0547	opisowe	rnkw	• rośnie na krawędzi stoku zbiornika wodnego			e0547	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0548	opisowe	rns	• rośnie na skarpie niewielkiego wzniesienia			e0548	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0549	opisowe	rnsr	• rośnie na skarpie rowu			e0549	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0550	opisowe	rnsz	• rośnie na szczycie niewielkiego wzniesienia			e0550	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0551	opisowe	pokk	• rośnie pod koronami drzew sąsiednich		korona	e0551	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0552	opisowe	pok	• rośnie pod koroną drzewa sąsiedniego		korona	e0552	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0553	opisowe	rup	• rośnie u podstawy niewielkiego wzniesienia		podstawa	e0553	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0554	opisowe	zwc	• rośnie w częściowym zwarciu			e0554	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0555	opisowe	zw	• rośnie w zwarciu			e0555	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0556	opisowe	sam	• samosiew			e0556	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0557	opisowe	dpns	• silne deformacje pnia		pień	e0557	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0558	opisowe	asi	• silnie asymetryczna			e0558	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0559	opisowe	ssz	• slad szczepienia na wysokości 1.8m			e0559	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0560	opisowe	szr	• slady złamania lub redukcji przewodników na wysokości 4m			e0560	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0561	opisowe	skb	• strefa korzeniowa bez ograniczeń		strefa korzeniowa	e0561	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0562	opisowe	sko	• strefa korzeniowa ograniczona		strefa korzeniowa	e0562	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0563	opisowe	sko1b	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez budynek		strefa korzeniowa	e0563	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0564	opisowe	sko2	• strefa korzeniowa ograniczona z 2 stron silnie w odległości 0.5m przez przedept i nawierzchnię		strefa korzeniowa	e0564	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0565	opisowe	skoz	• strefa korzeniowa ograniczona z 1 strony przez zagęszczenie podłoża		strefa korzeniowa	e0565	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0566	opisowe	sko1o	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez cokół ogrodzenia		strefa korzeniowa	e0566	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0567	opisowe	sko1d	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez drzewo sąsiednie		strefa korzeniowa	e0567	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0569	opisowe	sko1na	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię asfaltową		strefa korzeniowa	e0569	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0570	opisowe	sko1n	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię betonową		strefa korzeniowa	e0570	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0571	opisowe	sko1nkb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez kostkę betonową		strefa korzeniowa	e0571	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0572	opisowe	sko1p	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez przedept		strefa korzeniowa	e0572	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0573	opisowe	sko1sb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez słup betonowy		strefa korzeniowa	e0573	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0574	opisowe	sko3	• strefa korzeniowa ograniczona z 3 stron silnie w odległości 0.5m przez kostkę betonową		strefa korzeniowa	e0574	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0575	opisowe	sko4o	• strefa korzeniowa ograniczona z 4 stron przez odpady pobudowlane		strefa korzeniowa	e0575	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0576	opisowe	sko4	• strefa korzeniowa ograniczona z 4 stron przez zagęszczenie podłoża		strefa korzeniowa	e0576	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0577	opisowe	sko2z	• strefa korzeniowa ograniczona z dwóch stron przez zagęszczenie podłoża		strefa korzeniowa	e0577	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0578	opisowe	sko4pb	• strefa korzeniowa silnie ograniczona z 4 stron przez odpady pobudowlane,		strefa korzeniowa	e0578	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0579	opisowe	sykoc	• system korzeniowy częściowo odsłonięty		korzenie	e0579	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0580	opisowe	syko	• system korzeniowy odsłonięty w 40% od strony W		korzenie	e0580	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0581	opisowe	sykw	• system korzeniowy wyniesiony po stronie N		korzenie	e0581	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0582	opisowe	sz	• szczątkowa			e0582	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0584	opisowe	two	• tworzona przez odrosty			e0584	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0601	opisowe	kzd	w kolizji z drzewem sąsiednim			e0601	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0602	opisowe	kzb	w kolizji z fundamentami budynku			e0602	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0603	opisowe	kzl	w kolizji z latarnią			e0603	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0604	opisowe	kzle	w kolizji z linią energetyczną			e0604	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0605	opisowe	kzlt	w kolizji z linią telefoniczną			e0605	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0606	opisowe	kzdm	w kolizji z martwym przewodnikiem drzewa sąsiedniego			e0606	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0607	opisowe	kznk	w kolizji z nawierzchnią z kostki betonowej			e0607	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0608	opisowe	kzo	w kolizji z ogrodzeniem			e0608	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0609	opisowe	kzp	w kolizji z przewodami			e0609	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0610	opisowe	kzda	w kolizji ze dachem			e0610	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0611	opisowe	kzop	w kolizji ze oprawą oświetleniową			e0611	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0612	opisowe	kzs	w kolizji ze słupem			e0612	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0613	opisowe	pkz	w potencjalnej kolizji z			e0613	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0614	opisowe	kzdp	w potencjalnej kolizji z drzewem sąsiednim			e0614	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0615	opisowe	kzlep	w potencjalnej kolizji z linią energetyczną			e0615	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0618	opisowe	wd	• wierzchołek zdeformowany			e0618	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0619	opisowe	wpzow	• większość przewodników zamiera od wierzchołka		przewodnik	e0619	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0641	opisowe	wwo	• wzrost na wierzchołku osłabiony			e0641	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0642	opisowe	zdw	• zaburzona dominacja wierzchołkowa			e0642	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0643	opisowe	za	• zamiera			e0643	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0644	opisowe	zow	• zamiera od wierzchołka			e0644	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0648	opisowe	zs5	• założone sączki fi 5mm			e0648	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0656	opisowe	znw	• złamany na wysokości			e0656	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0657	opisowe	z2c	• złożona z 2 części			e0657	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0658	opisowe	z3c	• złożona z 3 części			e0658	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0659	opisowe	z4c	• złożona z 4 części			e0659	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0660	opisowe	zzwc	• złożona z wielu części			e0660	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0664	opisowe	szk	• ślady po złamanych konarach na wysokości 10m,			e0664	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0668	opisowe	z	• żeński			e0668	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0669	opisowe	znwb	z niewielkimi wadami budowy			e0669	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0670	opisowe	zswb	z silnymi wadami budowy			e0670	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0671	opisowe	zbswb	z bardzo silnymi wadami budowy			e0671	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0673	opisowe	rwk	z kieszenią			e0673	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0677	opisowe	wys	wysokie			e0677	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0682	opisowe	pds	• podstawa		podstawa	e0682	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0683	opisowe	odz	• odziomek		odziomek	e0683	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0684	opisowe	kon	• konar		konar	e0684	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0685	opisowe	prz	• przewodnik		przewodnik	e0685	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0686	opisowe	kor	• korzenie		korzenie	e0686	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0687	opisowe	sk	• strefa korzeniowa		strefa korzeniowa	e0687	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0688	opisowe	bcd	• bez cech diagnostycznych (strefa korzeniowa, pień, korona obejrzane)			e0688	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0689	opisowe	zso	z 1 strony w odległości 2m przez			e0689	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0690	opisowe	kwp	• krzywizna wielostronna pnia		pień	e0690	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0691	opisowe	wwst	we wczesnym stadium			e0691	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0692	opisowe	wzst	w zaawansowanym stadium			e0692	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0693	opisowe	idp	i deformacjami pnia		pień	e0693	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0694	opisowe	kig	konarów i gałęzi		konar	e0694	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0695	opisowe	usk	• uszkodzenia 5% systemu korzeniowego			e0695	ten sam wpis			słownik zespołu ekolabynet_v1_7					
+c0698	opisowe	zwp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego			e0698	ten sam wpis			słownik zespołu ekolabynet_v1_7					

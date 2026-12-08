@@ -18,8 +18,13 @@ VOCAB = os.path.join(ROOT, "vocabulary")
 PROFILE = os.path.join(ROOT, "mappings", "profil_warszawa_688_v1_3.json")
 
 ENTRY_COLUMNS = ["entry_id", "shortcut", "text", "language", "role", "type", "tier", "status",
-                 "engine_tags", "organ", "taxon_id", "replaced_by", "source", "since", "note"]
-TAG_COLUMNS = ["tag", "zone", "causal_role", "label_pl", "zal5_rule", "status", "definition_pl"]
+                 "engine_tags", "organ", "taxon_id", "core_link", "contexts", "replaced_by", "source", "since", "note"]
+TAG_COLUMNS = ["tag", "zone", "causal_role", "letter_v1", "vm_axis", "label_pl", "zal5_rule", "status", "definition_pl"]
+CONTEXT_COLUMNS = ["context_id", "label_pl", "phase", "origin", "management", "landform",
+                   "processes_bio", "processes_anthro", "tier", "status", "note"]
+LINK_RELATIONS = ("exact", "narrower", "broader", "related")
+# Litera A–K → oś OpenVTAgramu: V = E + F + 2G + J, M = H + I + D (OpenVTAgram_V_M_etap5_v0)
+LETTER_AXIS = {"E": "V", "F": "V", "G": "V", "J": "V", "H": "M", "I": "M", "D": "M", "B": "", "C": "", "A": "", "K": ""}
 TAXON_COLUMNS = ["taxon_id", "kind", "name_latin", "name_pl", "gbif_key", "gbif_name", "gbif_rank",
                  "gbif_status", "gbif_accepted", "gbif_match", "gbif_confidence", "name_source", "note"]
 
@@ -120,3 +125,23 @@ def load_tags():
 
 def load_taxa():
     return read_tsv(os.path.join(VOCAB, "taxa.tsv"))[1]
+
+
+def load_contexts(extra=()):
+    rows = read_tsv(os.path.join(VOCAB, "contexts.tsv"))[1]
+    for p in extra:
+        if os.path.exists(p):
+            rows += read_tsv(p)[1]
+    return rows
+
+
+ENTRIES_COMMENT = "Wpisy słownika OpenVTA. Kolumny engine_tags i organ liczy silnik (tools/validate.py sprawdza zgodność)."
+
+
+def parse_links(value):
+    """„narrower:x_rozklad_pct|exact:e0123” → [(relacja, cel)]."""
+    out = []
+    for part in filter(None, (value or "").split("|")):
+        rel, _, target = part.partition(":")
+        out.append((rel, target))
+    return out

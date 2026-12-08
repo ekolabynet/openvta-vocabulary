@@ -18,6 +18,8 @@ jobs:
         run: python3 tests/test_roundtrip.py
       - name: Zbiórka i decyzje na danych syntetycznych
         run: python3 tests/test_harvest.py
+      - name: Tablica konwersji na słowniku v1.7
+        run: python3 tests/test_conversion.py
       - name: Słownik do pobrania
         run: python3 tools/build_outputs.py --out dist
       - uses: actions/upload-artifact@v4
