@@ -1,705 +1,719 @@
 # Wpisy słownika OpenVTA. Kolumny engine_tags i organ liczy silnik (tools/validate.py sprawdza zgodność).
-entry_id	shortcut	text	language	role	type	tier	status	engine_tags	organ	taxon_id	replaced_by	source	since	note
-e0001	czso	(czyreń sosnowy)	pl-PL	dopina	fraza	core	accepted	x_grzyb		porodaedalea_pini		v1.6	0.1.0	
-e0002	pob	(pniarek obrzeżony)	pl-PL	dopina	fraza	core	accepted	x_grzyb		fomitopsis_pinicola		v1.6	0.1.0	
-e0003	pop	20% obwodu pnia	pl-PL	dopina	fraza	core	accepted		pień			v1.6	0.1.0	
-e0004	aba	Abies alba	pl-PL	takson	takson	core	accepted			abies_alba		v1.6	0.1.0	
-e0005	abc	Abies concolor	pl-PL	takson	takson	core	accepted			abies_concolor		v1.6	0.1.0	
-e0006	abk	Abies koreana	pl-PL	takson	takson	core	accepted			abies_koreana		v1.6	0.1.0	
-e0007	abn	Abies nordmanniana	pl-PL	takson	takson	core	accepted			abies_nordmanniana		v1.6	0.1.0	
-e0008	aca	Acer campestre	pl-PL	takson	takson	core	accepted			acer_campestre		v1.6	0.1.0	
-e0009	an	Acer negundo	pl-PL	takson	takson	core	accepted			acer_negundo		v1.6	0.1.0	
-e0010	apl	Acer platanoides	pl-PL	takson	takson	core	accepted			acer_platanoides		v1.6	0.1.0	
-e0011	aps	Acer pseudoplatanus	pl-PL	takson	takson	core	accepted			acer_pseudoplatanus		v1.6	0.1.0	
-e0012	apsp	Acer pseudoplatanus 'Purpureum'	pl-PL	takson	takson	core	accepted			acer_pseudoplatanus_purpureum		v1.6	0.1.0	
-e0013	acr	Acer rubrum	pl-PL	takson	takson	core	accepted			acer_rubrum		v1.6	0.1.0	
-e0014	acs	Acer saccharinum	pl-PL	takson	takson	core	accepted			acer_saccharinum		v1.6	0.1.0	
-e0015	act	Acer tataricum	pl-PL	takson	takson	core	accepted			acer_tataricum		v1.6	0.1.0	
-e0016	at	Acer tataricum	pl-PL	takson	takson	core	accepted			acer_tataricum		v1.6	0.1.0	
-e0017	ah	Aesculus hippocastanum	pl-PL	takson	takson	core	accepted			aesculus_hippocastanum		v1.6	0.1.0	
-e0018	aila	Ailanthus altissima	pl-PL	takson	takson	core	accepted			ailanthus_altissima		v1.6	0.1.0	
-e0019	alg	Alnus glutinosa	pl-PL	takson	takson	core	accepted			alnus_glutinosa		v1.6	0.1.0	
-e0020	ag	Alnus glutinosa	pl-PL	takson	takson	core	accepted			alnus_glutinosa		v1.6	0.1.0	
-e0021	bet	Berberis thunbergii	pl-PL	takson	takson	core	accepted			berberis_thunbergii		v1.6	0.1.0	
-e0022	bev	Berberis vulgaris	pl-PL	takson	takson	core	accepted			berberis_vulgaris		v1.6	0.1.0	
-e0023	bp	Betula pendula	pl-PL	takson	takson	core	accepted			betula_pendula		v1.6	0.1.0	
-e0024	bpu	Betula pubescens	pl-PL	takson	takson	core	accepted			betula_pubescens		v1.6	0.1.0	
-e0025	bus	Buxus sempervirens	pl-PL	takson	takson	core	accepted			buxus_sempervirens		v1.6	0.1.0	
-e0026	cb	Carpinus betulus	pl-PL	takson	takson	core	accepted			carpinus_betulus		v1.6	0.1.0	
-e0027	celo	Celtis occidentalis	pl-PL	takson	takson	core	accepted			celtis_occidentalis		v1.6	0.1.0	
-e0028	chs	Chaenomeles speciosa	pl-PL	takson	takson	core	accepted			chaenomeles_speciosa		v1.6	0.1.0	
-e0029	chl	Chamaecyparis lawsoniana	pl-PL	takson	takson	core	accepted			chamaecyparis_lawsoniana		v1.6	0.1.0	
-e0030	chn	Chamaecyparis nootkatensis	pl-PL	takson	takson	core	accepted			chamaecyparis_nootkatensis		v1.6	0.1.0	
-e0031	chp	Chamaecyparis pisifera	pl-PL	takson	takson	core	accepted			chamaecyparis_pisifera		v1.6	0.1.0	
-e0032	clev	Clematis vitalba	pl-PL	takson	takson	core	accepted			clematis_vitalba		v1.6	0.1.0	
-e0033	coa	Cornus alba	pl-PL	takson	takson	core	accepted			cornus_alba		v1.6	0.1.0	
-e0034	cos	Cornus sanguinea	pl-PL	takson	takson	core	accepted			cornus_sanguinea		v1.6	0.1.0	
-e0035	csa	Cornus sanguinea	pl-PL	takson	takson	core	accepted			cornus_sanguinea		v1.6	0.1.0	
-e0036	ca	Corylus avellana	pl-PL	takson	takson	core	accepted			corylus_avellana		v1.6	0.1.0	
-e0037	cco	Corylus colurna	pl-PL	takson	takson	core	accepted			corylus_colurna		v1.6	0.1.0	
-e0038	coh	Cotoneaster horizontalis	pl-PL	takson	takson	core	accepted			cotoneaster_horizontalis		v1.6	0.1.0	
-e0039	col	Cotoneaster lucidus	pl-PL	takson	takson	core	accepted			cotoneaster_lucidus		v1.6	0.1.0	
-e0040	cot	Cotoneaster sp.	pl-PL	takson	takson	core	accepted			cotoneaster_sp		v1.6	0.1.0	
-e0041	crm	Crataegus monogyna	pl-PL	takson	takson	core	accepted			crataegus_monogyna		v1.6	0.1.0	
-e0042	cm	Crataegus monogyna	pl-PL	takson	takson	core	accepted			crataegus_monogyna		v1.6	0.1.0	
-e0043	ela	Elaeagnus angustifolia	pl-PL	takson	takson	core	accepted			elaeagnus_angustifolia		v1.6	0.1.0	
-e0044	euo	Euonymous	pl-PL	takson	takson	core	accepted			euonymus		v1.6	0.1.0	pisownia w słowniku: Euonymous; takson wg poprawki profilu: Euonymus
-e0045	eve	Euonymous europaea	pl-PL	takson	takson	core	accepted			euonymus_europaeus		v1.6	0.1.0	pisownia w słowniku: Euonymous europaea; takson wg poprawki profilu: Euonymus europaeus
-e0046	euoe	Euonymous europaea	pl-PL	takson	takson	core	accepted			euonymus_europaeus		v1.6	0.1.0	pisownia w słowniku: Euonymous europaea; takson wg poprawki profilu: Euonymus europaeus
-e0047	evv	Euonymous verrucosa	pl-PL	takson	takson	core	accepted			euonymus_verrucosus		v1.6	0.1.0	pisownia w słowniku: Euonymous verrucosa; takson wg poprawki profilu: Euonymus verrucosus
-e0048	euov	Euonymous verrucosa	pl-PL	takson	takson	core	accepted			euonymus_verrucosus		v1.6	0.1.0	pisownia w słowniku: Euonymous verrucosa; takson wg poprawki profilu: Euonymus verrucosus
-e0049	fs	Fagus sylvatica	pl-PL	takson	takson	core	accepted			fagus_sylvatica		v1.6	0.1.0	
-e0050	foi	Forsythia intermedia	pl-PL	takson	takson	core	accepted			forsythia_intermedia		v1.6	0.1.0	
-e0051	fe	Fraxinus excelsior	pl-PL	takson	takson	core	accepted			fraxinus_excelsior		v1.6	0.1.0	
-e0052	fp	Fraxinus pennsylvanica	pl-PL	takson	takson	core	accepted			fraxinus_pennsylvanica		v1.6	0.1.0	
-e0053	gb	Ginkgo biloba	pl-PL	takson	takson	core	accepted			ginkgo_biloba		v1.6	0.1.0	
-e0054	glt	Gleditsia triacanthos	pl-PL	takson	takson	core	accepted			gleditsia_triacanthos		v1.6	0.1.0	
-e0055	heh	Hedera helix	pl-PL	takson	takson	core	accepted			hedera_helix		v1.6	0.1.0	
-e0056	hir	Hippophae rhamnoides	pl-PL	takson	takson	core	accepted			hippophae_rhamnoides		v1.6	0.1.0	
-e0057	jr	Juglans regia	pl-PL	takson	takson	core	accepted			juglans_regia		v1.6	0.1.0	
-e0058	juc	Juniperus communis	pl-PL	takson	takson	core	accepted			juniperus_communis		v1.6	0.1.0	
-e0059	jc	Juniperus communis	pl-PL	takson	takson	core	accepted			juniperus_communis		v1.6	0.1.0	
-e0060	jus	Juniperus squamata	pl-PL	takson	takson	core	accepted			juniperus_squamata		v1.6	0.1.0	
-e0061	jup	Juniperus ×'Pfitzeriana'	pl-PL	takson	takson	core	accepted			juniperus_x_pfitzeriana		v1.6	0.1.0	pisownia w słowniku: Juniperus ×'Pfitzeriana'; takson wg poprawki profilu: Juniperus × pfitzeriana
-e0062	ld	Larix decidua	pl-PL	takson	takson	core	accepted			larix_decidua		v1.6	0.1.0	
-e0063	lae	Larix europaea	pl-PL	takson	takson	core	accepted			larix_decidua		v1.6	0.1.0	pisownia w słowniku: Larix europaea; takson wg poprawki profilu: Larix decidua
-e0064	laep	Larix europaea subsp. polonica	pl-PL	takson	takson	core	accepted			larix_decidua_subsp_polonica		v1.6	0.1.0	pisownia w słowniku: Larix europaea subsp. polonica; takson wg poprawki profilu: Larix decidua subsp. polonica
-e0065	lak	Larix kaemfderi	pl-PL	takson	takson	core	accepted			larix_kaempferi		v1.6	0.1.0	pisownia w słowniku: Larix kaemfderi; takson wg poprawki profilu: Larix kaempferi
-e0066	liv	Ligustrum vulgare	pl-PL	takson	takson	core	accepted			ligustrum_vulgare		v1.6	0.1.0	
-e0067	mba	Malus baccata	pl-PL	takson	takson	core	accepted			malus_baccata		v1.6	0.1.0	
-e0068	md	Malus domestica	pl-PL	takson	takson	core	accepted			malus_domestica		v1.6	0.1.0	
-e0069	map	Malus purpurea	pl-PL	takson	takson	core	accepted			malus_purpurea		v1.6	0.1.0	
-e0070	mp	Malus purpurea	pl-PL	takson	takson	core	accepted			malus_purpurea		v1.6	0.1.0	
-e0071	ms	Malus sylvestris	pl-PL	takson	takson	core	accepted			malus_sylvestris		v1.6	0.1.0	
-e0072	moa	Morus alba	pl-PL	takson	takson	core	accepted			morus_alba		v1.6	0.1.0	
-e0073	pai	Parthenocissus inserta	pl-PL	takson	takson	core	accepted			parthenocissus_inserta		v1.6	0.1.0	
-e0074	pari	Parthenocissus inserta	pl-PL	takson	takson	core	accepted			parthenocissus_inserta		v1.6	0.1.0	
-e0075	parq	Parthenocissus quinquefolia	pl-PL	takson	takson	core	accepted			parthenocissus_quinquefolia		v1.6	0.1.0	
-e0076	phc	Philadelphus coronarius	pl-PL	takson	takson	core	accepted			philadelphus_coronarius		v1.6	0.1.0	
-e0077	pho	Physocarpus opulifolius	pl-PL	takson	takson	core	accepted			physocarpus_opulifolius		v1.6	0.1.0	
-e0078	pia	Picea abies	pl-PL	takson	takson	core	accepted			picea_abies		v1.6	0.1.0	
-e0079	pio	Picea omorika	pl-PL	takson	takson	core	accepted			picea_omorika		v1.6	0.1.0	
-e0080	pip	Picea pungens	pl-PL	takson	takson	core	accepted			picea_pungens		v1.6	0.1.0	
-e0081	pipg	Picea pungens 'Glauca'	pl-PL	takson	takson	core	accepted			picea_pungens_glauca		v1.6	0.1.0	
-e0082	pin	Pinus nigra	pl-PL	takson	takson	core	accepted			pinus_nigra		v1.6	0.1.0	
-e0083	pis	Pinus silvestris	pl-PL	takson	takson	core	accepted			pinus_sylvestris		v1.6	0.1.0	pisownia w słowniku: Pinus silvestris; takson wg poprawki profilu: Pinus sylvestris
-e0084	plh	Platanus x hispanica	pl-PL	takson	takson	core	accepted			platanus_x_hispanica		v1.6	0.1.0	
-e0085	pa	Populus alba	pl-PL	takson	takson	core	accepted			populus_alba		v1.6	0.1.0	
-e0086	pccs	Populus × canadensis 'Serotina'	pl-PL	takson	takson	core	accepted			populus_x_canadensis_serotina		v1.6	0.1.0	
-e0087	pn	Populus nigra	pl-PL	takson	takson	core	accepted			populus_nigra		v1.6	0.1.0	
-e0088	pni	Populus nigra 'Italica'	pl-PL	takson	takson	core	accepted			populus_nigra_italica		v1.6	0.1.0	
-e0089	pos	Populus simonii	pl-PL	takson	takson	core	accepted			populus_simonii		v1.6	0.1.0	
-e0090	pot	Populus tremula	pl-PL	takson	takson	core	accepted			populus_tremula		v1.6	0.1.0	
-e0091	pt	Populus tremula	pl-PL	takson	takson	core	accepted			populus_tremula		v1.6	0.1.0	
-e0092	pxs	Populus x canadensis 'Serotina'	pl-PL	takson	takson	core	accepted			populus_x_canadensis_serotina		v1.6	0.1.0	
-e0093	poc	Populus x canescens	pl-PL	takson	takson	core	accepted			populus_x_canescens		v1.6	0.1.0	
-e0094	pc	Populus x canescens	pl-PL	takson	takson	core	accepted			populus_x_canescens		v1.6	0.1.0	
-e0095	pe	Populus × euramericana	pl-PL	takson	takson	core	accepted			populus_x_canadensis		v1.6	0.1.0	pisownia w słowniku: Populus × euramericana; takson wg poprawki profilu: Populus × canadensis
-e0096	pbe	Populus ×'Berolinensis'	pl-PL	takson	takson	core	accepted			populus_x_berolinensis		v1.6	0.1.0	
-e0097	pra	Prunus avium	pl-PL	takson	takson	core	accepted			prunus_avium		v1.6	0.1.0	
-e0098	prc	Prunus cerasifera	pl-PL	takson	takson	core	accepted			prunus_cerasifera		v1.6	0.1.0	
-e0099	pce	Prunus cerasifera	pl-PL	takson	takson	core	accepted			prunus_cerasifera		v1.6	0.1.0	
-e0100	prcs	Prunus cerasus	pl-PL	takson	takson	core	accepted			prunus_cerasus		v1.6	0.1.0	
-e0101	prd	Prunus domestica	pl-PL	takson	takson	core	accepted			prunus_domestica		v1.6	0.1.0	
-e0102	prpa	Prunus padus	pl-PL	takson	takson	core	accepted			prunus_padus		v1.6	0.1.0	
-e0103	prse	Prunus serotina	pl-PL	takson	takson	core	accepted			prunus_serotina		v1.6	0.1.0	
-e0104	prser	Prunus serrulata	pl-PL	takson	takson	core	accepted			prunus_serrulata		v1.6	0.1.0	
-e0105	prserk	Prunus serrulata 'Kanzan'	pl-PL	takson	takson	core	accepted			prunus_serrulata_kanzan		v1.6	0.1.0	
-e0106	prserrb	Prunus serrulata 'Royal Burgundy'	pl-PL	takson	takson	core	accepted			prunus_serrulata_royal_burgundy		v1.6	0.1.0	
-e0107	prsp	Prunus spinosa	pl-PL	takson	takson	core	accepted			prunus_spinosa		v1.6	0.1.0	
-e0108	psm	Pseudotsuga menziesii	pl-PL	takson	takson	core	accepted			pseudotsuga_menziesii		v1.6	0.1.0	
-e0109	pyco	Pyracantha coccinea	pl-PL	takson	takson	core	accepted			pyracantha_coccinea		v1.6	0.1.0	
-e0110	pyc	Pyrus communis	pl-PL	takson	takson	core	accepted			pyrus_communis		v1.6	0.1.0	
-e0111	qp	Quercus petraea	pl-PL	takson	takson	core	accepted			quercus_petraea		v1.6	0.1.0	
-e0112	qr	Quercus robur	pl-PL	takson	takson	core	accepted			quercus_robur		v1.6	0.1.0	
-e0113	qru	Quercus rubra	pl-PL	takson	takson	core	accepted			quercus_rubra		v1.6	0.1.0	
-e0114	rhc	Rhamnus cathartica	pl-PL	takson	takson	core	accepted			rhamnus_cathartica		v1.6	0.1.0	
-e0115	rht	Rhus typhina	pl-PL	takson	takson	core	accepted			rhus_typhina		v1.6	0.1.0	
-e0116	ria	Ribes alpinum	pl-PL	takson	takson	core	accepted			ribes_alpinum		v1.6	0.1.0	
-e0117	rp	Robinia pseudoacacia	pl-PL	takson	takson	core	accepted			robinia_pseudoacacia		v1.6	0.1.0	
-e0118	rpa	Robinia pseudoacacia	pl-PL	takson	takson	core	accepted			robinia_pseudoacacia		v1.6	0.1.0	
-e0119	rop	Robinia pseudoacacia	pl-PL	takson	takson	core	accepted			robinia_pseudoacacia		v1.6	0.1.0	
-e0120	roc	Rosa canina	pl-PL	takson	takson	core	accepted			rosa_canina		v1.6	0.1.0	
-e0121	rom	Rosa multiflora	pl-PL	takson	takson	core	accepted			rosa_multiflora		v1.6	0.1.0	
-e0122	s	Salix	pl-PL	takson	takson	core	accepted			salix		v1.6	0.1.0	
-e0123	salalb	Salix alba	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0124	sal	Salix alba	pl-PL	takson	takson	core	accepted			salix_alba		v1.6	0.1.0	
-e0125	sac	Salix caprea	pl-PL	takson	takson	core	accepted			salix_caprea		v1.6	0.1.0	
-e0126	sc	Salix caprea	pl-PL	takson	takson	core	accepted			salix_caprea		v1.6	0.1.0	
-e0127	sci	Salix cinerea	pl-PL	takson	takson	core	accepted			salix_cinerea		v1.6	0.1.0	
-e0128	saf	Salix fragilis	pl-PL	takson	takson	core	accepted			salix_fragilis		v1.6	0.1.0	
-e0129	sf	Salix fragilis	pl-PL	takson	takson	core	accepted			salix_fragilis		v1.6	0.1.0	
-e0130	sap	Salix pentandra	pl-PL	takson	takson	core	accepted			salix_pentandra		v1.6	0.1.0	
-e0131	sav	Salix viminalis	pl-PL	takson	takson	core	accepted			salix_viminalis		v1.6	0.1.0	
-e0132	ssc	Salix × sepulcralis 'Chrysocoma'	pl-PL	takson	takson	core	accepted			salix_x_sepulcralis_chrysocoma		v1.6	0.1.0	
-e0133	san	Sambucus nigra	pl-PL	takson	takson	core	accepted			sambucus_nigra		v1.6	0.1.0	
-e0134	sn	Sambucus nigra	pl-PL	takson	takson	core	accepted			sambucus_nigra		v1.6	0.1.0	
-e0135	soj	Sophora japonica	pl-PL	takson	takson	core	accepted			styphnolobium_japonicum		v1.6	0.1.0	pisownia w słowniku: Sophora japonica; takson wg poprawki profilu: Styphnolobium japonicum
-e0136	sa	Sorbus aucuparia	pl-PL	takson	takson	core	accepted			sorbus_aucuparia		v1.6	0.1.0	
-e0137	sau	Sorbus aucuparia	pl-PL	takson	takson	core	accepted			sorbus_aucuparia		v1.6	0.1.0	
-e0138	soi	Sorbus intermedia	pl-PL	takson	takson	core	accepted			sorbus_intermedia		v1.6	0.1.0	
-e0139	spv	Spiraea x vanhouttei	pl-PL	takson	takson	core	accepted			spiraea_x_vanhouttei		v1.6	0.1.0	
-e0140	sya	Symphoricarpos albus	pl-PL	takson	takson	core	accepted			symphoricarpos_albus		v1.6	0.1.0	
-e0141	syo	Symphoricarpos orbiculatus	pl-PL	takson	takson	core	accepted			symphoricarpos_orbiculatus		v1.6	0.1.0	
-e0142	syv	Syringa vulgaris	pl-PL	takson	takson	core	accepted			syringa_vulgaris		v1.6	0.1.0	
-e0143	tab	Taxus baccata	pl-PL	takson	takson	core	accepted			taxus_baccata		v1.6	0.1.0	
-e0144	tb	Taxus baccata f. kolumnowa	pl-PL	takson	takson	core	accepted			taxus_baccata_f_kolumnowa		v1.6	0.1.0	
-e0145	tam	Taxus x media	pl-PL	takson	takson	core	accepted			taxus_x_media		v1.6	0.1.0	
-e0146	txm	Taxus ×media	pl-PL	takson	takson	core	accepted			taxus_xmedia		v1.6	0.1.0	
-e0147	tho	Thuja occidentalis	pl-PL	takson	takson	core	accepted			thuja_occidentalis		v1.6	0.1.0	
-e0148	thoa	Thuja occidentalis 'Aurescens'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_aurescens		v1.6	0.1.0	
-e0149	thoc	Thuja occidentalis 'Columna'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_columna		v1.6	0.1.0	
-e0150	thog	Thuja occidentalis 'Globosa'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_globosa		v1.6	0.1.0	
-e0151	thos	Thuja occidentalis 'Smaragd'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_smaragd		v1.6	0.1.0	
-e0152	thp	Thuja plicata	pl-PL	takson	takson	core	accepted			thuja_plicata		v1.6	0.1.0	
-e0153	ta	Tilia americana	pl-PL	takson	takson	core	accepted			tilia_americana		v1.6	0.1.0	
-e0154	tc	Tilia cordata	pl-PL	takson	takson	core	accepted			tilia_cordata		v1.6	0.1.0	
-e0155	tcg	Tilia cordata 'Greenspire'	pl-PL	takson	takson	core	accepted			tilia_cordata_greenspire		v1.6	0.1.0	
-e0156	te	Tilia euchlora	pl-PL	takson	takson	core	accepted			tilia_euchlora		v1.6	0.1.0	pisownia w słowniku: Tilia euchlora; takson wg poprawki profilu: Tilia 'Euchlora'
-e0157	tp	Tilia platyphyllos	pl-PL	takson	takson	core	accepted			tilia_platyphyllos		v1.6	0.1.0	
-e0158	tt	Tilia tomentosa	pl-PL	takson	takson	core	accepted			tilia_tomentosa		v1.6	0.1.0	
-e0159	ttb	Tilia tomentosa 'Brabant'	pl-PL	takson	takson	core	accepted			tilia_tomentosa_brabant		v1.6	0.1.0	
-e0160	ul	Ulmus laevis	pl-PL	takson	takson	core	accepted			ulmus_laevis		v1.6	0.1.0	
-e0161	um	Ulmus minor	pl-PL	takson	takson	core	accepted			ulmus_minor		v1.6	0.1.0	
-e0162	viti	Vitis	pl-PL	takson	takson	core	accepted			vitis		v1.6	0.1.0	
-e0163	vitir	Vitis riparia	pl-PL	takson	takson	core	accepted			vitis_riparia		v1.6	0.1.0	
-e0164	zzw	Zarząd Zieleni Warszawy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0165	br	baranie rogi	pl-PL	dopina	fraza	core	accepted	x_barani_rogi				v1.6	0.1.0	
-e0166	brl	bardzo rozległy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0167	bw	bardzo wysokie	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0168	co	cokół ogrodzenia	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0169	czs	czyreń śliwowy	pl-PL	dopina	fraza	core	accepted	x_grzyb		phellinus_pomaceus		v1.6	0.1.0	
-e0170	doue	do ewentualnego usunięcia	pl-PL	dopina	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0171	doze	do ewentualnego zachowania	pl-PL	dopina	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0172	dou	do usunięcia	pl-PL	dopina	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0173	doz	do zachowania	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0174	dkd	• drzewo o kruchym drewnie	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0175	ds	drzewo sąsiednie	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0176	fi	fizjologiczny	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0177	fb	fundament budynku	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0178	fu	fundament urządzeń	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0179	iod	i odgięty do 15°N od wysokości 2m	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0180	iop	i odgięty do pionu od wysokości 2m	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0181	iood	i odgięty ostro do 15°N od wysokości 2m	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0182	kpw	• karpa po wyciętym drzewie	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0183	ka	• korona asymetryczna	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0184	kgl	• korona górą luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0185	kaz	• korona ażurowa	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0186	kda	• korona dołem asymetryczna	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0187	kdl	• korona dołem luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0188	kg	• korona gęsta	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0189	kj	• korona jednostronna	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0190	kml	• korona miejscami luźna,	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0191	kn	• korona nieregularna	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0192	kng	• korona nieregularna, • gęsta,	pl-PL	kilka_fraz	fraza	core	accepted		korona			v1.6	0.1.0	
-e0193	knl	• korona nieregularna, • luźna,	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0194	kow	• korona osadzona wysoko	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0195	kr	• korona regularna	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0196	krg	• korona regularna, • gęsta,	pl-PL	kilka_fraz	fraza	core	accepted		korona			v1.6	0.1.0	
-e0197	krl	• korona regularna, • luźna,	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0198	ksa	• korona silnie asymetryczna	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0199	kk	• korona skondensowana	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0200	ksp	• korona spłaszczona w osi N-S	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0201	ks	• korona szczątkowa	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0202	koz	• korą złuszczona na wysokości od 0.0 do 2.5m od strony N po stronie przeciwnej do pochylenia,	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct|x_pochylenie				v1.6	0.1.0	
-e0203	li	liczny	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0204	lkro	luźne zakrzewienie z runem okrajowym	pl-PL	dopina	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0205	mb	materiały budowlane	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0206	mc	mur ceglany	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0207	m	• męski	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0208	n	na pniu nr	pl-PL	dopina	fraza	core	accepted		pień			v1.6	0.1.0	
-e0209	zsr	• na pniu nr 1 założone śrubunki fi 14 (3szt),	pl-PL	otwiera	fraza	core	accepted	x_wiazanie	pień			v1.6	0.1.0	
-e0210	nw	na wysokości	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0211	nw	na wysokości 1m	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0212	na	nawierzchnię asfaltową	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0213	nb	nawierzchnię betonową	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0214	nt	nawierzchnię tłuczniową	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0215	nkb	nawierzchnię z kostki betonowej	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0216	npb	nawierzchnię z płyt betonowych	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0217	npba	nawierzchnię z płyt betonowych ażurowych	pl-PL	dopina	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0218	nz	nawierzchnię żwirową	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0219	nli	nieliczne	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0220	op	odpady pobudowlane	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0221	ops	oszacowane na podstawie średnicy	pl-PL	dopina	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0222	p	pień	pl-PL	dopina	fraza	core	accepted		pień			v1.6	0.1.0	
-e0223	odw	• pień oczyszczony z posuszu do wysokości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia	pień			v1.6	0.1.0	
-e0224	plo	• pień łukowato odchylony do 15°W	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień			v1.6	0.1.0	
-e0225	ple	pod linią energetyczną	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0226	pow	powierzchniowy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0227	pgds	przygnieciony przez drzewo sąsiednie	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0228	pje	próchnieje	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0229	pna	płytkie nasypy	pl-PL	dopina	fraza	core	accepted	x_nasyp_m				v1.6	0.1.0	
-e0230	rnsw	• rośnie na stoku zbiornika wodnego 1m nad poziomem lustra wody	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0231	si	silnie	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0232	siy	silny	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0233	smb	składowanie materiałów budowlanych	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0234	sb	słup betonowy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0235	twm	tylko w miejscu obserwacji	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0236	tdg	typowe dla gatunku	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0237	u	ubytek	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0238	kz	w kolizji z	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0239	wmk	w miejscu kolizji	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0240	wo	w odziomku	pl-PL	dopina	fraza	core	accepted		odziomek			v1.6	0.1.0	
-e0241	wwa	wielopniowa	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0242	wma	• większość masy korony położona asymetrycznie	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0243	wkl	wklęśnięcia	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0244	wzw	• wskazane założenie wiązań	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0245	wyb	wybrzuszenia	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0246	mpd	z możliwymi płytkimi dziuplami	pl-PL	dopina	fraza	core	accepted	x_dziupla				v1.6	0.1.0	
-e0247	zmc	z murem ceglanym	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0248	zwz	z wyciekiem żywicy	pl-PL	dopina	fraza	core	accepted	x_wyciek				v1.6	0.1.0	
-e0249	zoro	zadrzewienie ozdobne z runem okrajowym	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0250	zsro	zadrzewienie spontaniczne z runem okrajowym	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0251	zp	zagęszczenie podłoża	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0252	zak	zakorek	pl-PL	dopina	fraza	core	accepted	x_rozwidlenie				v1.6	0.1.0	
-e0253	zkro	zwarte zakrzewienie z runem okrajowym na obrzeżach	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0254	snp	średnica najgrubszego pedu 23cm,	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0255	zf	żywopłot formowany	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0256	wiw	wklęśnięcia i wybrzuszenia	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0257	as	• asymetryczna	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0258	az	• ażurowa	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0259	ba	bardzo	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0260	blu	• bardzo luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0261	dpnb	• bardzo silne deformacje pnia	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0262	pgzpkg	• bardzo wysokie potencjalne zagrożenie złamaniem pnia, konarów i gałęzi	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0263	pgza	• bardzo wysokie potencjalne zagrożenie złamaniem pnia, konarów i gałęzi	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0264	blw	• budka lęgowa typu A na wysokości 4m	pl-PL	otwiera	fraza	core	accepted	x_budka				v1.6	0.1.0	
-e0265	blw	• budka lęgowa typu A na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_budka				v1.6	0.1.0	
-e0266	bzp	• butelkowate zgrubienie pnia u podstawy	pl-PL	otwiera	fraza	core	accepted	x_butelkowatosc	pień			v1.6	0.1.0	
-e0267	cpp	• częściowo porośnięty Humulus lupulus	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0268	cp	• część przewodników	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0269	cpm	• część przewodników martwa	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0270	cpz	• część przewodników zamiera	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0271	cpzow	• część przewodników zamiera od wierzchołka	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0272	dn	• deformacje nawierzchni w odległości do 5m w stronę	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0273	dpn	• deformacje pnia	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0274	dpnww	• deformacje pnia (wklęśnięcia i wybrzuszenia)	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0275	dpnw	• deformacje pnia (wklęśnięcia)	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0276	dpnzo	• deformacje pnia (zrakowacenia i odrosty)	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct	pień			v1.6	0.1.0	
-e0277	dpnz	• deformacje pnia (zrakowacenia)	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct	pień			v1.6	0.1.0	
-e0278	dpnu	• deformacje pnia przechodzące w ubytki powierzchniowe	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow	pień			v1.6	0.1.0	
-e0279	dpnp	• deformacje podłużne pnia	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0280	dpnpp	• deformacje poprzeczne pnia	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0281	dpw	• deformacje przewodnika	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0282	dl	• dołem luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0283	dm	• drzewo martwe	pl-PL	otwiera	fraza	core	accepted	x_martwe				v1.6	0.1.0	
-e0284	dmu	• drzewo martwe, wskazane usunięcie	pl-PL	otwiera	fraza	core	accepted	x_martwe|x_wskazanie				v1.6	0.1.0	
-e0285	dni	• drzewo nie istnieje	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0286	dkdb	• drzewo o bardzo kruchym drewnie	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0287	do	• drzewo osłabione	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0288	dppd	• drzewo poza pasem drogowym	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0289	dsw	• drzewo stanowi wywrot w stronę W	pl-PL	otwiera	fraza	core	accepted	x_wywrot				v1.6	0.1.0	
-e0290	dsc	• drzewo szczególnie cenne,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0291	du	• drzewo usunięte z korzeniami	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0292	dzf	• drzewo w złym stanie fitosanitarnym, • wskazane usunięcie	pl-PL	kilka_fraz	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0293	dw	• drzewo wycięte	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0294	dzz	• drzewo zaczyna zamierać	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0295	dz	• drzewo zamiera	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0296	dzmf	• drzewo zrośnięte z dwóch osobnikow (męski i żeński)	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0297	dzfm	• drzewo zrośnięte z dwóch osobnikow (żeński i męski)	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0298	dlp	• drzewostan lokalnie przegęszczony,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0299	usp	• duże prawdopodobieństwo ubytku szczelinowego	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0300	dpp	• dwustronne pęknięcie pnia na wysokości od 0.5 do 1.3m	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien	pień			v1.6	0.1.0	
-e0301	dnw	• dziupla na wysokości	pl-PL	otwiera	fraza	core	accepted	x_dziupla				v1.6	0.1.0	
-e0302	fk	• forma krzewiasta	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0303	fn	• forma naturalna	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0304	fnw	• forma naturalna wielopniowa	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0305	fpin	• forma niskopienna,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0306	fod	• forma odroślowa	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0307	fo	• forma odroślowa po wielokrotnym ogłowieniu,	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0308	fpiw	• forma pienna wielopniowa,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0309	fpi	• forma pienna,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0310	fpw	• forma pienna,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0311	gww	• gniazdo wikłacza na wysokości 2.5m	pl-PL	otwiera	fraza	core	accepted	x_gniazdo				v1.6	0.1.0	
-e0312	grw	• gniazdowate rozgałęzienie po ogłowieniu na wysokości 3m	pl-PL	otwiera	fraza	core	accepted	x_gniazdowate_rozgal|x_ostaniec	gałąź			v1.6	0.1.0	
-e0313	grp	• gniazdowate rozgałęzienie po ogłowieniu u podstawy	pl-PL	otwiera	fraza	core	accepted	x_gniazdowate_rozgal|x_ostaniec	gałąź			v1.6	0.1.0	
-e0314	gd	• grupy drzew	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0315	gk	• grupy krzewów	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0316	jpz	• jeden z przewodników złamany na wysokości 4m	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0317	jps	• jeden z przewodników ścięty na wysokości 4m	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia	przewodnik			v1.6	0.1.0	
-e0318	j	• jednostronna	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0319	js	jednostronne	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0320	jpp	• jednostronne pęknięcie pnia na wysokości od 0.5 do 1.3m	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien	pień			v1.6	0.1.0	
-e0321	j10	• jemioła 1-10 osobników w koronie	pl-PL	otwiera	fraza	core	accepted	x_jemiola				v1.6	0.1.0	
-e0322	j20	• jemioła 10-20 osobników w koronie	pl-PL	otwiera	fraza	core	accepted	x_jemiola				v1.6	0.1.0	
-e0323	kmpn	• kolizje między pniami	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0324	kmp	• kolizje między przewodnikami	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0325	kw	• konar wygoniony na wysokości 5m w stronę	pl-PL	otwiera	fraza	core	accepted		konar			v1.6	0.1.0	
-e0326	k	• korona	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0327	kdr	• korona do redukcji	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0328	knw	• korona na wysokości	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0329	kkzb	• korona w kolizji z budynkiem	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0330	kkze	• korona w kolizji z elewacją	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0331	kwo	• korona w odległości 4m od podstawy	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0332	kwy	• korona wychylona do 10N, 8E, 6S, 3W,	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0333	kwy	• korona wychylona do 5N, 5E, 5S, 5W,	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0334	kde	• korona zdeformowana przez cięcia pod linią EN	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia	korona			v1.6	0.1.0	
-e0335	kz2c	• korona złożona z 2 części (3+6m)	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0336	kl	• korona luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona			v1.6	0.1.0	
-e0337	ktoc	• koronę częściowo tworzą odrosty	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0338	kto	• koronę tworzą odrosty	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0339	ktow	• koronę tworzą wieloletnie odrosty	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0340	kp	• korzenie powierzchniowe w promieniu 1.0m	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0341	kp	• korzenie powierzchniowe w promieniu 1.0m na NW i W	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0342	kd	• korzeń duszący od strony N	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0343	luwd	• liczne drobne ubytki wgłębne po wypróchniałych gałęziach	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0344	lpekd	• liczne nietypowe drobne i długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0345	lpek	• liczne nietypowe drobne pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0346	lpekz	• liczne nietypowe drobne pęknięcia z wyciekiem żywicy na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien|x_wyciek				v1.6	0.1.0	
-e0347	lpekw	• liczne nietypowe drobne pęknięcia z wyciekiem żywicy na wysokości od 0.5 do 5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien|x_wyciek				v1.6	0.1.0	
-e0348	lped	• liczne nietypowe długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0349	lon	• liczne odrosty u podstawy	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0350	lor	• liczne ostre rozwidlenia z wadami budowy z zakorkiem na wysokości 0.3 do 2m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0351	log	• liczne owocniki grzybów	pl-PL	otwiera	fraza	core	accepted	x_grzyb				v1.6	0.1.0	
-e0352	lzow	• liczne pędy zamierają od wierzchołka	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0353	lupe	• liczne ubytki powierzchniowe	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0354	lup	• liczne ubytki powierzchniowe na wysokości od 0 do 1.5m, do 3cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0355	lun	• liczne ubytki powierzchniowe u podstawy, łącznie 10 cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0356	luwk	• liczne ubytki wgłębne po wypróchniałych gałęziach	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0357	luk	• liczne ubytki po wyciętych konarach z wypróchnieniem	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0358	lusg	• liczne ubytki po ściętych gałeziach	pl-PL	otwiera	fraza	core	accepted	x_ciecia				v1.6	0.1.0	
-e0359	lpg	• liczne ubytki po ściętych gałęziach, zarastajace	pl-PL	otwiera	fraza	core	accepted	x_ciecia				v1.6	0.1.0	
-e0360	lpgw	• liczne ubytki po ściętych gałęziach, zarastajace, z wypróchnieniem	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_rozklad_pct				v1.6	0.1.0	
-e0361	lupp	• liczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow				v1.6	0.1.0	
-e0362	wlp	• liczne wysięki z pnia	pl-PL	otwiera	fraza	core	accepted	x_wyciek				v1.6	0.1.0	
-e0363	lsd	• liczne ślady rozkucia przez dzięcioły	pl-PL	otwiera	fraza	core	accepted	x_dzieciol				v1.6	0.1.0	
-e0364	lsrd	• liczne ślady rozkucia przez dzięcioły na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_dzieciol				v1.6	0.1.0	
-e0365	lsb	• liczne ślady uszkodzeń przez bobry na wysokości od 0 do 1.0m	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct				v1.6	0.1.0	
-e0366	lk	• liście karłowate	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0367	lu	• luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0368	msn	• miejsce szczepienia u nasady	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0369	msw	• miejsce szczepieńia na wysokości 1m	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0370	mprz	• silnie ażurowa	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0371	pms	• możliwa pozostałość miejsca szczepienia,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0372	mn	• możliwy nasyp w strefie korzeniowej od strony N, W, S,	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m				v1.6	0.1.0	
-e0373	mdr	• młode drzewo	pl-PL	otwiera	fraza	core	accepted	x_mlode				v1.6	0.1.0	
-e0374	mno	• młode nasadzenie, opalikowanie	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0375	mnou	• młode nasadzenie, opalikowanie uszkodzone	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0376	mln	• młode nasadzenie, opalikowanie, opaski luźne	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce|x_defoliacja	podstawa			v1.6	0.1.0	
-e0377	mnow	• młode nasadzenie, opalikowanie, opaski wrzynają się w pień	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce	podstawa			v1.6	0.1.0	
-e0378	mpz	• młode przyrosty zamierają	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0379	nkt	• nabiegi korzeniowe typowe dla gatunku,	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_wydatne	korzenie			v1.6	0.1.0	
-e0380	nku	• nabiegi korzeniowe uszkodzone od strony	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_uszk	korzenie			v1.6	0.1.0	
-e0381	np	• nasadzenia prywatne	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0382	no	• naturalny odrost korzeniowy drzewa sąsiedniego,	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0383	nss	• nie stanowi skupiska w myśl ustawy o ochronie przyrody,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0384	npekd	• nieliczne nietypowe drobne i długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0385	npek	• nieliczne nietypowe drobne pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0386	nped	• nieliczne nietypowe długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0387	nzow	• nieliczne pędy zamierają od wierzchołka	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0388	nupo	• nieliczne ubytki powierzchniowe po oczyszczeniu, do 3cm średnicy	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0389	nupp	• nieliczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow				v1.6	0.1.0	
-e0390	ng	• nieregularna, • gęsta	pl-PL	kilka_fraz	fraza	core	accepted					v1.6	0.1.0	
-e0391	nl	• nieregularna, • luźna	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0392	nla	• nieregularna, • luźna, • ażurowa	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0393	nn	• nowe nasadzenia	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0394	nnoz	• nowe nasadzenia, • opalikowanie zdemontowane	pl-PL	kilka_fraz	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0395	nno	• nowe nasadzenia, • opalikowanie, • opasek brak	pl-PL	kilka_fraz	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0396	otk	• obniżenie terenu wokół pnia na głębokość ok. 20cm,	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct				v1.6	0.1.0	
-e0397	ooo	• obwody pni oszacowane na podstawie średnicy	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0398	od	• odgięty do 15°N na wysokości 2m	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0399	odp	• odgięty do pionu na wysokości 2m	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0400	oup	• odrosty u podstawy	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0401	ozp	• odrosty z pnia	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0402	nko	• odsłonięte nabiegi korzeniowe,	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0403	osk	• odsłonięty system korzeniowy	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0404	okzb	• odziomek w kolizji z budynkiem	pl-PL	otwiera	fraza	core	accepted		odziomek			v1.6	0.1.0	
-e0405	okze	• odziomek w kolizji z elewacją	pl-PL	otwiera	fraza	core	accepted		odziomek			v1.6	0.1.0	
-e0406	oglw	• ogłowiony na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0407	ozd	• opaska z drutu stalowego na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0408	ozk	• opaska z kabla dwużyłowego na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0409	ozw	• opaska zaciskowa wrzyna się w pień	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0410	owp	• opaska ze sznurka do bielizny wrośnięta w pień na wysokości 1.6m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0411	ozss	• opaska ze sznurka do bielizny z linka stalową na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0412	ow	• osadzona wysoko	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0413	opo	• osobnik po dawnym ogłowieniu	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0414	opm	• ostatni pień martwy	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0415	orw	• ostre rozwidlenie na wysokości 0.5m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0416	orw	• ostre rozwidlenie na wysokości 2.5m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0417	orww	• ostre rozwidlenie na wysokości 3m, • wady budowy w rozwidleniu (zakorek, wybrzuszenia),	pl-PL	kilka_fraz	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0418	orp	• ostre rozwidlenie u podstawy	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0419	orws	• ostre rozwidlenie z silnymi wadami budowy (zakorek, wybrzuszenia, wklęśnięcia) na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0420	orw	• ostre rozwidlenie z wadami budowy na wysokości 0.5m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie			v1.6	0.1.0	
-e0421	ozb	• otoczenie zakryte przez odpady pobudowlane	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0422	ogw	• owocniki grzybów na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	core	accepted	x_grzyb				v1.6	0.1.0	
-e0423	ogwp	• owocniki grzybów pasożytniczych na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	core	accepted	x_grzyb				v1.6	0.1.0	
-e0424	ogws	• owocniki grzybów saprotroficznych na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	core	accepted	x_grzyb				v1.6	0.1.0	
-e0425	ok	• owocowanie kompensacyjne	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0426	pkzb	• pien w kolizji z budynkiem	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0427	p	• pień	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0428	pon	• pień odchylony do 15°N od wysokości 2m	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień			v1.6	0.1.0	
-e0429	ppn	• pień pochylony 15°N	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień			v1.6	0.1.0	
-e0430	ppno	• pień pochylony 15°N i odgięty W	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień			v1.6	0.1.0	
-e0431	pps	• pień przerasta przez siatkę ogrodzeniową na wysokości od 0.2 do 2.0m	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce	pień			v1.6	0.1.0	
-e0432	pkze	• pień w kolizji z elewacją	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0433	ppks	• pień w potencjalnej kolizji ze skrajnią drogową	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0434	pwn	• pień wypróchniały u nasady,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	pień			v1.6	0.1.0	
-e0435	plw	• pień łukowato wygięty na wysokości 1m	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0436	plp	• pień łukowato wygięty u podstawy w stronę	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0437	ozzp	• pnie 2-5 stanowią odrosty z poziomego zakorzenionego pnia w stronę W w odległości do 1m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	pień			v1.6	0.1.0	
-e0438	ppne	• pnie pochylone 15-30°N	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień			v1.6	0.1.0	
-e0439	ppse	• pnie przerastają przez siatkę ogrodzeniową na wysokości od 0.2 do 2.0m	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce	pień			v1.6	0.1.0	
-e0440	prs	• pnie rozchylają się 15°N+S	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0441	ppr	• pnie rozchylone promieniscie pod kątem 15°	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0442	prp	• pnie rozchylone promieniście	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0443	prp	• pnie rozchylone promieniście pod kątem 15°	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0444	pss	• pnie skręcone spiralnie	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0445	pwop	• pnie wypróchniałe od podstawy	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	pień			v1.6	0.1.0	
-e0446	plnn	• pnie łukowato wygięte u nasady	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0447	pckd	• po cięciach korygujących w dolnej części korony	pl-PL	otwiera	fraza	core	accepted	x_ciecia				v1.6	0.1.0	
-e0448	pcs	• po cięciach sanitarnych	pl-PL	otwiera	fraza	core	accepted	x_ciecia				v1.6	0.1.0	
-e0449	kprc	• po częściowej redukcji	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0450	pnr	• po niedawnej redukcji w górnej części korony	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0451	kprg	• po redukcji od góry	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0452	kprgl	• po redukcji od góry pod linią energetyczną	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0453	kpr	• po redukcji w całej objętości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0454	kprs	• po silnej redukcji w całej objętości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0455	ppp	po stronie przeciwnej do pochylenia	pl-PL	dopina	fraza	core	accepted	x_pochylenie				v1.6	0.1.0	
-e0456	pum	po uszkodzeniu mechanicznym	pl-PL	dopina	fraza	core	accepted	x_nekroza_pct				v1.6	0.1.0	
-e0457	kpo	• po wielokrotnym ogłowieniu	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0458	pwk	• po wyłamanym konarze	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_konar	konar			v1.6	0.1.0	
-e0459	pcd	• podejrzenie choroby drewna	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0460	pcdc	• podejrzenie choroby drewna (czyreń sosnowy)	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie		porodaedalea_pini		v1.6	0.1.0	
-e0461	pcdz	• podejrzenie choroby drewna w zaawansowanym stadium	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0462	pcdw	• podejrzenie choroby drewna we wczesnym stadium	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0463	puko	• podejrzenie ubytku kominowego	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0464	pcdz	• podejrzenie zaawansowanej choroby drewna	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0465	pczz	• podejrzenie zasiedlenia przez czyrenia sosnowego w zaawansowan stadium,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie		porodaedalea_pini		v1.6	0.1.0	
-e0466	pczw	• podejrzenie zasiedlenia przez czyrenia sosnowego we wczesnym stadium,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie		porodaedalea_pini		v1.6	0.1.0	
-e0467	pdw	• podkrzesany do wysokości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0468	pdws	• podkrzesany do wysokości 5m od strony ścieżki	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0469	pdws	• podkrzesany do wysokości 5m od strony ścieżki rowerowej	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0470	pw	• podlewany workiem	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0471	pkzd	• podstawa w kolizji z drzewem sąsiednim	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0472	pzz	• podstawa zasypana ziemią	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m	podstawa			v1.6	0.1.0	
-e0473	ppd	• podłużne dwustronne pęknięcie pnia na wysokości od 0.2 do 3m od strony S i N	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0474	ppj	• podłużne jednostronne pęknięcie pnia na wysokości od 0.2 do 3m od strony S	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0475	pln	• pomiar lokalizacji pnia od strony N	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0476	pls	• pomiar lokalizacji pnia od strony S	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0477	pnw	• pomiar obwodow pni na wysokości 0.5m	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0478	pzpp	• pomiar obwodow pni łącznie z pędami pnącza	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0479	pwr	• pomiar obwodów pni w promieniu 1.3m od punktu zakorzenienia	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie				v1.6	0.1.0	
-e0480	por	• porośnięty	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0481	pch	• porośnięty chmielem 50%	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0482	ppcv	• porośnięty przez Clematis vitalba	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0483	ppef	• porośnięty przez Euonymus fortunei	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0484	pphh	• porośnięty przez Hedera helix	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0485	pphl	• porośnięty przez Humulus lupulus	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0486	pppi	• porośnięty przez Parthenocissus inserta	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0487	ppi	• porośnięty przez Parthenocissus inserta w 50%	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0488	pzp	• postawa zasypana przez	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m				v1.6	0.1.0	
-e0489	pzz	• postawa zasypana ziemią z nasypu	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m				v1.6	0.1.0	
-e0490	c50	• posusz drobny 50%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0491	c	• posusz drobny 5%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0492	c1	• posusz drobny <5%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0493	cs	• posusz drobny i średni 10%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0494	csg	• posusz drobny, średni, gruby 10%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0495	pdk	• posusz w dolnej części korony	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0496	sg	• posusz średni i gruby 10%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy				v1.6	0.1.0	
-e0497	pgrz	• potencjalne zagrożenie rozłamaniem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0498	pzw	• potencjalne zagrożenie wywrotem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0499	pgw	• potencjalne zagrożenie wywrotem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0500	pgz	• potencjalne zagrożenie złamaniem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0501	pgzk	• potencjalne zagrożenie złamaniem konarów	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0502	pgzp	• potencjalne zagrożenie złamaniem pnia	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0503	pgzs	• potencjalne zagrożenie złamaniem posuszu	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem				v1.6	0.1.0	
-e0504	puk	• potencjalny ubytek kieszeniowy w rozwidleniu	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie				v1.6	0.1.0	
-e0505	puko	• potencjalny ubytek kominowy wewnątrz pnia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie				v1.6	0.1.0	
-e0506	pto	• poza terenem opracowania	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0507	psp1b	• pozostałości ściętego przez bobry pnia o średnicy 5 cm	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0508	gnw	• pozostałości gniazda na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_gniazdo				v1.6	0.1.0	
-e0509	pmp1	• pozostałości martwego pnia o średnicy	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0510	pmp	• pozostałości martwych pni o średnicy	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0511	swp	• pozostałości siatki metalowej wrośnięte w pień na wysokości od 0.0 do 1.5m	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0512	pwp1	• pozostałości wypróchniałego pnia o średnicy 20 cm	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	pień			v1.6	0.1.0	
-e0513	pwp	• pozostałości wypróchniałych pni o srednicach	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0514	pwlp	• pozostałości wyłamanych pni o średnicy	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0515	zrt	• pozostałości zmian rzędnych terenu w strefie korzeniowej (nasyp +0.3m)	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m				v1.6	0.1.0	
-e0516	zrtn	• pozostałości zmian rzędnych terenu w strefie korzeniowej (nasyp +0.3m)	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m				v1.6	0.1.0	
-e0517	zrtw	• pozostałości zmian rzędnych terenu w strefie korzeniowej (wykop -0.3m)	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct				v1.6	0.1.0	
-e0518	pzgk	• pozostałości złamanych gałęzi i konarów na wysokości od 18m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_galaz	gałąź			v1.6	0.1.0	
-e0519	pzk	• pozostałości złamanych konarów	pl-PL	otwiera	fraza	core	accepted		konar			v1.6	0.1.0	
-e0520	psp1	• pozostałości ściętego pnia o średnicy 5 cm	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0521	psp	• pozostałości ściętych pni o średnicy	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0522	pfw	• prowadzenie w formie wielopniowej	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0523	pup	przechodzące w ubytki powierzchniowe	pl-PL	dopina	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0524	pusz	przechodzące w ubytki szczelinowe	pl-PL	dopina	fraza	core	accepted	x_ubytek_rynnowy				v1.6	0.1.0	
-e0525	pus	przechodzące w ubytki szczelinowe	pl-PL	dopina	fraza	core	accepted	x_ubytek_rynnowy				v1.6	0.1.0	
-e0526	puww	przechodzące w ubytki wgłębne	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0527	puw	przechodzące w ubytki wgłębne	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0528	pkp	• przecięte korzenie powierzchniowe w odległości 1m od pnia w stronę	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_pct	korzenie			v1.6	0.1.0	
-e0529	pks	• przecięte korzenie szkieletowe w odległości 0.5m od strony N	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_pct	korzenie			v1.6	0.1.0	
-e0530	pol	• przedwcześnie opadłe liście	pl-PL	otwiera	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0531	ppso	• przerasta przez siatkę ogrodzeniową,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce				v1.6	0.1.0	
-e0532	pm	• przewodnik martwy	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0533	pu	• przewodnik uszkodzony	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0534	pz	• przewodnik zdeformowany	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0535	pk	• przyrosty karłowate	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0536	psi	• przyrosty silne	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0537	ps	• przyrosty słabe	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0538	pwo	• próchnieje w odziomku	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	odziomek			v1.6	0.1.0	
-e0539	rg	• regularna, • gęsta	pl-PL	kilka_fraz	fraza	core	accepted					v1.6	0.1.0	
-e0540	rl	• regularna, • luźna	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0541	rla	• regularna, • luźna, • ażurowa	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja				v1.6	0.1.0	
-e0542	rbk	• resztki pobudowlane w zasięgu korony	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0543	upwr	• rozległy ubytek powierzchniowy na wysokości od 0.1 do 2.5m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0544	uwwr	• rozległy ubytek z wypróchnieniem na wysokości 1m,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0545	rnw	• rozłamany na wysokości 0.5m na 2 części,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0546	rnk	• rośnie na krawędzi niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0547	rnkw	• rośnie na krawędzi stoku zbiornika wodnego	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0548	rns	• rośnie na skarpie niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0549	rnsr	• rośnie na skarpie rowu	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0550	rnsz	• rośnie na szczycie niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0551	pokk	• rośnie pod koronami drzew sąsiednich	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0552	pok	• rośnie pod koroną drzewa sąsiedniego	pl-PL	otwiera	fraza	core	accepted		korona			v1.6	0.1.0	
-e0553	rup	• rośnie u podstawy niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0554	zwc	• rośnie w częściowym zwarciu	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0555	zw	• rośnie w zwarciu	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0556	sam	• samosiew	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0557	dpns	• silne deformacje pnia	pl-PL	otwiera	fraza	core	accepted		pień			v1.6	0.1.0	
-e0558	asi	• silnie asymetryczna	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0559	ssz	• slad szczepienia na wysokości 1.8m	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0560	szr	• slady złamania lub redukcji przewodników na wysokości 4m	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0561	skb	• strefa korzeniowa bez ograniczeń	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0562	sko	• strefa korzeniowa ograniczona	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0563	sko1b	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez budynek	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0564	sko2	• strefa korzeniowa ograniczona z 2 stron silnie w odległości 0.5m przez przedept i nawierzchnię	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0565	skoz	• strefa korzeniowa ograniczona z 1 strony przez zagęszczenie podłoża	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0566	sko1o	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez cokół ogrodzenia	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0567	sko1d	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez drzewo sąsiednie	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0568	sko1ns	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nasyp	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m	strefa korzeniowa			v1.6	0.1.0	
-e0569	sko1na	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię asfaltową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0570	sko1n	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię betonową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0571	sko1nkb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez kostkę betonową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0572	sko1p	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez przedept	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0573	sko1sb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez słup betonowy	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0574	sko3	• strefa korzeniowa ograniczona z 3 stron silnie w odległości 0.5m przez kostkę betonową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0575	sko4o	• strefa korzeniowa ograniczona z 4 stron przez odpady pobudowlane	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0576	sko4	• strefa korzeniowa ograniczona z 4 stron przez zagęszczenie podłoża	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0577	sko2z	• strefa korzeniowa ograniczona z dwóch stron przez zagęszczenie podłoża	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0578	sko4pb	• strefa korzeniowa silnie ograniczona z 4 stron przez odpady pobudowlane,	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0579	sykoc	• system korzeniowy częściowo odsłonięty	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0580	syko	• system korzeniowy odsłonięty w 40% od strony W	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0581	sykw	• system korzeniowy wyniesiony po stronie N	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0582	sz	• szczątkowa	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0583	twp	• teren wyniesiony po stronie przeciwnej do pochylenia	pl-PL	otwiera	fraza	core	accepted	x_pochylenie				v1.6	0.1.0	
-e0584	two	• tworzona przez odrosty	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0585	usg	• ubytek po ściętej gałęzi,na wysokości 2m, średnica 5cm, próchnieje	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_rozklad_pct				v1.6	0.1.0	
-e0586	upsp	• ubytek po ściętym pniu o średnicy 15cm na wysokości 1m	pl-PL	otwiera	fraza	core	accepted	x_ciecia				v1.6	0.1.0	
-e0587	up	• ubytek powierzchniowy	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0588	upp	• ubytek powierzchniowy u podstawy	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0589	upwc	• ubytek powierzchniowy na wysokości od 0.1 do 1.5m, 10cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0590	upw	• ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0591	uwwz	• ubytek wgłębny na wysokości od 0.1 do 0.6m, 5cm, zarastajacy	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_rozklad_pct				v1.6	0.1.0	
-e0592	uww	• ubytek wgłębny na wysokości od 0.5 do 0.8m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0593	uwwk	• ubytek wgłębny na wysokości od 0.5 do 0.8m, 30% obwodu pnia, po wyłamanym konarze	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_konar|x_rozklad_pct				v1.6	0.1.0	
-e0594	uwd	• ubytek wgłębny z deformacją pnia po kolizji z elementem betonowym na wysokości 1m,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0595	upuk	• ubytki powierzchniowe po usunięciu konarów	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow				v1.6	0.1.0	
-e0596	upukw	• ubytki powierzchniowe po usunięciu konarów z początkiem wypróchnienia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct|x_ubytek_pow				v1.6	0.1.0	
-e0597	uwwy	• ubytki wgłębne z wypróchnieniem na wysokości od 0.5 do 0 6m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0598	ukp	• uszkodzone korzenie powierzchniowe w odległości 1m od pnia w stronę	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_uszk	korzenie			v1.6	0.1.0	
-e0599	ukp2	• uszkodzone korzenie powierzchniowe w odległości 2m od pnia	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_uszk	korzenie			v1.6	0.1.0	
-e0600	umb	• uszkodzone mechanicznie przez bobry	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct				v1.6	0.1.0	
-e0601	kzd	w kolizji z drzewem sąsiednim	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0602	kzb	w kolizji z fundamentami budynku	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0603	kzl	w kolizji z latarnią	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0604	kzle	w kolizji z linią energetyczną	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0605	kzlt	w kolizji z linią telefoniczną	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0606	kzdm	w kolizji z martwym przewodnikiem drzewa sąsiedniego	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0607	kznk	w kolizji z nawierzchnią z kostki betonowej	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0608	kzo	w kolizji z ogrodzeniem	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0609	kzp	w kolizji z przewodami	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0610	kzda	w kolizji ze dachem	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0611	kzop	w kolizji ze oprawą oświetleniową	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0612	kzs	w kolizji ze słupem	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0613	pkz	w potencjalnej kolizji z	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0614	kzdp	w potencjalnej kolizji z drzewem sąsiednim	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0615	kzlep	w potencjalnej kolizji z linią energetyczną	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0616	wbd	• wady budowy w rozwidleniu	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie				v1.6	0.1.0	
-e0617	wfo	• wielopniowa forma odroślowa po ogłowieniu u podstawy	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0618	wd	• wierzchołek zdeformowany	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0619	wpzow	• większość przewodników zamiera od wierzchołka	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0620	we	• wskazana ekspertyza	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0621	wob	• wskazana obserwacja	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0622	wrk	• wskazana redukcja korony	pl-PL	otwiera	fraza	core	accepted	x_wskazanie	korona			v1.6	0.1.0	
-e0623	wck	• wskazane cięcia korekcyjne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0624	wcku	• wskazane cięcia korekcyjne (usunięcie pnia nr. )	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0625	wcr	• wskazane cięcia redukcyjne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0626	wog	• wskazane cięcia redukcyjne (ogłowienie) i prowadzenie w formie odroślowej	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0627	wcs	• wskazane cięcia sanitarne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0628	wlrd	• wskazane lokalne rozgęszczenie drzewostanu	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0629	woo	• wskazane odnowienie metodą odroślową	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0630	wrd	• wskazane rozgęszczenie drzewostanu wokół korony,	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0631	wcrs	• wskazane silne cięcia redukcyjne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0632	wu	• wskazane usunięcie	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0633	wupr	• wskazane uwzględnienie przy przerzedzeniu drzewostanu	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0634	wws	• wskazane wyznaczenie strefy bezpieczeństwa	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0635	wwsb	• wskazane wyznaczenie strefy bezpieczeństwa	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0636	wdm	• wskazany dalszy monitoring	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0637	wm	• wskazany monitoring	pl-PL	otwiera	fraza	core	accepted	x_wskazanie				v1.6	0.1.0	
-e0638	wnk	• wydatne nabiegi korzeniowe	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_wydatne	korzenie			v1.6	0.1.0	
-e0639	ws	• wysięk	pl-PL	otwiera	fraza	core	accepted	x_wyciek				v1.6	0.1.0	
-e0640	wzp	• wysięki z pnia	pl-PL	otwiera	fraza	core	accepted	x_wyciek	pień			v1.6	0.1.0	
-e0641	wwo	• wzrost na wierzchołku osłabiony	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0642	zdw	• zaburzona dominacja wierzchołkowa	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0643	za	• zamiera	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0644	zow	• zamiera od wierzchołka	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0645	upwz	• zarastający ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 20%obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow				v1.6	0.1.0	
-e0646	upwzc	• zarastający ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 20cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow				v1.6	0.1.0	
-e0647	zgw	• zawieszona gałąź na wysokości 6m	pl-PL	otwiera	fraza	core	accepted	x_galaz_zawieszona	gałąź			v1.6	0.1.0	
-e0648	zs5	• założone sączki fi 5mm	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0649	zwe	• założone wiązania elastyczne	pl-PL	otwiera	fraza	core	accepted	x_wiazanie				v1.6	0.1.0	
-e0650	zws	• założone wiązania sztywne	pl-PL	otwiera	fraza	core	accepted	x_wiazanie				v1.6	0.1.0	
-e0651	zfo	• zdeformowana forma odroślowa po wielokrotnym ogławianiu u podstawy	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0652	zprc	• zdeformowana po częściowej redukcji	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0653	zpo	• zdeformowana po ogłowieniu	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0654	zpr	• zdeformowana po redukcji	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0655	zsw	ze smolistym wysiękiem	pl-PL	dopina	fraza	core	accepted	x_wyciek				v1.6	0.1.0	
-e0656	znw	• złamany na wysokości	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0657	z2c	• złożona z 2 części	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0658	z3c	• złożona z 3 części	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0659	z4c	• złożona z 4 części	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0660	zzwc	• złożona z wielu części	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0661	snw	• ścięty na wysokości 2m	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0662	snw	• ścięty na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia				v1.6	0.1.0	
-e0663	spo	• ślady po ogłowieniu na wysokości płotu 2.2m	pl-PL	otwiera	fraza	core	accepted	x_ostaniec				v1.6	0.1.0	
-e0664	szk	• ślady po złamanych konarach na wysokości 10m,	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0665	srb	• ślady robót budowlanych w zasięgu strefy korzeniowej	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct				v1.6	0.1.0	
-e0666	srz	• ślady robót ziemnych w strefie korzeniowej,	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct				v1.6	0.1.0	
-e0667	srd	• ślady rozkucia przez dzięcioły na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_dzieciol				v1.6	0.1.0	
-e0668	z	• żeński	pl-PL	otwiera	fraza	core	accepted					v1.6	0.1.0	
-e0669	znwb	z niewielkimi wadami budowy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0670	zswb	z silnymi wadami budowy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0671	zbswb	z bardzo silnymi wadami budowy	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0672	rwz	z zakorkiem	pl-PL	dopina	fraza	core	accepted	x_rozwidlenie				v1.6	0.1.0	
-e0673	rwk	z kieszenią	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0674	rwp	z pęknięciem	pl-PL	dopina	fraza	core	accepted	x_pekniecie_pien				v1.6	0.1.0	
-e0675	rwr	z rozkładem	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct				v1.6	0.1.0	
-e0676	rww	z wyciekiem	pl-PL	dopina	fraza	core	accepted	x_wyciek				v1.6	0.1.0	
-e0677	wys	wysokie	pl-PL	dopina	fraza	core	accepted					v1.6	0.1.0	
-e0678	popu	Populus	pl-PL	takson	takson	core	accepted			populus		v1.6	0.1.0	
-e0679	opmi	(opieńka miodowa)	pl-PL	dopina	fraza	core	accepted	x_grzyb		armillaria_mellea		v1.6	0.1.0	
-e0680	zols	(żółciak siarkowy)	pl-PL	dopina	fraza	core	accepted	x_grzyb		laetiporus_sulphureus		v1.6	0.1.0	
-e0681	plzi	(płomiennica zimowa)	pl-PL	dopina	fraza	core	accepted	x_grzyb		flammulina_velutipes		v1.6	0.1.0	
-e0682	pds	• podstawa	pl-PL	otwiera	fraza	core	accepted		podstawa			v1.6	0.1.0	
-e0683	odz	• odziomek	pl-PL	otwiera	fraza	core	accepted		odziomek			v1.6	0.1.0	
-e0684	kon	• konar	pl-PL	otwiera	fraza	core	accepted		konar			v1.6	0.1.0	
-e0685	prz	• przewodnik	pl-PL	otwiera	fraza	core	accepted		przewodnik			v1.6	0.1.0	
-e0686	kor	• korzenie	pl-PL	otwiera	fraza	core	accepted		korzenie			v1.6	0.1.0	
-e0687	sk	• strefa korzeniowa	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa			v1.6	0.1.0	
-e0688	bcd	• bez cech diagnostycznych (strefa korzeniowa, pień, korona obejrzane)	pl-PL	otwiera	fraza	core	accepted					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0689	zso	z 1 strony w odległości 2m przez	pl-PL	dopina	fraza	core	accepted					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0690	kwp	• krzywizna wielostronna pnia	pl-PL	otwiera	fraza	core	accepted		pień			dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0691	wwst	we wczesnym stadium	pl-PL	dopina	fraza	core	accepted					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0692	wzst	w zaawansowanym stadium	pl-PL	dopina	fraza	core	accepted					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0693	idp	i deformacjami pnia	pl-PL	dopina	fraza	core	accepted		pień			dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0694	kig	konarów i gałęzi	pl-PL	dopina	fraza	core	accepted		konar			dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0695	usk	• uszkodzenia 5% systemu korzeniowego	pl-PL	otwiera	fraza	core	accepted					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0696	wcsm	• wskazane cięcia sanitarne, • wskazany monitoring	pl-PL	kilka_fraz	fraza	core	accepted	x_wskazanie				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0697	cswc	• posusz drobny i średni 10%, • wskazane cięcia sanitarne	pl-PL	kilka_fraz	fraza	core	accepted	x_susz_galeziowy|x_wskazanie				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0698	zwp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego	pl-PL	kilka_fraz	fraza	core	accepted					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0699	zwpp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego, • pień pochylony 15°N	pl-PL	kilka_fraz	fraza	core	accepted	x_pochylenie				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0700	pdwn	• podkrzesany do wysokości 3m, • nieliczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	kilka_fraz	fraza	core	accepted	x_ciecia|x_ubytek_pow|x_zabieg_historia				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0701	pdwl	• podkrzesany do wysokości 3m, • liczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	kilka_fraz	fraza	core	accepted	x_ciecia|x_ubytek_pow|x_zabieg_historia				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0702	dlpu	• drzewostan lokalnie przegęszczony, • wskazane usunięcie	pl-PL	kilka_fraz	fraza	core	accepted	x_wskazanie				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
-e0703	zwzc	z wyciekiem żywicy na wysokości od 0.1 do 2.5m, • podejrzenie choroby drewna (czyreń sosnowy)	pl-PL	kilka_fraz	fraza	core	accepted	x_rozklad_podejrzenie|x_wyciek		porodaedalea_pini		dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+entry_id	shortcut	text	language	role	type	tier	status	engine_tags	organ	taxon_id	core_link	contexts	replaced_by	source	since	note
+e0001	czso	(czyreń sosnowy)	pl-PL	dopina	fraza	core	accepted	x_grzyb		porodaedalea_pini				v1.6	0.1.0	
+e0002	pob	(pniarek obrzeżony)	pl-PL	dopina	fraza	core	accepted	x_grzyb		fomitopsis_pinicola				v1.6	0.1.0	
+e0003	pop	20% obwodu pnia	pl-PL	dopina	fraza	core	accepted		pień					v1.6	0.1.0	
+e0004	aba	Abies alba	pl-PL	takson	takson	core	accepted			abies_alba				v1.6	0.1.0	
+e0005	abc	Abies concolor	pl-PL	takson	takson	core	accepted			abies_concolor				v1.6	0.1.0	
+e0006	abk	Abies koreana	pl-PL	takson	takson	core	accepted			abies_koreana				v1.6	0.1.0	
+e0007	abn	Abies nordmanniana	pl-PL	takson	takson	core	accepted			abies_nordmanniana				v1.6	0.1.0	
+e0008	aca	Acer campestre	pl-PL	takson	takson	core	accepted			acer_campestre				v1.6	0.1.0	
+e0009	an	Acer negundo	pl-PL	takson	takson	core	accepted			acer_negundo				v1.6	0.1.0	
+e0010	apl	Acer platanoides	pl-PL	takson	takson	core	accepted			acer_platanoides				v1.6	0.1.0	
+e0011	aps	Acer pseudoplatanus	pl-PL	takson	takson	core	accepted			acer_pseudoplatanus				v1.6	0.1.0	
+e0012	apsp	Acer pseudoplatanus 'Purpureum'	pl-PL	takson	takson	core	accepted			acer_pseudoplatanus_purpureum				v1.6	0.1.0	
+e0013	acr	Acer rubrum	pl-PL	takson	takson	core	accepted			acer_rubrum				v1.6	0.1.0	
+e0014	acs	Acer saccharinum	pl-PL	takson	takson	core	accepted			acer_saccharinum				v1.6	0.1.0	
+e0015	act	Acer tataricum	pl-PL	takson	takson	core	accepted			acer_tataricum				v1.6	0.1.0	
+e0016	at	Acer tataricum	pl-PL	takson	takson	core	accepted			acer_tataricum				v1.6	0.1.0	
+e0017	ah	Aesculus hippocastanum	pl-PL	takson	takson	core	accepted			aesculus_hippocastanum				v1.6	0.1.0	
+e0018	aila	Ailanthus altissima	pl-PL	takson	takson	core	accepted			ailanthus_altissima				v1.6	0.1.0	
+e0019	alg	Alnus glutinosa	pl-PL	takson	takson	core	accepted			alnus_glutinosa				v1.6	0.1.0	
+e0020	ag	Alnus glutinosa	pl-PL	takson	takson	core	accepted			alnus_glutinosa				v1.6	0.1.0	
+e0021	bet	Berberis thunbergii	pl-PL	takson	takson	core	accepted			berberis_thunbergii				v1.6	0.1.0	
+e0022	bev	Berberis vulgaris	pl-PL	takson	takson	core	accepted			berberis_vulgaris				v1.6	0.1.0	
+e0023	bp	Betula pendula	pl-PL	takson	takson	core	accepted			betula_pendula				v1.6	0.1.0	
+e0024	bpu	Betula pubescens	pl-PL	takson	takson	core	accepted			betula_pubescens				v1.6	0.1.0	
+e0025	bus	Buxus sempervirens	pl-PL	takson	takson	core	accepted			buxus_sempervirens				v1.6	0.1.0	
+e0026	cb	Carpinus betulus	pl-PL	takson	takson	core	accepted			carpinus_betulus				v1.6	0.1.0	
+e0027	celo	Celtis occidentalis	pl-PL	takson	takson	core	accepted			celtis_occidentalis				v1.6	0.1.0	
+e0028	chs	Chaenomeles speciosa	pl-PL	takson	takson	core	accepted			chaenomeles_speciosa				v1.6	0.1.0	
+e0029	chl	Chamaecyparis lawsoniana	pl-PL	takson	takson	core	accepted			chamaecyparis_lawsoniana				v1.6	0.1.0	
+e0030	chn	Chamaecyparis nootkatensis	pl-PL	takson	takson	core	accepted			chamaecyparis_nootkatensis				v1.6	0.1.0	
+e0031	chp	Chamaecyparis pisifera	pl-PL	takson	takson	core	accepted			chamaecyparis_pisifera				v1.6	0.1.0	
+e0032	clev	Clematis vitalba	pl-PL	takson	takson	core	accepted			clematis_vitalba				v1.6	0.1.0	
+e0033	coa	Cornus alba	pl-PL	takson	takson	core	accepted			cornus_alba				v1.6	0.1.0	
+e0034	cos	Cornus sanguinea	pl-PL	takson	takson	core	accepted			cornus_sanguinea				v1.6	0.1.0	
+e0035	csa	Cornus sanguinea	pl-PL	takson	takson	core	accepted			cornus_sanguinea				v1.6	0.1.0	
+e0036	ca	Corylus avellana	pl-PL	takson	takson	core	accepted			corylus_avellana				v1.6	0.1.0	
+e0037	cco	Corylus colurna	pl-PL	takson	takson	core	accepted			corylus_colurna				v1.6	0.1.0	
+e0038	coh	Cotoneaster horizontalis	pl-PL	takson	takson	core	accepted			cotoneaster_horizontalis				v1.6	0.1.0	
+e0039	col	Cotoneaster lucidus	pl-PL	takson	takson	core	accepted			cotoneaster_lucidus				v1.6	0.1.0	
+e0040	cot	Cotoneaster sp.	pl-PL	takson	takson	core	accepted			cotoneaster_sp				v1.6	0.1.0	
+e0041	crm	Crataegus monogyna	pl-PL	takson	takson	core	accepted			crataegus_monogyna				v1.6	0.1.0	
+e0042	cm	Crataegus monogyna	pl-PL	takson	takson	core	accepted			crataegus_monogyna				v1.6	0.1.0	
+e0043	ela	Elaeagnus angustifolia	pl-PL	takson	takson	core	accepted			elaeagnus_angustifolia				v1.6	0.1.0	
+e0044	euo	Euonymous	pl-PL	takson	takson	core	deprecated			euonymus			e0704	v1.6	0.1.0	pisownia błędna; poprawiona w e0704
+e0045	eve	Euonymous europaea	pl-PL	takson	takson	core	deprecated			euonymus_europaeus			e0705	v1.6	0.1.0	pisownia błędna; poprawiona w e0705
+e0046	euoe	Euonymous europaea	pl-PL	takson	takson	core	deprecated			euonymus_europaeus			e0706	v1.6	0.1.0	pisownia błędna; poprawiona w e0706
+e0047	evv	Euonymous verrucosa	pl-PL	takson	takson	core	deprecated			euonymus_verrucosus			e0707	v1.6	0.1.0	pisownia błędna; poprawiona w e0707
+e0048	euov	Euonymous verrucosa	pl-PL	takson	takson	core	deprecated			euonymus_verrucosus			e0708	v1.6	0.1.0	pisownia błędna; poprawiona w e0708
+e0049	fs	Fagus sylvatica	pl-PL	takson	takson	core	accepted			fagus_sylvatica				v1.6	0.1.0	
+e0050	foi	Forsythia intermedia	pl-PL	takson	takson	core	accepted			forsythia_intermedia				v1.6	0.1.0	
+e0051	fe	Fraxinus excelsior	pl-PL	takson	takson	core	accepted			fraxinus_excelsior				v1.6	0.1.0	
+e0052	fp	Fraxinus pennsylvanica	pl-PL	takson	takson	core	accepted			fraxinus_pennsylvanica				v1.6	0.1.0	
+e0053	gb	Ginkgo biloba	pl-PL	takson	takson	core	accepted			ginkgo_biloba				v1.6	0.1.0	
+e0054	glt	Gleditsia triacanthos	pl-PL	takson	takson	core	accepted			gleditsia_triacanthos				v1.6	0.1.0	
+e0055	heh	Hedera helix	pl-PL	takson	takson	core	accepted			hedera_helix				v1.6	0.1.0	
+e0056	hir	Hippophae rhamnoides	pl-PL	takson	takson	core	accepted			hippophae_rhamnoides				v1.6	0.1.0	
+e0057	jr	Juglans regia	pl-PL	takson	takson	core	accepted			juglans_regia				v1.6	0.1.0	
+e0058	juc	Juniperus communis	pl-PL	takson	takson	core	accepted			juniperus_communis				v1.6	0.1.0	
+e0059	jc	Juniperus communis	pl-PL	takson	takson	core	accepted			juniperus_communis				v1.6	0.1.0	
+e0060	jus	Juniperus squamata	pl-PL	takson	takson	core	accepted			juniperus_squamata				v1.6	0.1.0	
+e0061	jup	Juniperus ×'Pfitzeriana'	pl-PL	takson	takson	core	deprecated			juniperus_x_pfitzeriana			e0709	v1.6	0.1.0	pisownia błędna; poprawiona w e0709
+e0062	ld	Larix decidua	pl-PL	takson	takson	core	accepted			larix_decidua				v1.6	0.1.0	
+e0063	lae	Larix europaea	pl-PL	takson	takson	core	deprecated			larix_decidua			e0710	v1.6	0.1.0	pisownia błędna; poprawiona w e0710
+e0064	laep	Larix europaea subsp. polonica	pl-PL	takson	takson	core	deprecated			larix_decidua_subsp_polonica			e0711	v1.6	0.1.0	pisownia błędna; poprawiona w e0711
+e0065	lak	Larix kaemfderi	pl-PL	takson	takson	core	deprecated			larix_kaempferi			e0712	v1.6	0.1.0	pisownia błędna; poprawiona w e0712
+e0066	liv	Ligustrum vulgare	pl-PL	takson	takson	core	accepted			ligustrum_vulgare				v1.6	0.1.0	
+e0067	mba	Malus baccata	pl-PL	takson	takson	core	accepted			malus_baccata				v1.6	0.1.0	
+e0068	md	Malus domestica	pl-PL	takson	takson	core	accepted			malus_domestica				v1.6	0.1.0	
+e0069	map	Malus purpurea	pl-PL	takson	takson	core	accepted			malus_purpurea				v1.6	0.1.0	
+e0070	mp	Malus purpurea	pl-PL	takson	takson	core	accepted			malus_purpurea				v1.6	0.1.0	
+e0071	ms	Malus sylvestris	pl-PL	takson	takson	core	accepted			malus_sylvestris				v1.6	0.1.0	
+e0072	moa	Morus alba	pl-PL	takson	takson	core	accepted			morus_alba				v1.6	0.1.0	
+e0073	pai	Parthenocissus inserta	pl-PL	takson	takson	core	accepted			parthenocissus_inserta				v1.6	0.1.0	
+e0074	pari	Parthenocissus inserta	pl-PL	takson	takson	core	accepted			parthenocissus_inserta				v1.6	0.1.0	
+e0075	parq	Parthenocissus quinquefolia	pl-PL	takson	takson	core	accepted			parthenocissus_quinquefolia				v1.6	0.1.0	
+e0076	phc	Philadelphus coronarius	pl-PL	takson	takson	core	accepted			philadelphus_coronarius				v1.6	0.1.0	
+e0077	pho	Physocarpus opulifolius	pl-PL	takson	takson	core	accepted			physocarpus_opulifolius				v1.6	0.1.0	
+e0078	pia	Picea abies	pl-PL	takson	takson	core	accepted			picea_abies				v1.6	0.1.0	
+e0079	pio	Picea omorika	pl-PL	takson	takson	core	accepted			picea_omorika				v1.6	0.1.0	
+e0080	pip	Picea pungens	pl-PL	takson	takson	core	accepted			picea_pungens				v1.6	0.1.0	
+e0081	pipg	Picea pungens 'Glauca'	pl-PL	takson	takson	core	accepted			picea_pungens_glauca				v1.6	0.1.0	
+e0082	pin	Pinus nigra	pl-PL	takson	takson	core	accepted			pinus_nigra				v1.6	0.1.0	
+e0083	pis	Pinus silvestris	pl-PL	takson	takson	core	deprecated			pinus_sylvestris			e0713	v1.6	0.1.0	pisownia błędna; poprawiona w e0713
+e0084	plh	Platanus x hispanica	pl-PL	takson	takson	core	accepted			platanus_x_hispanica				v1.6	0.1.0	
+e0085	pa	Populus alba	pl-PL	takson	takson	core	accepted			populus_alba				v1.6	0.1.0	
+e0086	pccs	Populus × canadensis 'Serotina'	pl-PL	takson	takson	core	accepted			populus_x_canadensis_serotina				v1.6	0.1.0	
+e0087	pn	Populus nigra	pl-PL	takson	takson	core	accepted			populus_nigra				v1.6	0.1.0	
+e0088	pni	Populus nigra 'Italica'	pl-PL	takson	takson	core	accepted			populus_nigra_italica				v1.6	0.1.0	
+e0089	pos	Populus simonii	pl-PL	takson	takson	core	accepted			populus_simonii				v1.6	0.1.0	
+e0090	pot	Populus tremula	pl-PL	takson	takson	core	accepted			populus_tremula				v1.6	0.1.0	
+e0091	pt	Populus tremula	pl-PL	takson	takson	core	accepted			populus_tremula				v1.6	0.1.0	
+e0092	pxs	Populus x canadensis 'Serotina'	pl-PL	takson	takson	core	accepted			populus_x_canadensis_serotina				v1.6	0.1.0	
+e0093	poc	Populus x canescens	pl-PL	takson	takson	core	accepted			populus_x_canescens				v1.6	0.1.0	
+e0094	pc	Populus x canescens	pl-PL	takson	takson	core	accepted			populus_x_canescens				v1.6	0.1.0	
+e0095	pe	Populus × euramericana	pl-PL	takson	takson	core	deprecated			populus_x_canadensis			e0714	v1.6	0.1.0	pisownia błędna; poprawiona w e0714
+e0096	pbe	Populus ×'Berolinensis'	pl-PL	takson	takson	core	accepted			populus_x_berolinensis				v1.6	0.1.0	
+e0097	pra	Prunus avium	pl-PL	takson	takson	core	accepted			prunus_avium				v1.6	0.1.0	
+e0098	prc	Prunus cerasifera	pl-PL	takson	takson	core	accepted			prunus_cerasifera				v1.6	0.1.0	
+e0099	pce	Prunus cerasifera	pl-PL	takson	takson	core	accepted			prunus_cerasifera				v1.6	0.1.0	
+e0100	prcs	Prunus cerasus	pl-PL	takson	takson	core	accepted			prunus_cerasus				v1.6	0.1.0	
+e0101	prd	Prunus domestica	pl-PL	takson	takson	core	accepted			prunus_domestica				v1.6	0.1.0	
+e0102	prpa	Prunus padus	pl-PL	takson	takson	core	accepted			prunus_padus				v1.6	0.1.0	
+e0103	prse	Prunus serotina	pl-PL	takson	takson	core	accepted			prunus_serotina				v1.6	0.1.0	
+e0104	prser	Prunus serrulata	pl-PL	takson	takson	core	accepted			prunus_serrulata				v1.6	0.1.0	
+e0105	prserk	Prunus serrulata 'Kanzan'	pl-PL	takson	takson	core	accepted			prunus_serrulata_kanzan				v1.6	0.1.0	
+e0106	prserrb	Prunus serrulata 'Royal Burgundy'	pl-PL	takson	takson	core	accepted			prunus_serrulata_royal_burgundy				v1.6	0.1.0	
+e0107	prsp	Prunus spinosa	pl-PL	takson	takson	core	accepted			prunus_spinosa				v1.6	0.1.0	
+e0108	psm	Pseudotsuga menziesii	pl-PL	takson	takson	core	accepted			pseudotsuga_menziesii				v1.6	0.1.0	
+e0109	pyco	Pyracantha coccinea	pl-PL	takson	takson	core	accepted			pyracantha_coccinea				v1.6	0.1.0	
+e0110	pyc	Pyrus communis	pl-PL	takson	takson	core	accepted			pyrus_communis				v1.6	0.1.0	
+e0111	qp	Quercus petraea	pl-PL	takson	takson	core	accepted			quercus_petraea				v1.6	0.1.0	
+e0112	qr	Quercus robur	pl-PL	takson	takson	core	accepted			quercus_robur				v1.6	0.1.0	
+e0113	qru	Quercus rubra	pl-PL	takson	takson	core	accepted			quercus_rubra				v1.6	0.1.0	
+e0114	rhc	Rhamnus cathartica	pl-PL	takson	takson	core	accepted			rhamnus_cathartica				v1.6	0.1.0	
+e0115	rht	Rhus typhina	pl-PL	takson	takson	core	accepted			rhus_typhina				v1.6	0.1.0	
+e0116	ria	Ribes alpinum	pl-PL	takson	takson	core	accepted			ribes_alpinum				v1.6	0.1.0	
+e0117	rp	Robinia pseudoacacia	pl-PL	takson	takson	core	accepted			robinia_pseudoacacia				v1.6	0.1.0	
+e0118	rpa	Robinia pseudoacacia	pl-PL	takson	takson	core	accepted			robinia_pseudoacacia				v1.6	0.1.0	
+e0119	rop	Robinia pseudoacacia	pl-PL	takson	takson	core	accepted			robinia_pseudoacacia				v1.6	0.1.0	
+e0120	roc	Rosa canina	pl-PL	takson	takson	core	accepted			rosa_canina				v1.6	0.1.0	
+e0121	rom	Rosa multiflora	pl-PL	takson	takson	core	accepted			rosa_multiflora				v1.6	0.1.0	
+e0122	s	Salix	pl-PL	takson	takson	core	accepted			salix				v1.6	0.1.0	
+e0123	salalb	Salix alba	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0124	sal	Salix alba	pl-PL	takson	takson	core	accepted			salix_alba				v1.6	0.1.0	
+e0125	sac	Salix caprea	pl-PL	takson	takson	core	accepted			salix_caprea				v1.6	0.1.0	
+e0126	sc	Salix caprea	pl-PL	takson	takson	core	accepted			salix_caprea				v1.6	0.1.0	
+e0127	sci	Salix cinerea	pl-PL	takson	takson	core	accepted			salix_cinerea				v1.6	0.1.0	
+e0128	saf	Salix fragilis	pl-PL	takson	takson	core	accepted			salix_fragilis				v1.6	0.1.0	
+e0129	sf	Salix fragilis	pl-PL	takson	takson	core	accepted			salix_fragilis				v1.6	0.1.0	
+e0130	sap	Salix pentandra	pl-PL	takson	takson	core	accepted			salix_pentandra				v1.6	0.1.0	
+e0131	sav	Salix viminalis	pl-PL	takson	takson	core	accepted			salix_viminalis				v1.6	0.1.0	
+e0132	ssc	Salix × sepulcralis 'Chrysocoma'	pl-PL	takson	takson	core	accepted			salix_x_sepulcralis_chrysocoma				v1.6	0.1.0	
+e0133	san	Sambucus nigra	pl-PL	takson	takson	core	accepted			sambucus_nigra				v1.6	0.1.0	
+e0134	sn	Sambucus nigra	pl-PL	takson	takson	core	accepted			sambucus_nigra				v1.6	0.1.0	
+e0135	soj	Sophora japonica	pl-PL	takson	takson	core	deprecated			styphnolobium_japonicum			e0715	v1.6	0.1.0	pisownia błędna; poprawiona w e0715
+e0136	sa	Sorbus aucuparia	pl-PL	takson	takson	core	accepted			sorbus_aucuparia				v1.6	0.1.0	
+e0137	sau	Sorbus aucuparia	pl-PL	takson	takson	core	accepted			sorbus_aucuparia				v1.6	0.1.0	
+e0138	soi	Sorbus intermedia	pl-PL	takson	takson	core	accepted			sorbus_intermedia				v1.6	0.1.0	
+e0139	spv	Spiraea x vanhouttei	pl-PL	takson	takson	core	accepted			spiraea_x_vanhouttei				v1.6	0.1.0	
+e0140	sya	Symphoricarpos albus	pl-PL	takson	takson	core	accepted			symphoricarpos_albus				v1.6	0.1.0	
+e0141	syo	Symphoricarpos orbiculatus	pl-PL	takson	takson	core	accepted			symphoricarpos_orbiculatus				v1.6	0.1.0	
+e0142	syv	Syringa vulgaris	pl-PL	takson	takson	core	accepted			syringa_vulgaris				v1.6	0.1.0	
+e0143	tab	Taxus baccata	pl-PL	takson	takson	core	accepted			taxus_baccata				v1.6	0.1.0	
+e0144	tb	Taxus baccata f. kolumnowa	pl-PL	takson	takson	core	deprecated			taxus_baccata_fastigiata			e0716	v1.6	0.1.0	pisownia błędna; poprawiona w e0716
+e0145	tam	Taxus x media	pl-PL	takson	takson	core	accepted			taxus_x_media				v1.6	0.1.0	
+e0146	txm	Taxus ×media	pl-PL	takson	takson	core	accepted			taxus_x_media				v1.6	0.1.0	
+e0147	tho	Thuja occidentalis	pl-PL	takson	takson	core	accepted			thuja_occidentalis				v1.6	0.1.0	
+e0148	thoa	Thuja occidentalis 'Aurescens'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_aurescens				v1.6	0.1.0	
+e0149	thoc	Thuja occidentalis 'Columna'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_columna				v1.6	0.1.0	
+e0150	thog	Thuja occidentalis 'Globosa'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_globosa				v1.6	0.1.0	
+e0151	thos	Thuja occidentalis 'Smaragd'	pl-PL	takson	takson	core	accepted			thuja_occidentalis_smaragd				v1.6	0.1.0	
+e0152	thp	Thuja plicata	pl-PL	takson	takson	core	accepted			thuja_plicata				v1.6	0.1.0	
+e0153	ta	Tilia americana	pl-PL	takson	takson	core	accepted			tilia_americana				v1.6	0.1.0	
+e0154	tc	Tilia cordata	pl-PL	takson	takson	core	accepted			tilia_cordata				v1.6	0.1.0	
+e0155	tcg	Tilia cordata 'Greenspire'	pl-PL	takson	takson	core	accepted			tilia_cordata_greenspire				v1.6	0.1.0	
+e0156	te	Tilia euchlora	pl-PL	takson	takson	core	deprecated			tilia_euchlora			e0717	v1.6	0.1.0	pisownia błędna; poprawiona w e0717
+e0157	tp	Tilia platyphyllos	pl-PL	takson	takson	core	accepted			tilia_platyphyllos				v1.6	0.1.0	
+e0158	tt	Tilia tomentosa	pl-PL	takson	takson	core	accepted			tilia_tomentosa				v1.6	0.1.0	
+e0159	ttb	Tilia tomentosa 'Brabant'	pl-PL	takson	takson	core	accepted			tilia_tomentosa_brabant				v1.6	0.1.0	
+e0160	ul	Ulmus laevis	pl-PL	takson	takson	core	accepted			ulmus_laevis				v1.6	0.1.0	
+e0161	um	Ulmus minor	pl-PL	takson	takson	core	accepted			ulmus_minor				v1.6	0.1.0	
+e0162	viti	Vitis	pl-PL	takson	takson	core	accepted			vitis				v1.6	0.1.0	
+e0163	vitir	Vitis riparia	pl-PL	takson	takson	core	accepted			vitis_riparia				v1.6	0.1.0	
+e0164	zzw	Zarząd Zieleni Warszawy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0165	br	baranie rogi	pl-PL	dopina	fraza	core	accepted	x_barani_rogi						v1.6	0.1.0	
+e0166	brl	bardzo rozległy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0167	bw	bardzo wysokie	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0168	co	cokół ogrodzenia	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0169	czs	czyreń śliwowy	pl-PL	dopina	fraza	core	accepted	x_grzyb		phellinus_pomaceus				v1.6	0.1.0	
+e0170	doue	do ewentualnego usunięcia	pl-PL	dopina	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0171	doze	do ewentualnego zachowania	pl-PL	dopina	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0172	dou	do usunięcia	pl-PL	dopina	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0173	doz	do zachowania	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0174	dkd	• drzewo o kruchym drewnie	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0175	ds	drzewo sąsiednie	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0176	fi	fizjologiczny	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0177	fb	fundament budynku	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0178	fu	fundament urządzeń	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0179	iod	i odgięty do 15°N od wysokości 2m	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0180	iop	i odgięty do pionu od wysokości 2m	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0181	iood	i odgięty ostro do 15°N od wysokości 2m	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0182	kpw	• karpa po wyciętym drzewie	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0183	ka	• korona asymetryczna	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0184	kgl	• korona górą luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0185	kaz	• korona ażurowa	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0186	kda	• korona dołem asymetryczna	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0187	kdl	• korona dołem luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0188	kg	• korona gęsta	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0189	kj	• korona jednostronna	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0190	kml	• korona miejscami luźna,	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0191	kn	• korona nieregularna	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0192	kng	• korona nieregularna, • gęsta,	pl-PL	kilka_fraz	fraza	core	accepted		korona					v1.6	0.1.0	
+e0193	knl	• korona nieregularna, • luźna,	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0194	kow	• korona osadzona wysoko	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0195	kr	• korona regularna	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0196	krg	• korona regularna, • gęsta,	pl-PL	kilka_fraz	fraza	core	accepted		korona					v1.6	0.1.0	
+e0197	krl	• korona regularna, • luźna,	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0198	ksa	• korona silnie asymetryczna	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0199	kk	• korona skondensowana	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0200	ksp	• korona spłaszczona w osi N-S	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0201	ks	• korona szczątkowa	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0202	koz	• korą złuszczona na wysokości od 0.0 do 2.5m od strony N po stronie przeciwnej do pochylenia,	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct|x_pochylenie						v1.6	0.1.0	
+e0203	li	liczny	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0204	lkro	luźne zakrzewienie z runem okrajowym	pl-PL	dopina	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0205	mb	materiały budowlane	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0206	mc	mur ceglany	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0207	m	• męski	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0208	n	na pniu nr	pl-PL	dopina	fraza	core	accepted		pień					v1.6	0.1.0	
+e0209	zsr	• na pniu nr 1 założone śrubunki fi 14 (3szt),	pl-PL	otwiera	fraza	core	accepted	x_wiazanie	pień					v1.6	0.1.0	
+e0210	nw	na wysokości	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0211	nw	na wysokości 1m	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0212	na	nawierzchnię asfaltową	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0213	nb	nawierzchnię betonową	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0214	nt	nawierzchnię tłuczniową	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0215	nkb	nawierzchnię z kostki betonowej	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0216	npb	nawierzchnię z płyt betonowych	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0217	npba	nawierzchnię z płyt betonowych ażurowych	pl-PL	dopina	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0218	nz	nawierzchnię żwirową	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0219	nli	nieliczne	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0220	op	odpady pobudowlane	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0221	ops	oszacowane na podstawie średnicy	pl-PL	dopina	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0222	p	pień	pl-PL	dopina	fraza	core	accepted		pień					v1.6	0.1.0	
+e0223	odw	• pień oczyszczony z posuszu do wysokości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia	pień					v1.6	0.1.0	
+e0224	plo	• pień łukowato odchylony do 15°W	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień					v1.6	0.1.0	
+e0225	ple	pod linią energetyczną	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0226	pow	powierzchniowy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0227	pgds	przygnieciony przez drzewo sąsiednie	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0228	pje	próchnieje	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0229	pna	płytkie nasypy	pl-PL	dopina	fraza	core	accepted	x_nasyp_m						v1.6	0.1.0	
+e0230	rnsw	• rośnie na stoku zbiornika wodnego 1m nad poziomem lustra wody	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0231	si	silnie	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0232	siy	silny	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0233	smb	składowanie materiałów budowlanych	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0234	sb	słup betonowy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0235	twm	tylko w miejscu obserwacji	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0236	tdg	typowe dla gatunku	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0237	u	ubytek	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0238	kz	w kolizji z	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0239	wmk	w miejscu kolizji	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0240	wo	w odziomku	pl-PL	dopina	fraza	core	accepted		odziomek					v1.6	0.1.0	
+e0241	wwa	wielopniowa	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0242	wma	• większość masy korony położona asymetrycznie	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0243	wkl	wklęśnięcia	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0244	wzw	• wskazane założenie wiązań	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0245	wyb	wybrzuszenia	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0246	mpd	z możliwymi płytkimi dziuplami	pl-PL	dopina	fraza	core	accepted	x_dziupla						v1.6	0.1.0	
+e0247	zmc	z murem ceglanym	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0248	zwz	z wyciekiem żywicy	pl-PL	dopina	fraza	core	accepted	x_wyciek						v1.6	0.1.0	
+e0249	zoro	zadrzewienie ozdobne z runem okrajowym	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0250	zsro	zadrzewienie spontaniczne z runem okrajowym	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0251	zp	zagęszczenie podłoża	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0252	zak	zakorek	pl-PL	dopina	fraza	core	accepted	x_rozwidlenie						v1.6	0.1.0	
+e0253	zkro	zwarte zakrzewienie z runem okrajowym na obrzeżach	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0254	snp	średnica najgrubszego pedu 23cm,	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0255	zf	żywopłot formowany	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0256	wiw	wklęśnięcia i wybrzuszenia	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0257	as	• asymetryczna	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0258	az	• ażurowa	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0259	ba	bardzo	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0260	blu	• bardzo luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0261	dpnb	• bardzo silne deformacje pnia	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0262	pgzpkg	• bardzo wysokie potencjalne zagrożenie złamaniem pnia, konarów i gałęzi	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0263	pgza	• bardzo wysokie potencjalne zagrożenie złamaniem pnia, konarów i gałęzi	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0264	blw	• budka lęgowa typu A na wysokości 4m	pl-PL	otwiera	fraza	core	accepted	x_budka						v1.6	0.1.0	
+e0265	blw	• budka lęgowa typu A na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_budka						v1.6	0.1.0	
+e0266	bzp	• butelkowate zgrubienie pnia u podstawy	pl-PL	otwiera	fraza	core	accepted	x_butelkowatosc	pień					v1.6	0.1.0	
+e0267	cpp	• częściowo porośnięty Humulus lupulus	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0268	cp	• część przewodników	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0269	cpm	• część przewodników martwa	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0270	cpz	• część przewodników zamiera	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0271	cpzow	• część przewodników zamiera od wierzchołka	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0272	dn	• deformacje nawierzchni w odległości do 5m w stronę	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0273	dpn	• deformacje pnia	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0274	dpnww	• deformacje pnia (wklęśnięcia i wybrzuszenia)	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0275	dpnw	• deformacje pnia (wklęśnięcia)	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0276	dpnzo	• deformacje pnia (zrakowacenia i odrosty)	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct	pień					v1.6	0.1.0	
+e0277	dpnz	• deformacje pnia (zrakowacenia)	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct	pień					v1.6	0.1.0	
+e0278	dpnu	• deformacje pnia przechodzące w ubytki powierzchniowe	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow	pień					v1.6	0.1.0	
+e0279	dpnp	• deformacje podłużne pnia	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0280	dpnpp	• deformacje poprzeczne pnia	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0281	dpw	• deformacje przewodnika	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0282	dl	• dołem luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0283	dm	• drzewo martwe	pl-PL	otwiera	fraza	core	accepted	x_martwe						v1.6	0.1.0	
+e0284	dmu	• drzewo martwe, wskazane usunięcie	pl-PL	otwiera	fraza	core	accepted	x_martwe|x_wskazanie						v1.6	0.1.0	
+e0285	dni	• drzewo nie istnieje	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0286	dkdb	• drzewo o bardzo kruchym drewnie	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0287	do	• drzewo osłabione	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0288	dppd	• drzewo poza pasem drogowym	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0289	dsw	• drzewo stanowi wywrot w stronę W	pl-PL	otwiera	fraza	core	accepted	x_wywrot						v1.6	0.1.0	
+e0290	dsc	• drzewo szczególnie cenne,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0291	du	• drzewo usunięte z korzeniami	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0292	dzf	• drzewo w złym stanie fitosanitarnym, • wskazane usunięcie	pl-PL	kilka_fraz	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0293	dw	• drzewo wycięte	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0294	dzz	• drzewo zaczyna zamierać	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0295	dz	• drzewo zamiera	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0296	dzmf	• drzewo zrośnięte z dwóch osobnikow (męski i żeński)	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0297	dzfm	• drzewo zrośnięte z dwóch osobnikow (żeński i męski)	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0298	dlp	• drzewostan lokalnie przegęszczony,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0299	usp	• duże prawdopodobieństwo ubytku szczelinowego	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0300	dpp	• dwustronne pęknięcie pnia na wysokości od 0.5 do 1.3m	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien	pień					v1.6	0.1.0	
+e0301	dnw	• dziupla na wysokości	pl-PL	otwiera	fraza	core	accepted	x_dziupla						v1.6	0.1.0	
+e0302	fk	• forma krzewiasta	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0303	fn	• forma naturalna	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0304	fnw	• forma naturalna wielopniowa	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0305	fpin	• forma niskopienna,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0306	fod	• forma odroślowa	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0307	fo	• forma odroślowa po wielokrotnym ogłowieniu,	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0308	fpiw	• forma pienna wielopniowa,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0309	fpi	• forma pienna,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0310	fpw	• forma pienna,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0311	gww	• gniazdo wikłacza na wysokości 2.5m	pl-PL	otwiera	fraza	core	accepted	x_gniazdo						v1.6	0.1.0	
+e0312	grw	• gniazdowate rozgałęzienie po ogłowieniu na wysokości 3m	pl-PL	otwiera	fraza	core	accepted	x_gniazdowate_rozgal|x_ostaniec	gałąź					v1.6	0.1.0	
+e0313	grp	• gniazdowate rozgałęzienie po ogłowieniu u podstawy	pl-PL	otwiera	fraza	core	accepted	x_gniazdowate_rozgal|x_ostaniec	gałąź					v1.6	0.1.0	
+e0314	gd	• grupy drzew	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0315	gk	• grupy krzewów	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0316	jpz	• jeden z przewodników złamany na wysokości 4m	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0317	jps	• jeden z przewodników ścięty na wysokości 4m	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia	przewodnik					v1.6	0.1.0	
+e0318	j	• jednostronna	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0319	js	jednostronne	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0320	jpp	• jednostronne pęknięcie pnia na wysokości od 0.5 do 1.3m	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien	pień					v1.6	0.1.0	
+e0321	j10	• jemioła 1-10 osobników w koronie	pl-PL	otwiera	fraza	core	accepted	x_jemiola						v1.6	0.1.0	
+e0322	j20	• jemioła 10-20 osobników w koronie	pl-PL	otwiera	fraza	core	accepted	x_jemiola						v1.6	0.1.0	
+e0323	kmpn	• kolizje między pniami	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0324	kmp	• kolizje między przewodnikami	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0325	kw	• konar wygoniony na wysokości 5m w stronę	pl-PL	otwiera	fraza	core	accepted		konar					v1.6	0.1.0	
+e0326	k	• korona	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0327	kdr	• korona do redukcji	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0328	knw	• korona na wysokości	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0329	kkzb	• korona w kolizji z budynkiem	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0330	kkze	• korona w kolizji z elewacją	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0331	kwo	• korona w odległości 4m od podstawy	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0332	kwy	• korona wychylona do 10N, 8E, 6S, 3W,	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0333	kwy	• korona wychylona do 5N, 5E, 5S, 5W,	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0334	kde	• korona zdeformowana przez cięcia pod linią EN	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia	korona					v1.6	0.1.0	
+e0335	kz2c	• korona złożona z 2 części (3+6m)	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0336	kl	• korona luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja	korona					v1.6	0.1.0	
+e0337	ktoc	• koronę częściowo tworzą odrosty	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0338	kto	• koronę tworzą odrosty	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0339	ktow	• koronę tworzą wieloletnie odrosty	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0340	kp	• korzenie powierzchniowe w promieniu 1.0m	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0341	kp	• korzenie powierzchniowe w promieniu 1.0m na NW i W	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0342	kd	• korzeń duszący od strony N	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0343	luwd	• liczne drobne ubytki wgłębne po wypróchniałych gałęziach	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0344	lpekd	• liczne nietypowe drobne i długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0345	lpek	• liczne nietypowe drobne pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0346	lpekz	• liczne nietypowe drobne pęknięcia z wyciekiem żywicy na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien|x_wyciek						v1.6	0.1.0	
+e0347	lpekw	• liczne nietypowe drobne pęknięcia z wyciekiem żywicy na wysokości od 0.5 do 5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien|x_wyciek						v1.6	0.1.0	
+e0348	lped	• liczne nietypowe długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0349	lon	• liczne odrosty u podstawy	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0350	lor	• liczne ostre rozwidlenia z wadami budowy z zakorkiem na wysokości 0.3 do 2m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0351	log	• liczne owocniki grzybów	pl-PL	otwiera	fraza	core	accepted	x_grzyb						v1.6	0.1.0	
+e0352	lzow	• liczne pędy zamierają od wierzchołka	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0353	lupe	• liczne ubytki powierzchniowe	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0354	lup	• liczne ubytki powierzchniowe na wysokości od 0 do 1.5m, do 3cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0355	lun	• liczne ubytki powierzchniowe u podstawy, łącznie 10 cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0356	luwk	• liczne ubytki wgłębne po wypróchniałych gałęziach	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0357	luk	• liczne ubytki po wyciętych konarach z wypróchnieniem	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0358	lusg	• liczne ubytki po ściętych gałeziach	pl-PL	otwiera	fraza	core	accepted	x_ciecia						v1.6	0.1.0	
+e0359	lpg	• liczne ubytki po ściętych gałęziach, zarastajace	pl-PL	otwiera	fraza	core	accepted	x_ciecia						v1.6	0.1.0	
+e0360	lpgw	• liczne ubytki po ściętych gałęziach, zarastajace, z wypróchnieniem	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_rozklad_pct						v1.6	0.1.0	
+e0361	lupp	• liczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow						v1.6	0.1.0	
+e0362	wlp	• liczne wysięki z pnia	pl-PL	otwiera	fraza	core	accepted	x_wyciek						v1.6	0.1.0	
+e0363	lsd	• liczne ślady rozkucia przez dzięcioły	pl-PL	otwiera	fraza	core	accepted	x_dzieciol						v1.6	0.1.0	
+e0364	lsrd	• liczne ślady rozkucia przez dzięcioły na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_dzieciol						v1.6	0.1.0	
+e0365	lsb	• liczne ślady uszkodzeń przez bobry na wysokości od 0 do 1.0m	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct						v1.6	0.1.0	
+e0366	lk	• liście karłowate	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0367	lu	• luźna	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0368	msn	• miejsce szczepienia u nasady	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0369	msw	• miejsce szczepieńia na wysokości 1m	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0370	mprz	• silnie ażurowa	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0371	pms	• możliwa pozostałość miejsca szczepienia,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0372	mn	• możliwy nasyp w strefie korzeniowej od strony N, W, S,	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m						v1.6	0.1.0	
+e0373	mdr	• młode drzewo	pl-PL	otwiera	fraza	core	accepted	x_mlode						v1.6	0.1.0	
+e0374	mno	• młode nasadzenie, opalikowanie	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0375	mnou	• młode nasadzenie, opalikowanie uszkodzone	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0376	mln	• młode nasadzenie, opalikowanie, opaski luźne	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce|x_defoliacja	podstawa					v1.6	0.1.0	
+e0377	mnow	• młode nasadzenie, opalikowanie, opaski wrzynają się w pień	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce	podstawa					v1.6	0.1.0	
+e0378	mpz	• młode przyrosty zamierają	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0379	nkt	• nabiegi korzeniowe typowe dla gatunku,	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_wydatne	korzenie					v1.6	0.1.0	
+e0380	nku	• nabiegi korzeniowe uszkodzone od strony	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_uszk	korzenie					v1.6	0.1.0	
+e0381	np	• nasadzenia prywatne	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0382	no	• naturalny odrost korzeniowy drzewa sąsiedniego,	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0383	nss	• nie stanowi skupiska w myśl ustawy o ochronie przyrody,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0384	npekd	• nieliczne nietypowe drobne i długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0385	npek	• nieliczne nietypowe drobne pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0386	nped	• nieliczne nietypowe długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0387	nzow	• nieliczne pędy zamierają od wierzchołka	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0388	nupo	• nieliczne ubytki powierzchniowe po oczyszczeniu, do 3cm średnicy	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0389	nupp	• nieliczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow						v1.6	0.1.0	
+e0390	ng	• nieregularna, • gęsta	pl-PL	kilka_fraz	fraza	core	accepted							v1.6	0.1.0	
+e0391	nl	• nieregularna, • luźna	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0392	nla	• nieregularna, • luźna, • ażurowa	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0393	nn	• nowe nasadzenia	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0394	nnoz	• nowe nasadzenia, • opalikowanie zdemontowane	pl-PL	kilka_fraz	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0395	nno	• nowe nasadzenia, • opalikowanie, • opasek brak	pl-PL	kilka_fraz	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0396	otk	• obniżenie terenu wokół pnia na głębokość ok. 20cm,	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct						v1.6	0.1.0	
+e0397	ooo	• obwody pni oszacowane na podstawie średnicy	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0398	od	• odgięty do 15°N na wysokości 2m	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0399	odp	• odgięty do pionu na wysokości 2m	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0400	oup	• odrosty u podstawy	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0401	ozp	• odrosty z pnia	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0402	nko	• odsłonięte nabiegi korzeniowe,	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0403	osk	• odsłonięty system korzeniowy	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0404	okzb	• odziomek w kolizji z budynkiem	pl-PL	otwiera	fraza	core	accepted		odziomek					v1.6	0.1.0	
+e0405	okze	• odziomek w kolizji z elewacją	pl-PL	otwiera	fraza	core	accepted		odziomek					v1.6	0.1.0	
+e0406	oglw	• ogłowiony na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0407	ozd	• opaska z drutu stalowego na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0408	ozk	• opaska z kabla dwużyłowego na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0409	ozw	• opaska zaciskowa wrzyna się w pień	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0410	owp	• opaska ze sznurka do bielizny wrośnięta w pień na wysokości 1.6m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0411	ozss	• opaska ze sznurka do bielizny z linka stalową na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0412	ow	• osadzona wysoko	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0413	opo	• osobnik po dawnym ogłowieniu	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0414	opm	• ostatni pień martwy	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0415	orw	• ostre rozwidlenie na wysokości 0.5m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0416	orw	• ostre rozwidlenie na wysokości 2.5m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0417	orww	• ostre rozwidlenie na wysokości 3m, • wady budowy w rozwidleniu (zakorek, wybrzuszenia),	pl-PL	kilka_fraz	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0418	orp	• ostre rozwidlenie u podstawy	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0419	orws	• ostre rozwidlenie z silnymi wadami budowy (zakorek, wybrzuszenia, wklęśnięcia) na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0420	orw	• ostre rozwidlenie z wadami budowy na wysokości 0.5m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	rozwidlenie					v1.6	0.1.0	
+e0421	ozb	• otoczenie zakryte przez odpady pobudowlane	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0422	ogw	• owocniki grzybów na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	core	accepted	x_grzyb						v1.6	0.1.0	
+e0423	ogwp	• owocniki grzybów pasożytniczych na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	core	accepted	x_grzyb						v1.6	0.1.0	
+e0424	ogws	• owocniki grzybów saprotroficznych na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	core	accepted	x_grzyb						v1.6	0.1.0	
+e0425	ok	• owocowanie kompensacyjne	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0426	pkzb	• pien w kolizji z budynkiem	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0427	p	• pień	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0428	pon	• pień odchylony do 15°N od wysokości 2m	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień					v1.6	0.1.0	
+e0429	ppn	• pień pochylony 15°N	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień					v1.6	0.1.0	
+e0430	ppno	• pień pochylony 15°N i odgięty W	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień					v1.6	0.1.0	
+e0431	pps	• pień przerasta przez siatkę ogrodzeniową na wysokości od 0.2 do 2.0m	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce	pień					v1.6	0.1.0	
+e0432	pkze	• pień w kolizji z elewacją	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0433	ppks	• pień w potencjalnej kolizji ze skrajnią drogową	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0434	pwn	• pień wypróchniały u nasady,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	pień					v1.6	0.1.0	
+e0435	plw	• pień łukowato wygięty na wysokości 1m	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0436	plp	• pień łukowato wygięty u podstawy w stronę	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0437	ozzp	• pnie 2-5 stanowią odrosty z poziomego zakorzenionego pnia w stronę W w odległości do 1m	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie	pień					v1.6	0.1.0	
+e0438	ppne	• pnie pochylone 15-30°N	pl-PL	otwiera	fraza	core	accepted	x_pochylenie	pień					v1.6	0.1.0	
+e0439	ppse	• pnie przerastają przez siatkę ogrodzeniową na wysokości od 0.2 do 2.0m	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce	pień					v1.6	0.1.0	
+e0440	prs	• pnie rozchylają się 15°N+S	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0441	ppr	• pnie rozchylone promieniscie pod kątem 15°	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0442	prp	• pnie rozchylone promieniście	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0443	prp	• pnie rozchylone promieniście pod kątem 15°	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0444	pss	• pnie skręcone spiralnie	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0445	pwop	• pnie wypróchniałe od podstawy	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	pień					v1.6	0.1.0	
+e0446	plnn	• pnie łukowato wygięte u nasady	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0447	pckd	• po cięciach korygujących w dolnej części korony	pl-PL	otwiera	fraza	core	accepted	x_ciecia						v1.6	0.1.0	
+e0448	pcs	• po cięciach sanitarnych	pl-PL	otwiera	fraza	core	accepted	x_ciecia						v1.6	0.1.0	
+e0449	kprc	• po częściowej redukcji	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0450	pnr	• po niedawnej redukcji w górnej części korony	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0451	kprg	• po redukcji od góry	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0452	kprgl	• po redukcji od góry pod linią energetyczną	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0453	kpr	• po redukcji w całej objętości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0454	kprs	• po silnej redukcji w całej objętości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0455	ppp	po stronie przeciwnej do pochylenia	pl-PL	dopina	fraza	core	accepted	x_pochylenie						v1.6	0.1.0	
+e0456	pum	po uszkodzeniu mechanicznym	pl-PL	dopina	fraza	core	accepted	x_nekroza_pct						v1.6	0.1.0	
+e0457	kpo	• po wielokrotnym ogłowieniu	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0458	pwk	• po wyłamanym konarze	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_konar	konar					v1.6	0.1.0	
+e0459	pcd	• podejrzenie choroby drewna	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0460	pcdc	• podejrzenie choroby drewna (czyreń sosnowy)	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie		porodaedalea_pini				v1.6	0.1.0	
+e0461	pcdz	• podejrzenie choroby drewna w zaawansowanym stadium	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0462	pcdw	• podejrzenie choroby drewna we wczesnym stadium	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0463	puko	• podejrzenie ubytku kominowego	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0464	pcdz	• podejrzenie zaawansowanej choroby drewna	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0465	pczz	• podejrzenie zasiedlenia przez czyrenia sosnowego w zaawansowan stadium,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie		porodaedalea_pini				v1.6	0.1.0	
+e0466	pczw	• podejrzenie zasiedlenia przez czyrenia sosnowego we wczesnym stadium,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie		porodaedalea_pini				v1.6	0.1.0	
+e0467	pdw	• podkrzesany do wysokości	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0468	pdws	• podkrzesany do wysokości 5m od strony ścieżki	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0469	pdws	• podkrzesany do wysokości 5m od strony ścieżki rowerowej	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0470	pw	• podlewany workiem	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0471	pkzd	• podstawa w kolizji z drzewem sąsiednim	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0472	pzz	• podstawa zasypana ziemią	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m	podstawa					v1.6	0.1.0	
+e0473	ppd	• podłużne dwustronne pęknięcie pnia na wysokości od 0.2 do 3m od strony S i N	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0474	ppj	• podłużne jednostronne pęknięcie pnia na wysokości od 0.2 do 3m od strony S	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0475	pln	• pomiar lokalizacji pnia od strony N	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0476	pls	• pomiar lokalizacji pnia od strony S	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0477	pnw	• pomiar obwodow pni na wysokości 0.5m	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0478	pzpp	• pomiar obwodow pni łącznie z pędami pnącza	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0479	pwr	• pomiar obwodów pni w promieniu 1.3m od punktu zakorzenienia	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie						v1.6	0.1.0	
+e0480	por	• porośnięty	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0481	pch	• porośnięty chmielem 50%	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0482	ppcv	• porośnięty przez Clematis vitalba	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0483	ppef	• porośnięty przez Euonymus fortunei	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0484	pphh	• porośnięty przez Hedera helix	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0485	pphl	• porośnięty przez Humulus lupulus	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0486	pppi	• porośnięty przez Parthenocissus inserta	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0487	ppi	• porośnięty przez Parthenocissus inserta w 50%	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0488	pzp	• postawa zasypana przez	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m						v1.6	0.1.0	
+e0489	pzz	• postawa zasypana ziemią z nasypu	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m						v1.6	0.1.0	
+e0490	c50	• posusz drobny 50%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0491	c	• posusz drobny 5%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0492	c1	• posusz drobny <5%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0493	cs	• posusz drobny i średni 10%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0494	csg	• posusz drobny, średni, gruby 10%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0495	pdk	• posusz w dolnej części korony	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0496	sg	• posusz średni i gruby 10%	pl-PL	otwiera	fraza	core	accepted	x_susz_galeziowy						v1.6	0.1.0	
+e0497	pgrz	• potencjalne zagrożenie rozłamaniem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0498	pzw	• potencjalne zagrożenie wywrotem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0499	pgw	• potencjalne zagrożenie wywrotem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0500	pgz	• potencjalne zagrożenie złamaniem	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0501	pgzk	• potencjalne zagrożenie złamaniem konarów	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0502	pgzp	• potencjalne zagrożenie złamaniem pnia	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0503	pgzs	• potencjalne zagrożenie złamaniem posuszu	pl-PL	otwiera	fraza	core	accepted	x_zagrozenie_zlamaniem						v1.6	0.1.0	
+e0504	puk	• potencjalny ubytek kieszeniowy w rozwidleniu	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie						v1.6	0.1.0	
+e0505	puko	• potencjalny ubytek kominowy wewnątrz pnia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_podejrzenie						v1.6	0.1.0	
+e0506	pto	• poza terenem opracowania	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0507	psp1b	• pozostałości ściętego przez bobry pnia o średnicy 5 cm	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0508	gnw	• pozostałości gniazda na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_gniazdo						v1.6	0.1.0	
+e0509	pmp1	• pozostałości martwego pnia o średnicy	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0510	pmp	• pozostałości martwych pni o średnicy	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0511	swp	• pozostałości siatki metalowej wrośnięte w pień na wysokości od 0.0 do 1.5m	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0512	pwp1	• pozostałości wypróchniałego pnia o średnicy 20 cm	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	pień					v1.6	0.1.0	
+e0513	pwp	• pozostałości wypróchniałych pni o srednicach	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0514	pwlp	• pozostałości wyłamanych pni o średnicy	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0515	zrt	• pozostałości zmian rzędnych terenu w strefie korzeniowej (nasyp +0.3m)	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m						v1.6	0.1.0	
+e0516	zrtn	• pozostałości zmian rzędnych terenu w strefie korzeniowej (nasyp +0.3m)	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m						v1.6	0.1.0	
+e0517	zrtw	• pozostałości zmian rzędnych terenu w strefie korzeniowej (wykop -0.3m)	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct						v1.6	0.1.0	
+e0518	pzgk	• pozostałości złamanych gałęzi i konarów na wysokości od 18m,	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_galaz	gałąź					v1.6	0.1.0	
+e0519	pzk	• pozostałości złamanych konarów	pl-PL	otwiera	fraza	core	accepted		konar					v1.6	0.1.0	
+e0520	psp1	• pozostałości ściętego pnia o średnicy 5 cm	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0521	psp	• pozostałości ściętych pni o średnicy	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0522	pfw	• prowadzenie w formie wielopniowej	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0523	pup	przechodzące w ubytki powierzchniowe	pl-PL	dopina	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0524	pusz	przechodzące w ubytki szczelinowe	pl-PL	dopina	fraza	core	accepted	x_ubytek_rynnowy						v1.6	0.1.0	
+e0525	pus	przechodzące w ubytki szczelinowe	pl-PL	dopina	fraza	core	accepted	x_ubytek_rynnowy						v1.6	0.1.0	
+e0526	puww	przechodzące w ubytki wgłębne	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0527	puw	przechodzące w ubytki wgłębne	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0528	pkp	• przecięte korzenie powierzchniowe w odległości 1m od pnia w stronę	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_pct	korzenie					v1.6	0.1.0	
+e0529	pks	• przecięte korzenie szkieletowe w odległości 0.5m od strony N	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_pct	korzenie					v1.6	0.1.0	
+e0530	pol	• przedwcześnie opadłe liście	pl-PL	otwiera	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0531	ppso	• przerasta przez siatkę ogrodzeniową,	pl-PL	otwiera	fraza	core	accepted	x_cialo_obce						v1.6	0.1.0	
+e0532	pm	• przewodnik martwy	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0533	pu	• przewodnik uszkodzony	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0534	pz	• przewodnik zdeformowany	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0535	pk	• przyrosty karłowate	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0536	psi	• przyrosty silne	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0537	ps	• przyrosty słabe	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0538	pwo	• próchnieje w odziomku	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct	odziomek					v1.6	0.1.0	
+e0539	rg	• regularna, • gęsta	pl-PL	kilka_fraz	fraza	core	accepted							v1.6	0.1.0	
+e0540	rl	• regularna, • luźna	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0541	rla	• regularna, • luźna, • ażurowa	pl-PL	kilka_fraz	fraza	core	accepted	x_defoliacja						v1.6	0.1.0	
+e0542	rbk	• resztki pobudowlane w zasięgu korony	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0543	upwr	• rozległy ubytek powierzchniowy na wysokości od 0.1 do 2.5m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0544	uwwr	• rozległy ubytek z wypróchnieniem na wysokości 1m,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0545	rnw	• rozłamany na wysokości 0.5m na 2 części,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0546	rnk	• rośnie na krawędzi niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0547	rnkw	• rośnie na krawędzi stoku zbiornika wodnego	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0548	rns	• rośnie na skarpie niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0549	rnsr	• rośnie na skarpie rowu	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0550	rnsz	• rośnie na szczycie niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0551	pokk	• rośnie pod koronami drzew sąsiednich	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0552	pok	• rośnie pod koroną drzewa sąsiedniego	pl-PL	otwiera	fraza	core	accepted		korona					v1.6	0.1.0	
+e0553	rup	• rośnie u podstawy niewielkiego wzniesienia	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0554	zwc	• rośnie w częściowym zwarciu	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0555	zw	• rośnie w zwarciu	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0556	sam	• samosiew	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0557	dpns	• silne deformacje pnia	pl-PL	otwiera	fraza	core	accepted		pień					v1.6	0.1.0	
+e0558	asi	• silnie asymetryczna	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0559	ssz	• slad szczepienia na wysokości 1.8m	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0560	szr	• slady złamania lub redukcji przewodników na wysokości 4m	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0561	skb	• strefa korzeniowa bez ograniczeń	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0562	sko	• strefa korzeniowa ograniczona	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0563	sko1b	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez budynek	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0564	sko2	• strefa korzeniowa ograniczona z 2 stron silnie w odległości 0.5m przez przedept i nawierzchnię	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0565	skoz	• strefa korzeniowa ograniczona z 1 strony przez zagęszczenie podłoża	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0566	sko1o	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez cokół ogrodzenia	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0567	sko1d	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez drzewo sąsiednie	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0568	sko1ns	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nasyp	pl-PL	otwiera	fraza	core	accepted	x_nasyp_m	strefa korzeniowa					v1.6	0.1.0	
+e0569	sko1na	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię asfaltową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0570	sko1n	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię betonową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0571	sko1nkb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez kostkę betonową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0572	sko1p	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez przedept	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0573	sko1sb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez słup betonowy	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0574	sko3	• strefa korzeniowa ograniczona z 3 stron silnie w odległości 0.5m przez kostkę betonową	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0575	sko4o	• strefa korzeniowa ograniczona z 4 stron przez odpady pobudowlane	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0576	sko4	• strefa korzeniowa ograniczona z 4 stron przez zagęszczenie podłoża	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0577	sko2z	• strefa korzeniowa ograniczona z dwóch stron przez zagęszczenie podłoża	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0578	sko4pb	• strefa korzeniowa silnie ograniczona z 4 stron przez odpady pobudowlane,	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0579	sykoc	• system korzeniowy częściowo odsłonięty	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0580	syko	• system korzeniowy odsłonięty w 40% od strony W	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0581	sykw	• system korzeniowy wyniesiony po stronie N	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0582	sz	• szczątkowa	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0583	twp	• teren wyniesiony po stronie przeciwnej do pochylenia	pl-PL	otwiera	fraza	core	accepted	x_pochylenie						v1.6	0.1.0	
+e0584	two	• tworzona przez odrosty	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0585	usg	• ubytek po ściętej gałęzi,na wysokości 2m, średnica 5cm, próchnieje	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_rozklad_pct						v1.6	0.1.0	
+e0586	upsp	• ubytek po ściętym pniu o średnicy 15cm na wysokości 1m	pl-PL	otwiera	fraza	core	accepted	x_ciecia						v1.6	0.1.0	
+e0587	up	• ubytek powierzchniowy	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0588	upp	• ubytek powierzchniowy u podstawy	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0589	upwc	• ubytek powierzchniowy na wysokości od 0.1 do 1.5m, 10cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0590	upw	• ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0591	uwwz	• ubytek wgłębny na wysokości od 0.1 do 0.6m, 5cm, zarastajacy	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_rozklad_pct						v1.6	0.1.0	
+e0592	uww	• ubytek wgłębny na wysokości od 0.5 do 0.8m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0593	uwwk	• ubytek wgłębny na wysokości od 0.5 do 0.8m, 30% obwodu pnia, po wyłamanym konarze	pl-PL	otwiera	fraza	core	accepted	x_pekniecie_konar|x_rozklad_pct						v1.6	0.1.0	
+e0594	uwd	• ubytek wgłębny z deformacją pnia po kolizji z elementem betonowym na wysokości 1m,	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0595	upuk	• ubytki powierzchniowe po usunięciu konarów	pl-PL	otwiera	fraza	core	accepted	x_ubytek_pow						v1.6	0.1.0	
+e0596	upukw	• ubytki powierzchniowe po usunięciu konarów z początkiem wypróchnienia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct|x_ubytek_pow						v1.6	0.1.0	
+e0597	uwwy	• ubytki wgłębne z wypróchnieniem na wysokości od 0.5 do 0 6m, 10% obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0598	ukp	• uszkodzone korzenie powierzchniowe w odległości 1m od pnia w stronę	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_uszk	korzenie					v1.6	0.1.0	
+e0599	ukp2	• uszkodzone korzenie powierzchniowe w odległości 2m od pnia	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_uszk	korzenie					v1.6	0.1.0	
+e0600	umb	• uszkodzone mechanicznie przez bobry	pl-PL	otwiera	fraza	core	accepted	x_nekroza_pct						v1.6	0.1.0	
+e0601	kzd	w kolizji z drzewem sąsiednim	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0602	kzb	w kolizji z fundamentami budynku	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0603	kzl	w kolizji z latarnią	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0604	kzle	w kolizji z linią energetyczną	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0605	kzlt	w kolizji z linią telefoniczną	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0606	kzdm	w kolizji z martwym przewodnikiem drzewa sąsiedniego	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0607	kznk	w kolizji z nawierzchnią z kostki betonowej	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0608	kzo	w kolizji z ogrodzeniem	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0609	kzp	w kolizji z przewodami	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0610	kzda	w kolizji ze dachem	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0611	kzop	w kolizji ze oprawą oświetleniową	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0612	kzs	w kolizji ze słupem	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0613	pkz	w potencjalnej kolizji z	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0614	kzdp	w potencjalnej kolizji z drzewem sąsiednim	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0615	kzlep	w potencjalnej kolizji z linią energetyczną	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0616	wbd	• wady budowy w rozwidleniu	pl-PL	otwiera	fraza	core	accepted	x_rozwidlenie						v1.6	0.1.0	
+e0617	wfo	• wielopniowa forma odroślowa po ogłowieniu u podstawy	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0618	wd	• wierzchołek zdeformowany	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0619	wpzow	• większość przewodników zamiera od wierzchołka	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0620	we	• wskazana ekspertyza	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0621	wob	• wskazana obserwacja	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0622	wrk	• wskazana redukcja korony	pl-PL	otwiera	fraza	core	accepted	x_wskazanie	korona					v1.6	0.1.0	
+e0623	wck	• wskazane cięcia korekcyjne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0624	wcku	• wskazane cięcia korekcyjne (usunięcie pnia nr. )	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0625	wcr	• wskazane cięcia redukcyjne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0626	wog	• wskazane cięcia redukcyjne (ogłowienie) i prowadzenie w formie odroślowej	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0627	wcs	• wskazane cięcia sanitarne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0628	wlrd	• wskazane lokalne rozgęszczenie drzewostanu	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0629	woo	• wskazane odnowienie metodą odroślową	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0630	wrd	• wskazane rozgęszczenie drzewostanu wokół korony,	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0631	wcrs	• wskazane silne cięcia redukcyjne	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0632	wu	• wskazane usunięcie	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0633	wupr	• wskazane uwzględnienie przy przerzedzeniu drzewostanu	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0634	wws	• wskazane wyznaczenie strefy bezpieczeństwa	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0635	wwsb	• wskazane wyznaczenie strefy bezpieczeństwa	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0636	wdm	• wskazany dalszy monitoring	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0637	wm	• wskazany monitoring	pl-PL	otwiera	fraza	core	accepted	x_wskazanie						v1.6	0.1.0	
+e0638	wnk	• wydatne nabiegi korzeniowe	pl-PL	otwiera	fraza	core	accepted	x_nabiegi_wydatne	korzenie					v1.6	0.1.0	
+e0639	ws	• wysięk	pl-PL	otwiera	fraza	core	accepted	x_wyciek						v1.6	0.1.0	
+e0640	wzp	• wysięki z pnia	pl-PL	otwiera	fraza	core	accepted	x_wyciek	pień					v1.6	0.1.0	
+e0641	wwo	• wzrost na wierzchołku osłabiony	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0642	zdw	• zaburzona dominacja wierzchołkowa	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0643	za	• zamiera	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0644	zow	• zamiera od wierzchołka	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0645	upwz	• zarastający ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 20%obwodu pnia	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow						v1.6	0.1.0	
+e0646	upwzc	• zarastający ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 20cm szerokości	pl-PL	otwiera	fraza	core	accepted	x_ciecia|x_ubytek_pow						v1.6	0.1.0	
+e0647	zgw	• zawieszona gałąź na wysokości 6m	pl-PL	otwiera	fraza	core	accepted	x_galaz_zawieszona	gałąź					v1.6	0.1.0	
+e0648	zs5	• założone sączki fi 5mm	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0649	zwe	• założone wiązania elastyczne	pl-PL	otwiera	fraza	core	accepted	x_wiazanie						v1.6	0.1.0	
+e0650	zws	• założone wiązania sztywne	pl-PL	otwiera	fraza	core	accepted	x_wiazanie						v1.6	0.1.0	
+e0651	zfo	• zdeformowana forma odroślowa po wielokrotnym ogławianiu u podstawy	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0652	zprc	• zdeformowana po częściowej redukcji	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0653	zpo	• zdeformowana po ogłowieniu	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0654	zpr	• zdeformowana po redukcji	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0655	zsw	ze smolistym wysiękiem	pl-PL	dopina	fraza	core	accepted	x_wyciek						v1.6	0.1.0	
+e0656	znw	• złamany na wysokości	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0657	z2c	• złożona z 2 części	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0658	z3c	• złożona z 3 części	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0659	z4c	• złożona z 4 części	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0660	zzwc	• złożona z wielu części	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0661	snw	• ścięty na wysokości 2m	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0662	snw	• ścięty na wysokości 3m,	pl-PL	otwiera	fraza	core	accepted	x_zabieg_historia						v1.6	0.1.0	
+e0663	spo	• ślady po ogłowieniu na wysokości płotu 2.2m	pl-PL	otwiera	fraza	core	accepted	x_ostaniec						v1.6	0.1.0	
+e0664	szk	• ślady po złamanych konarach na wysokości 10m,	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0665	srb	• ślady robót budowlanych w zasięgu strefy korzeniowej	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct						v1.6	0.1.0	
+e0666	srz	• ślady robót ziemnych w strefie korzeniowej,	pl-PL	otwiera	fraza	core	accepted	x_prace_ziemne_pct						v1.6	0.1.0	
+e0667	srd	• ślady rozkucia przez dzięcioły na wysokości 5m	pl-PL	otwiera	fraza	core	accepted	x_dzieciol						v1.6	0.1.0	
+e0668	z	• żeński	pl-PL	otwiera	fraza	core	accepted							v1.6	0.1.0	
+e0669	znwb	z niewielkimi wadami budowy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0670	zswb	z silnymi wadami budowy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0671	zbswb	z bardzo silnymi wadami budowy	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0672	rwz	z zakorkiem	pl-PL	dopina	fraza	core	accepted	x_rozwidlenie						v1.6	0.1.0	
+e0673	rwk	z kieszenią	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0674	rwp	z pęknięciem	pl-PL	dopina	fraza	core	accepted	x_pekniecie_pien						v1.6	0.1.0	
+e0675	rwr	z rozkładem	pl-PL	dopina	fraza	core	accepted	x_rozklad_pct						v1.6	0.1.0	
+e0676	rww	z wyciekiem	pl-PL	dopina	fraza	core	accepted	x_wyciek						v1.6	0.1.0	
+e0677	wys	wysokie	pl-PL	dopina	fraza	core	accepted							v1.6	0.1.0	
+e0678	popu	Populus	pl-PL	takson	takson	core	accepted			populus				v1.6	0.1.0	
+e0679	opmi	(opieńka miodowa)	pl-PL	dopina	fraza	core	accepted	x_grzyb		armillaria_mellea				v1.6	0.1.0	
+e0680	zols	(żółciak siarkowy)	pl-PL	dopina	fraza	core	accepted	x_grzyb		laetiporus_sulphureus				v1.6	0.1.0	
+e0681	plzi	(płomiennica zimowa)	pl-PL	dopina	fraza	core	accepted	x_grzyb		flammulina_velutipes				v1.6	0.1.0	
+e0682	pds	• podstawa	pl-PL	otwiera	fraza	core	accepted		podstawa					v1.6	0.1.0	
+e0683	odz	• odziomek	pl-PL	otwiera	fraza	core	accepted		odziomek					v1.6	0.1.0	
+e0684	kon	• konar	pl-PL	otwiera	fraza	core	accepted		konar					v1.6	0.1.0	
+e0685	prz	• przewodnik	pl-PL	otwiera	fraza	core	accepted		przewodnik					v1.6	0.1.0	
+e0686	kor	• korzenie	pl-PL	otwiera	fraza	core	accepted		korzenie					v1.6	0.1.0	
+e0687	sk	• strefa korzeniowa	pl-PL	otwiera	fraza	core	accepted		strefa korzeniowa					v1.6	0.1.0	
+e0688	bcd	• bez cech diagnostycznych (strefa korzeniowa, pień, korona obejrzane)	pl-PL	otwiera	fraza	core	accepted							dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0689	zso	z 1 strony w odległości 2m przez	pl-PL	dopina	fraza	core	accepted							dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0690	kwp	• krzywizna wielostronna pnia	pl-PL	otwiera	fraza	core	accepted		pień					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0691	wwst	we wczesnym stadium	pl-PL	dopina	fraza	core	accepted							dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0692	wzst	w zaawansowanym stadium	pl-PL	dopina	fraza	core	accepted							dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0693	idp	i deformacjami pnia	pl-PL	dopina	fraza	core	accepted		pień					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0694	kig	konarów i gałęzi	pl-PL	dopina	fraza	core	accepted		konar					dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0695	usk	• uszkodzenia 5% systemu korzeniowego	pl-PL	otwiera	fraza	core	accepted							dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0696	wcsm	• wskazane cięcia sanitarne, • wskazany monitoring	pl-PL	kilka_fraz	fraza	core	accepted	x_wskazanie						dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0697	cswc	• posusz drobny i średni 10%, • wskazane cięcia sanitarne	pl-PL	kilka_fraz	fraza	core	accepted	x_susz_galeziowy|x_wskazanie						dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0698	zwp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego	pl-PL	kilka_fraz	fraza	core	accepted							dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0699	zwpp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego, • pień pochylony 15°N	pl-PL	kilka_fraz	fraza	core	accepted	x_pochylenie						dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0700	pdwn	• podkrzesany do wysokości 3m, • nieliczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	kilka_fraz	fraza	core	accepted	x_ciecia|x_ubytek_pow|x_zabieg_historia						dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0701	pdwl	• podkrzesany do wysokości 3m, • liczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	kilka_fraz	fraza	core	accepted	x_ciecia|x_ubytek_pow|x_zabieg_historia						dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0702	dlpu	• drzewostan lokalnie przegęszczony, • wskazane usunięcie	pl-PL	kilka_fraz	fraza	core	accepted	x_wskazanie						dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0703	zwzc	z wyciekiem żywicy na wysokości od 0.1 do 2.5m, • podejrzenie choroby drewna (czyreń sosnowy)	pl-PL	kilka_fraz	fraza	core	accepted	x_rozklad_podejrzenie|x_wyciek		porodaedalea_pini				dictionary_dopiski_czat4_v1_2.txt	0.1.0	
+e0704	euo	Euonymus	pl-PL	takson	takson	core	accepted			euonymus				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0044 „Euonymous”
+e0705	eve	Euonymus europaeus	pl-PL	takson	takson	core	accepted			euonymus_europaeus				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0045 „Euonymous europaea”
+e0706	euoe	Euonymus europaeus	pl-PL	takson	takson	core	accepted			euonymus_europaeus				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0046 „Euonymous europaea”
+e0707	evv	Euonymus verrucosus	pl-PL	takson	takson	core	accepted			euonymus_verrucosus				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0047 „Euonymous verrucosa”
+e0708	euov	Euonymus verrucosus	pl-PL	takson	takson	core	accepted			euonymus_verrucosus				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0048 „Euonymous verrucosa”
+e0709	jup	Juniperus × pfitzeriana	pl-PL	takson	takson	core	accepted			juniperus_x_pfitzeriana				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0061 „Juniperus ×'Pfitzeriana'”
+e0710	lae	Larix decidua	pl-PL	takson	takson	core	accepted			larix_decidua				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0063 „Larix europaea”
+e0711	laep	Larix decidua subsp. polonica	pl-PL	takson	takson	core	accepted			larix_decidua_subsp_polonica				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0064 „Larix europaea subsp. polonica”
+e0712	lak	Larix kaempferi	pl-PL	takson	takson	core	accepted			larix_kaempferi				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0065 „Larix kaemfderi”
+e0713	pis	Pinus sylvestris	pl-PL	takson	takson	core	accepted			pinus_sylvestris				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0083 „Pinus silvestris”
+e0714	pe	Populus × canadensis	pl-PL	takson	takson	core	accepted			populus_x_canadensis				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0095 „Populus × euramericana”
+e0715	soj	Styphnolobium japonicum	pl-PL	takson	takson	core	accepted			styphnolobium_japonicum				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0135 „Sophora japonica”
+e0716	tb	Taxus baccata 'Fastigiata'	pl-PL	takson	takson	core	accepted			taxus_baccata_fastigiata				poprawka nazwy 0.2.0	0.2.0	zastępuje e0144 „Taxus baccata f. kolumnowa”
+e0717	te	Tilia 'Euchlora'	pl-PL	takson	takson	core	accepted			tilia_euchlora				poprawka nazwy 0.2.0 (profil 1.3: poprawki_nazw_lacinskich)	0.2.0	zastępuje e0156 „Tilia euchlora”

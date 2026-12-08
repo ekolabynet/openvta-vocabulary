@@ -33,7 +33,7 @@ def match(name, kingdom):
 
 def query_name(latin):
     """Nazwa do dopasowania: bez kultywaru w cudzysłowie, bez „spp.”."""
-    n = re.sub(r"\s*'[^']*'", "", latin).strip()
+    n = re.sub(r"\s*×?\s*'[^']*'", "", latin).strip()
     n = re.sub(r"\s+spp?\.$", "", n)
     return n
 
@@ -51,6 +51,14 @@ def main():
         q = query_name(t["name_latin"])
         m = match(q, KINGDOM.get(t["kind"], ""))
         time.sleep(0.1)
+        hyb = re.match(r"^([A-Z][a-z]+)\s*×?\s*'([A-Za-z]+)'$", t["name_latin"])
+        if hyb and m.get("rank") == "GENUS":
+            # kultywar zapisany jak mieszaniec: Tilia 'Euchlora' → Tilia × euchlora (tylko gdy GBIF zna gatunek)
+            q2 = f"{hyb.group(1)} × {hyb.group(2).lower()}"
+            m2 = match(q2, KINGDOM.get(t["kind"], ""))
+            time.sleep(0.1)
+            if m2.get("matchType") == "EXACT" and m2.get("rank") != "GENUS":
+                q, m = q2, m2
         exact = m.get("matchType") == "EXACT"
         t["gbif_match"] = m.get("matchType", "")
         t["gbif_confidence"] = str(m.get("confidence", ""))

@@ -67,9 +67,9 @@ cotoneaster_lucidus	tree	Cotoneaster lucidus		3025769	Cotoneaster lucidus Schltd
 cotoneaster_sp	tree	Cotoneaster sp.		3025563	Cotoneaster Medik.	GENUS	ACCEPTED		EXACT	97	słownik v1.6 (skrót gatunku)	dopasowano jako „Cotoneaster”
 crataegus_monogyna	tree	Crataegus monogyna		9220780	Crataegus monogyna Jacq.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 elaeagnus_angustifolia	tree	Elaeagnus angustifolia		3039269	Elaeagnus angustifolia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-euonymus	tree	Euonymus		3169115	Euonymus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Euonymous
-euonymus_europaeus	tree	Euonymus europaeus		3169131	Euonymus europaeus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Euonymous europaea
-euonymus_verrucosus	tree	Euonymus verrucosus		7723078	Euonymus verrucosus Scop.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Euonymous verrucosa
+euonymus	tree	Euonymus		3169115	Euonymus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Euonymous
+euonymus_europaeus	tree	Euonymus europaeus		3169131	Euonymus europaeus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Euonymous europaea
+euonymus_verrucosus	tree	Euonymus verrucosus		7723078	Euonymus verrucosus Scop.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Euonymous verrucosa
 fagus_sylvatica	tree	Fagus sylvatica		2882316	Fagus sylvatica L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 forsythia_intermedia	tree	Forsythia intermedia		5415054	Forsythia × intermedia Zabel	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 fraxinus_excelsior	tree	Fraxinus excelsior		3172358	Fraxinus excelsior L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
@@ -81,10 +81,10 @@ hippophae_rhamnoides	tree	Hippophae rhamnoides		3039285	Hippophae rhamnoides L.	
 juglans_regia	tree	Juglans regia		3054368	Juglans regia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 juniperus_communis	tree	Juniperus communis		2684709	Juniperus communis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 juniperus_squamata	tree	Juniperus squamata		2684690	Juniperus squamata Buch.-Ham. ex D.Don	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-juniperus_x_pfitzeriana	tree	Juniperus × pfitzeriana		4939210	Juniperus × pfitzeriana (Späth) P.A.Schmidt	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Juniperus ×'Pfitzeriana'
-larix_decidua	tree	Larix decidua		2686212	Larix decidua Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Larix europaea
-larix_decidua_subsp_polonica	tree	Larix decidua subsp. polonica		6409296	Larix decidua subsp. polonica (Racib.) A.E.Murray, 1982	SUBSPECIES	SYNONYM	2686226	EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Larix europaea subsp. polonica
-larix_kaempferi	tree	Larix kaempferi		2686157	Larix kaempferi (Lamb.) Carrière	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Larix kaemfderi
+juniperus_x_pfitzeriana	tree	Juniperus × pfitzeriana		4939210	Juniperus × pfitzeriana (Späth) P.A.Schmidt	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Juniperus ×'Pfitzeriana'
+larix_decidua	tree	Larix decidua		2686212	Larix decidua Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Larix europaea
+larix_decidua_subsp_polonica	tree	Larix decidua subsp. polonica		6409296	Larix decidua subsp. polonica (Racib.) A.E.Murray, 1982	SUBSPECIES	SYNONYM	2686226	EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Larix europaea subsp. polonica
+larix_kaempferi	tree	Larix kaempferi		2686157	Larix kaempferi (Lamb.) Carrière	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Larix kaemfderi
 ligustrum_vulgare	tree	Ligustrum vulgare		3172300	Ligustrum vulgare L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 malus_baccata	tree	Malus baccata		3001362	Malus baccata (L.) Borkh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 malus_domestica	tree	Malus domestica		3001244	Malus domestica (Suckow) Borkh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
@@ -100,7 +100,7 @@ picea_omorika	tree	Picea omorika		5284950	Picea omorika (Pancic) Purk.	SPECIES	A
 picea_pungens	tree	Picea pungens		5284871	Picea pungens Engelm.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 picea_pungens_glauca	tree	Picea pungens 'Glauca'		5284871	Picea pungens Engelm.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Picea pungens”
 pinus_nigra	tree	Pinus nigra		5284809	Pinus nigra J.F.Arnold	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-pinus_sylvestris	tree	Pinus sylvestris		5285637	Pinus sylvestris L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Pinus silvestris
+pinus_sylvestris	tree	Pinus sylvestris		5285637	Pinus sylvestris L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Pinus silvestris
 platanus_x_hispanica	tree	Platanus x hispanica		7400250	Platanus × hispanica Mill. ex Münchh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 populus	tree	Populus		3040183	Populus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	
 populus_alba	tree	Populus alba		3040233	Populus alba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
@@ -109,9 +109,9 @@ populus_nigra_italica	tree	Populus nigra 'Italica'		3040227	Populus nigra L.	SPE
 populus_simonii	tree	Populus simonii		3040231	Populus simonii Carrière	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 populus_tremula	tree	Populus tremula		3040249	Populus tremula L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 populus_x_canescens	tree	Populus x canescens		3040185	Populus × canescens (Aiton) Sm.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-populus_x_canadensis	tree	Populus × canadensis		8190077	Populus × canadensis Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Populus × euramericana
+populus_x_canadensis	tree	Populus × canadensis		8190077	Populus × canadensis Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Populus × euramericana
 populus_x_canadensis_serotina	tree	Populus × canadensis 'Serotina'		8190077	Populus × canadensis Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Populus × canadensis”
-populus_x_berolinensis	tree	Populus ×'Berolinensis'		3040183	Populus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	dopasowano jako „Populus ×”
+populus_x_berolinensis	tree	Populus ×'Berolinensis'		8345607	Populus × berolinensis K.Koch	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Populus × berolinensis”
 prunus_avium	tree	Prunus avium		3020791	Prunus avium (L.) L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 prunus_cerasifera	tree	Prunus cerasifera		3021730	Prunus cerasifera Ehrh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 prunus_cerasus	tree	Prunus cerasus		3021922	Prunus cerasus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
@@ -144,23 +144,22 @@ salix_viminalis	tree	Salix viminalis		5372933	Salix viminalis L.	SPECIES	ACCEPTE
 salix_x_sepulcralis_chrysocoma	tree	Salix × sepulcralis 'Chrysocoma'		5373037	Salix × sepulcralis Simonk.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Salix × sepulcralis”
 sambucus_nigra	tree	Sambucus nigra		2888728	Sambucus nigra L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 sorbus_aucuparia	tree	Sorbus aucuparia		3012167	Sorbus aucuparia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-sorbus_intermedia	tree	Sorbus intermedia							HIGHERRANK	100	słownik v1.6 (skrót gatunku)	
+sorbus_intermedia	tree	Sorbus intermedia (Ehrh.) Pers.		3012254	Sorbus intermedia (Ehrh.) Pers.	SPECIES	SYNONYM	10071055	EXACT	100	słownik v1.6 (skrót gatunku)	nazwa z autorem: bez autora GBIF ma kilka homonimów (dopasowanie tylko do rodziny)
 spiraea_x_vanhouttei	tree	Spiraea x vanhouttei		3026622	Spiraea × vanhouttei (Briot) Zabel	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-styphnolobium_japonicum	tree	Styphnolobium japonicum		2963569	Styphnolobium japonicum (L.) Schott	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Sophora japonica
+styphnolobium_japonicum	tree	Styphnolobium japonicum		2963569	Styphnolobium japonicum (L.) Schott	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Sophora japonica
 symphoricarpos_albus	tree	Symphoricarpos albus		8012439	Symphoricarpos albus (L.) K.Koch	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 symphoricarpos_orbiculatus	tree	Symphoricarpos orbiculatus		2888636	Symphoricarpos orbiculatus Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 syringa_vulgaris	tree	Syringa vulgaris		5415039	Syringa vulgaris L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 taxus_baccata	tree	Taxus baccata		5284517	Taxus baccata L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-taxus_baccata_f_kolumnowa	tree	Taxus baccata f. kolumnowa							NONE		słownik v1.6 (skrót gatunku)	
-taxus_x_media	tree	Taxus x media		6420771	Taxus × media Rehder	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-taxus_xmedia	tree	Taxus ×media		6420771	Taxus × media Rehder	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+taxus_baccata_fastigiata	tree	Taxus baccata 'Fastigiata'		5284517	Taxus baccata L.	SPECIES	ACCEPTED		EXACT	100	poprawka 0.2.0: „f. kolumnowa” → kultywar kolumnowy 'Fastigiata' [R — założenie do potwierdzenia]	dopasowano jako „Taxus baccata”
+taxus_x_media	tree	Taxus x media		6420771	Taxus × media Rehder	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	zapisy w słowniku: „Taxus x media”, „Taxus ×media”
 thuja_occidentalis	tree	Thuja occidentalis		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 thuja_occidentalis_aurescens	tree	Thuja occidentalis 'Aurescens'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
 thuja_occidentalis_columna	tree	Thuja occidentalis 'Columna'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
 thuja_occidentalis_globosa	tree	Thuja occidentalis 'Globosa'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
 thuja_occidentalis_smaragd	tree	Thuja occidentalis 'Smaragd'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
 thuja_plicata	tree	Thuja plicata		2684171	Thuja plicata Donn ex D.Don	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
-tilia_euchlora	tree	Tilia 'Euchlora'		3152041	Tilia L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Tilia euchlora | dopasowano jako „Tilia”
+tilia_euchlora	tree	Tilia 'Euchlora'		7149674	Tilia × euchlora K.Koch	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dawna pisownia w słowniku (poprawiona w 0.2.0): Tilia euchlora | dopasowano jako „Tilia × euchlora”
 tilia_americana	tree	Tilia americana		3152042	Tilia americana L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 tilia_cordata	tree	Tilia cordata		3152047	Tilia cordata Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
 tilia_cordata_greenspire	tree	Tilia cordata 'Greenspire'		3152047	Tilia cordata Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Tilia cordata”

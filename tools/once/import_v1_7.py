@@ -41,7 +41,7 @@ LABELS = {
 
 def slug(latin):
     t = re.sub(r"\(syn\..*?\)", "", latin)
-    t = t.replace("'", " ").replace("×", "x")
+    t = t.replace("'", " ").replace("×", " x ")
     return re.sub(r"[^a-z0-9]+", "_", t.lower()).strip("_")
 
 

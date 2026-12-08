@@ -1,66 +1,64 @@
 # OpenVTA — słownictwo opisu drzew
 
-Centralny wzorzec słownika OpenVTA: skróty i frazy opisu drzew, pojęcia, za którymi stoją, i taksony.
-Z niego budują się słownik Gboard i słownik wtyczki WorkField OpenVTA. Zmiany przechodzą przegląd (PR) i kontrolę (CI).
+**Zespół opisuje drzewa tak jak zawsze. OpenVTA tłumaczy jego słowa na wspólne pojęcia** i daje z powrotem:
+eksport do Standardu 688 i MoDrzew, położenie drzew na OpenVTAgramie (osie witalności V i mechaniki M),
+podpowiedzi w WorkField i porównywalność z innymi zespołami. Nikt nie musi zmieniać nawyków — integracja przychodzi
+przez tablicę konwersji. Każdy zespół, który się przyłącza, wzbogaca wspólny rdzeń o pojęcia ze swoich sytuacji.
 
-**Wersja słownictwa: 0.1.0** — import słownika v1.7 (703 wpisy) z modułu WorkField OpenVTA v1.3.
+**Wersja słownictwa: 0.2.0.**
+
+## Jak przyłącza się zespół
+
+1. **Tablica konwersji** — zespół daje swój słownik (Gboard albo TSV) i, jeśli ma, opisy drzew:
+   `python3 tools/conversion_table.py --team <nazwa> --dict dictionary.txt [--corpus opisy.csv --column Opis] --out teams/<nazwa>`
+   Każde brzmienie zespołu dostaje: pojęcie OpenVTA, literę A–K i oś V/M, strefę i rolę w łańcuchu, takson (GBIF)
+   i odpowiednik w rdzeniu. Przypisanie jest mechaniczne; czego silnik nie rozpoznaje, zostaje kandydatem.
+2. **Redundancja i kandydaci** (`systematyka.md`, `kandydaci.tsv`) — aliasy, skróty z kilkoma rozwinięciami,
+   grupy, których silnik nie rozróżnia, ten sam takson w różnym zapisie; frazy bez pojęcia do oceny (AI + kurator).
+3. **Decyzje** — `tools/apply_decisions.py`: do rdzenia, jako propozycja do rdzenia, do nakładki zespołu albo zostaje prywatne.
+
+Pilotaż: `teams/ekolabynet_v1_7/` — nasz słownik v1.7 (703 brzmienia).
 
 ## Jedno pojęcie, wiele brzmień
 
 | Warstwa | Plik | Co to jest |
 |---|---|---|
-| wpisy | `vocabulary/entries.tsv` | skrót + tekst, tak jak się je wpisuje (703) |
-| pojęcia | `vocabulary/tags.tsv` | znaczniki `x_*`, które czyta konwerter zał. 5 (40) |
-| taksony | `vocabulary/taxa.tsv` | drzewa i grzyby z kluczami GBIF Backbone (171) |
-| reguły | `mappings/profil_warszawa_688_v1_3.json` | profil konwertera: znaczniki, wzorce, grupy zał. 5 |
+| wpisy | `vocabulary/entries.tsv` | skrót + tekst, tak jak się je wpisuje |
+| pojęcia | `vocabulary/tags.tsv` | znaczniki `x_*` konwertera, z literą A–K, osią V/M, strefą i rolą |
+| taksony | `vocabulary/taxa.tsv` | drzewa i grzyby z kluczami GBIF Backbone |
+| reguły | `mappings/profil_warszawa_688_v1_3.json` | profil konwertera: wzorce, grupy zał. 5, poprawki nazw |
 
-Wpis wskazuje pojęcia (`engine_tags`, liczone silnikiem konwertera) i takson (`taxon_id`). Dwa wpisy o tej samej
-**sygnaturze** (pojęcia, parametry, zaprzeczenie) znaczą dla konwertera to samo — to mechaniczny test synonimii.
+Pojęcia uniwersalne są **stabilne** i zakotwiczone w dwóch układach:
+- **OpenVTAgram** — litera A–K (reguły liter v1) i oś: V = E + F + 2G + J, M = H + I + D;
+- **szkielet biologiczny** — strefa (S korzenie i stanowisko, P pień, K korona, B całe drzewo biotycznie,
+  W całe drzewo — ocena) × rola w łańcuchu (`stressor_input` → `structural_mediator` → `endogenous_response`
+  → `vitality_state`; `management`; `status`) × sprawca (takson GBIF).
 
 ## Stopnie i statusy
 
 | | |
 |---|---|
-| **tier** `core` | uniwersalne — rdzeń, dla wszystkich |
+| **tier** `core` | uniwersalne — rdzeń |
 | **tier** `local` | zespół albo projekt — nakładka `overlays/<nazwa>/entries.tsv` |
-| **tier** `private` | jeden wykonawca — tylko na telefonie (`openvta_dictionary`, status „new”), działa od razu |
-| **status** `proposed` | propozycja do rdzenia; wtyczka pokazuje ją jako „do przeglądu” |
-| **status** `accepted` | obowiązuje |
-| **status** `deprecated` | wycofany, z następcą w `replaced_by` — wpisów się nie kasuje |
+| **tier** `private` | jeden wykonawca — tylko na telefonie, działa od razu |
+| **status** `proposed` / `accepted` / `deprecated` | propozycja / obowiązuje / wycofany z następcą (wpisów się nie kasuje) |
 
-Słownik na telefonie = rdzeń + nakładki + wpisy prywatne. Zasady awansu: [GOVERNANCE.md](GOVERNANCE.md).
-
-## Szkielet (kotwice znaczenia)
-
-Każde pojęcie ma miejsce w szkielecie: **organ/strefa** (S korzenie i stanowisko, P pień, K korona,
-B całe drzewo biotycznie, W całe drzewo — ocena) × **rola w łańcuchu** (`stressor_input` → `structural_mediator`
-→ `endogenous_response` → `vitality_state`; `management`; `status`) × **sprawca** (takson, GBIF Backbone)
-× **skutek** (reguła zał. 5 albo „tylko opis”). Pojęcie, którego nie da się zakotwiczyć, zostaje lokalne.
+Zasady: [GOVERNANCE.md](GOVERNANCE.md). Kolumny: [SCHEMA.md](SCHEMA.md).
 
 ## Narzędzia
 
 ```
-python3 tools/validate.py [--fix] [--overlay overlays/<nazwa>/entries.tsv]   # kontrola (CI)
-python3 tools/build_outputs.py --out dist [--overlay …]                      # Gboard + tabela wtyczki
-python3 tools/harvest.py zwrot/dane.gpkg --out harvest/2026-12 [--gbif]      # kandydaci ze zwrotu
-python3 tools/apply_decisions.py harvest/2026-12/candidates.tsv --version 0.2.0
-python3 tools/resolve_gbif.py                                                # klucze GBIF dla nowych taksonów
-python3 tests/test_roundtrip.py && python3 tests/test_harvest.py
+python3 tools/conversion_table.py --team … --dict … --out teams/…   # tablica konwersji zespołu
+python3 tools/validate.py [--fix] [--overlay …]                     # kontrola (CI)
+python3 tools/build_outputs.py --out dist [--overlay …]             # słownik Gboard + tabela wtyczki WorkField
+python3 tools/harvest.py zwrot/dane.gpkg --out harvest/… [--gbif]   # kandydaci ze zwrotu z terenu
+python3 tools/apply_decisions.py harvest/…/candidates.tsv --version …
+python3 tools/resolve_gbif.py                                       # klucze GBIF
+python3 tests/test_roundtrip.py && python3 tests/test_conversion.py && python3 tests/test_harvest.py
 ```
-
-`build_outputs.py` bez nakładek daje bajt w bajt słownik v1.7 (sha256 `072d50e4…`). Tabelę `dist/openvta_dictionary.tsv`
-przyjmuje `migrate_form_v1_2_to_v1_3.py --dictionary` z modułu WorkField.
-
-## Stan 0.1.0 (z uruchomionych narzędzi)
-
-- 703 wpisy: otwiera 411, dopina 110, kilka fraz 22, takson 160; 255 ze znacznikiem, 170 z organem otwierającym frazę.
-- 171 taksonów (140 drzew, 31 grzybów): 169 z dokładnym dopasowaniem GBIF, w tym 4 nazwy, które GBIF trzyma jako synonimy.
-  Bez klucza: *Sorbus intermedia* (GBIF dopasowuje tylko rodzinę) i *Taxus baccata* f. kolumnowa (forma po polsku).
-- 13 wpisów-skrótów ma pisownię łacińską inną niż takson (poprawki z profilu 1.3; GBIF potwierdził każdą: pisownia
-  ze słownika nie dopasowuje się, poprawiona — tak). Tekst wpisów zostawiony bez zmian do decyzji kuratora.
-- 40 pojęć bez definicji (etykiety robocze); 12 skrótów z kilkoma rozwinięciami, 26 brzmień pod kilkoma skrótami.
 
 ## Licencja
 
-Do decyzji właściciela (propozycja: dane CC BY 4.0, narzędzia MIT). `engine/openvta_rdzen.py` to wyciąg
+Dane (`vocabulary/`, `mappings/`, `overlays/`, `teams/`, `sources/`): **CC BY 4.0** — [LICENSE-DATA.md](LICENSE-DATA.md).
+Narzędzia (`tools/`, `tests/`, `engine/`): **MIT** — [LICENSE](LICENSE). `engine/openvta_rdzen.py` to wyciąg
 z konwertera OpenVTA 1.3.
