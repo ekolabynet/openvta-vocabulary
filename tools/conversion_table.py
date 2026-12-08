@@ -84,10 +84,11 @@ def main():
             if s:
                 core_sig.setdefault(s, e)
 
-    descs = []
+    descs, raw_descs = [], []
     if a.corpus:
         with open(a.corpus, encoding="utf-8-sig", newline="") as fh:
-            descs = [V.norm(r.get(a.column) or "") for r in csv.DictReader(fh)]
+            raw_descs = [r.get(a.column) or "" for r in csv.DictReader(fh)]
+        descs = [V.norm(x) for x in raw_descs]
 
     rows = []
     for i, d in enumerate(team, 1):
@@ -173,17 +174,70 @@ def main():
 
     # kandydaci: brzmienia bez pojęcia i bez taksonu, bez odpowiednika w rdzeniu
     cands = []
+    bullets = sum(1 for r in rows if r["text"].lstrip().startswith("•")) >= 0.2 * len(rows)
     for r in rows:
         if r["engine_tags"] or r["taxon_id"]:
             continue
-        cands.append({"cand_id": "c" + r["row"][1:], "class": "takson" if r["group"] == "takson: nierozpoznany" else "opisowe",
+        cands.append({"cand_id": "c" + r["row"][1:], "class": candidate_class(r, bullets),
                       "shortcut": r["shortcut"], "text": r["text"], "engine_tags": "", "organ": r["organ"],
                       "match_entry": r["core_entry"], "match_text": r["core_relation"], "uses": r["uses"],
                       "operators": "", "origin": f"słownik zespołu {a.team}", "shortcut_clash": "", "nearest": "",
                       "gbif": "", "decision": "", "decision_note": ""})
     V.write_tsv(os.path.join(a.out, "kandydaci.tsv"), CAND_COLUMNS, cands,
                 comment=f"Brzmienia zespołu „{a.team}” bez pojęcia OpenVTA i bez taksonu — do oceny znaczenia.")
-    write_report(a, rows, cands, tags, descs)
+    corpus = corpus_pieces(raw_descs, rows, a.out) if raw_descs else None
+    write_report(a, rows, cands, tags, descs, corpus)
+
+
+PIECE_SPLIT = re.compile(r"[•;\n]|(?<!\d)[.,](?!\d)")   # jak vta_slownik_kalibracja 0.1
+
+
+def corpus_pieces(raw_descs, rows, out):
+    """Frazy opisów (kawałki między punktorami, średnikami, przecinkami i kropkami) a słownik zespołu i silnik.
+    Kawałek jest pokryty, gdy jest brzmieniem ze słownika albo silnik znajduje w nim pojęcie."""
+    team = {V.norm(r["text"]) for r in rows}
+    for r in rows:                                   # wpisy z kilkoma frazami („• regularna, • gęsta”) — także po kawałku
+        team |= {V.norm(x) for x in PIECE_SPLIT.split(r["text"]) if V.norm(x)}
+    prefixes = sorted((t for t in team if len(t) >= 6), key=len, reverse=True)
+    total = by_dict = by_engine = by_param = 0
+    miss, example = Counter(), {}
+    for d in raw_descs:
+        for piece in PIECE_SPLIT.split(str(d)):
+            n = V.norm(piece)
+            if not n or n in ("brak uwag", "brak"):
+                continue
+            total += 1
+            if n in team:
+                by_dict += 1
+            elif any(n.startswith(t + " ") or n.startswith(t) and n[len(t):len(t) + 1].isdigit() for t in prefixes):
+                by_param += 1                        # brzmienie słownika z dopisanym parametrem („asymetryczna 2m S”)
+            elif V.features(piece):
+                by_engine += 1
+            else:
+                t = template(n)
+                miss[t] += 1
+                example.setdefault(t, piece.strip())
+    rows_out = [{"template": t, "n": str(k), "share_of_uncovered": f"{k / max(1, sum(miss.values())):.4f}",
+                 "example": example[t]} for t, k in miss.most_common()]
+    V.write_tsv(os.path.join(out, "frazy_spoza_slownika.tsv"), ["template", "n", "share_of_uncovered", "example"], rows_out,
+                comment="Frazy z opisów zespołu, których nie ma w słowniku i w których silnik nie znajduje pojęcia (liczby → §).")
+    return {"total": total, "by_dict": by_dict, "by_param": by_param, "by_engine": by_engine, "miss": miss, "example": example}
+
+
+ORGAN_WORDS = {V.norm(o) for o, _ in V.ORGANS} | {"pien", "pnie", "odziomek", "podstawa", "konary", "galezie"}
+
+
+def candidate_class(r, bullets=True):
+    """Systematyka brzmień bez pojęcia: organ (otwiera frazę), modyfikator (dopina, krótki), opisowe.
+    Modyfikator rozpoznaje się po braku punktora — tylko w słowniku, który punktorów używa."""
+    if r["group"] == "takson: nierozpoznany":
+        return "takson"
+    n = V.norm(r["text"])
+    if n in ORGAN_WORDS:
+        return "organ"
+    if bullets and len(n.split()) <= 3 and not r["text"].lstrip().startswith("•"):
+        return "modyfikator"
+    return "opisowe"
 
 
 def core_version():
@@ -192,7 +246,7 @@ def core_version():
     return m.group(1) if m else "?"
 
 
-def write_report(a, rows, cands, tags, descs):
+def write_report(a, rows, cands, tags, descs, corpus=None):
     n = len(rows)
     phr = [r for r in rows if not r["group"].startswith("takson")]
     tax = [r for r in rows if r["group"].startswith("takson")]
@@ -208,7 +262,14 @@ def write_report(a, rows, cands, tags, descs):
          f"| frazy z pojęciem OpenVTA | {pct(len(with_tag), len(phr))} |",
          f"| frazy z literą A–K (OpenVTAgram) | {pct(sum(1 for r in phr if r['letters']), len(phr))} |",
          f"| taksony rozpoznane (GBIF) | {pct(sum(1 for r in tax if r['gbif_key']), len(tax))} |",
-         f"| odpowiednik w rdzeniu | {pct(sum(1 for r in rows if r['core_entry']), n)} |", ""]
+         f"| odpowiednik w rdzeniu | {pct(sum(1 for r in rows if r['core_entry']), n)} |"]
+    if corpus:
+        c = corpus
+        L += [f"| frazy w opisach: brzmienie ze słownika | {pct(c['by_dict'], c['total'])} |",
+              f"| frazy w opisach: brzmienie ze słownika z dopisanym parametrem | {pct(c['by_param'], c['total'])} |",
+              f"| frazy w opisach: pojęcie rozpoznane przez silnik (spoza słownika) | {pct(c['by_engine'], c['total'])} |",
+              f"| frazy w opisach: bez słownika i bez pojęcia | {pct(c['total'] - c['by_dict'] - c['by_param'] - c['by_engine'], c['total'])} |"]
+    L += [""]
     # profil szkieletu
     L += ["## 2. Profil szkieletu: strefa × rola w łańcuchu (liczba fraz)", "",
           "| strefa | " + " | ".join(ROLE_ORDER) + " |", "|---|" + "---|" * len(ROLE_ORDER)]
@@ -254,17 +315,33 @@ def write_report(a, rows, cands, tags, descs):
         for g in gb.values():
             L.append(f"- {g[0]['taxon_id']}: " + " ‖ ".join(f"`{x['shortcut']}` {x['text']}" for x in g))
     # kandydaci
-    org = Counter(r["organ"] or "organ nie podany" for r in cands)
+    cls = Counter(c["class"] for c in cands)
     L += ["", f"## 5. Kandydaci do oceny ({len(cands)})", "",
-          "Frazy, w których silnik nie znajduje pojęcia. Część to kontekst albo opis bez znaczenia diagnostycznego, "
-          "część — pojęcia, których brakuje w rdzeniu i w szkielecie. Według organu otwierającego frazę:", "",
-          "| organ | frazy |", "|---|---|"]
-    for k, v in org.most_common():
+          "Brzmienia, w których silnik nie znajduje pojęcia, w systematyce: **organ** (otwiera frazę, sam nie niesie "
+          "znaczenia), **modyfikator** (krótkie dopięcie: kierunek, nasilenie, „na wysokości”), **opisowe** (właściwi "
+          "kandydaci: objaw, kontekst stanowiska, konkurencja, zabieg), **takson** (nierozpoznany).", "",
+          "| klasa | brzmienia |", "|---|---|"]
+    for k, v in cls.most_common():
         L.append(f"| {k} | {v} |")
-    top = sorted(cands, key=lambda c: -int(c["uses"] or 0))[:40] if descs else cands[:40]
-    L += ["", "Pierwsze " + str(len(top)) + (" według liczby użyć:" if descs else " (bez korpusu — kolejność słownika):"), ""]
+    desc_c = [c for c in cands if c["class"] == "opisowe"]
+    top = sorted(desc_c, key=lambda c: -int(c["uses"] or 0))[:40] if descs else desc_c[:40]
+    L += ["", "Opisowe — pierwsze " + str(len(top)) + (" według liczby użyć:" if descs else " (bez korpusu — kolejność słownika):"), ""]
     for c in top:
         L.append(f"- `{c['shortcut']}` {c['text']}" + (f" — {c['uses']} użyć" if descs else ""))
+    if corpus:
+        m = corpus["miss"]
+        tot = sum(m.values())
+        cum, k = 0, 0
+        for _, v in m.most_common():
+            cum += v
+            k += 1
+            if cum >= 0.5 * tot:
+                break
+        L += ["", f"## 5a. Frazy z opisów spoza słownika ({len(m)} szablonów, {tot} wystąpień)", "",
+              f"Pisane ręcznie albo ze słownika innej wersji. Połowę wystąpień daje {k} najczęstszych szablonów "
+              f"(pełna lista: `frazy_spoza_slownika.tsv`).", "", "| n | szablon | przykład |", "|---|---|---|"]
+        for t, v in m.most_common(30):
+            L.append(f"| {v} | {t} | {corpus['example'][t]} |")
     L += ["", "## 6. Pytania do oceny (AI + kurator)", "",
           "Dla każdego kandydata: kontekst (faza, zagospodarowanie, teren) czy objaw? Jeśli objaw — które pojęcie rdzenia "
           "(węższe, szersze, pokrewne), a jeśli żadne — strefa, rola w łańcuchu, sprawca, litera A–K. Decyzja w "

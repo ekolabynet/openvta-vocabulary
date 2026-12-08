@@ -1,6 +1,6 @@
 # Tablica konwersji — zespół „ekolabynet_v1_7”
 
-Słownik: `openvta_dictionary_v1_7.tsv`, 703 brzmień; słownictwo OpenVTA 0.2.0; bez korpusu opisów (liczby użyć puste).
+Słownik: `openvta_dictionary_v1_7.tsv`, 703 brzmień; słownictwo OpenVTA 0.2.0; opisów drzew: 3349.
 
 Wszystkie przypisania poniżej są mechaniczne (silnik konwertera 1.3 i tabela taksonów). Brzmienia bez pojęcia to materiał do oceny, nie błąd.
 
@@ -12,6 +12,10 @@ Wszystkie przypisania poniżej są mechaniczne (silnik konwertera 1.3 i tabela t
 | frazy z literą A–K (OpenVTAgram) | 124 z 542 (23%) |
 | taksony rozpoznane (GBIF) | 161 z 161 (100%) |
 | odpowiednik w rdzeniu | 689 z 703 (98%) |
+| frazy w opisach: brzmienie ze słownika | 18830 z 33589 (56%) |
+| frazy w opisach: brzmienie ze słownika z dopisanym parametrem | 9406 z 33589 (28%) |
+| frazy w opisach: pojęcie rozpoznane przez silnik (spoza słownika) | 3360 z 33589 (10%) |
+| frazy w opisach: bez słownika i bez pojęcia | 1993 z 33589 (6%) |
 
 ## 2. Profil szkieletu: strefa × rola w łańcuchu (liczba fraz)
 
@@ -73,62 +77,93 @@ Ten sam takson, różny zapis:
 
 ## 5. Kandydaci do oceny (287)
 
-Frazy, w których silnik nie znajduje pojęcia. Część to kontekst albo opis bez znaczenia diagnostycznego, część — pojęcia, których brakuje w rdzeniu i w szkielecie. Według organu otwierającego frazę:
+Brzmienia, w których silnik nie znajduje pojęcia, w systematyce: **organ** (otwiera frazę, sam nie niesie znaczenia), **modyfikator** (krótkie dopięcie: kierunek, nasilenie, „na wysokości”), **opisowe** (właściwi kandydaci: objaw, kontekst stanowiska, konkurencja, zabieg), **takson** (nierozpoznany).
 
-| organ | frazy |
+| klasa | brzmienia |
 |---|---|
-| organ nie podany | 171 |
-| pień | 29 |
-| korona | 28 |
-| strefa korzeniowa | 18 |
-| przewodnik | 12 |
-| podstawa | 11 |
-| korzenie | 10 |
-| odziomek | 4 |
-| konar | 4 |
+| opisowe | 230 |
+| modyfikator | 48 |
+| organ | 9 |
 
-Pierwsze 40 (bez korpusu — kolejność słownika):
+Opisowe — pierwsze 40 według liczby użyć:
 
-- `pop` 20% obwodu pnia
-- `zzw` Zarząd Zieleni Warszawy
-- `brl` bardzo rozległy
-- `bw` bardzo wysokie
-- `co` cokół ogrodzenia
-- `doz` do zachowania
-- `dkd` • drzewo o kruchym drewnie
-- `ds` drzewo sąsiednie
-- `fi` fizjologiczny
-- `fb` fundament budynku
-- `fu` fundament urządzeń
-- `iod` i odgięty do 15°N od wysokości 2m
-- `iop` i odgięty do pionu od wysokości 2m
-- `iood` i odgięty ostro do 15°N od wysokości 2m
-- `kpw` • karpa po wyciętym drzewie
-- `ka` • korona asymetryczna
-- `kda` • korona dołem asymetryczna
-- `kg` • korona gęsta
-- `kj` • korona jednostronna
-- `kn` • korona nieregularna
-- `kng` • korona nieregularna, • gęsta,
-- `kow` • korona osadzona wysoko
-- `kr` • korona regularna
-- `krg` • korona regularna, • gęsta,
-- `ksa` • korona silnie asymetryczna
-- `kk` • korona skondensowana
-- `ksp` • korona spłaszczona w osi N-S
-- `ks` • korona szczątkowa
-- `li` liczny
-- `mb` materiały budowlane
-- `mc` mur ceglany
-- `m` • męski
-- `n` na pniu nr
-- `nw` na wysokości
-- `nw` na wysokości 1m
-- `na` nawierzchnię asfaltową
-- `nb` nawierzchnię betonową
-- `nt` nawierzchnię tłuczniową
-- `nkb` nawierzchnię z kostki betonowej
-- `npb` nawierzchnię z płyt betonowych
+- `knw` • korona na wysokości — 2640 użyć
+- `as` • asymetryczna — 1526 użyć
+- `sko` • strefa korzeniowa ograniczona — 1239 użyć
+- `rg` • regularna, • gęsta — 1053 użyć
+- `zw` • rośnie w zwarciu — 704 użyć
+- `pok` • rośnie pod koroną drzewa sąsiedniego — 422 użyć
+- `ozp` • odrosty z pnia — 417 użyć
+- `skb` • strefa korzeniowa bez ograniczeń — 379 użyć
+- `dlp` • drzewostan lokalnie przegęszczony, — 342 użyć
+- `nkb` nawierzchnię z kostki betonowej — 335 użyć
+- `sz` • szczątkowa — 301 użyć
+- `dpw` • deformacje przewodnika — 295 użyć
+- `zwc` • rośnie w częściowym zwarciu — 282 użyć
+- `za` • zamiera — 259 użyć
+- `ng` • nieregularna, • gęsta — 228 użyć
+- `zwp` • rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego — 213 użyć
+- `pkz` w potencjalnej kolizji z — 197 użyć
+- `do` • drzewo osłabione — 181 użyć
+- `kzdp` w potencjalnej kolizji z drzewem sąsiednim — 164 użyć
+- `dpn` • deformacje pnia — 150 użyć
+- `pk` • przyrosty karłowate — 148 użyć
+- `fn` • forma naturalna — 141 użyć
+- `dzz` • drzewo zaczyna zamierać — 140 użyć
+- `j` • jednostronna — 138 użyć
+- `kwp` • krzywizna wielostronna pnia — 118 użyć
+- `ps` • przyrosty słabe — 110 użyć
+- `kzd` w kolizji z drzewem sąsiednim — 110 użyć
+- `oup` • odrosty u podstawy — 106 użyć
+- `npb` nawierzchnię z płyt betonowych — 89 użyć
+- `kto` • koronę tworzą odrosty — 73 użyć
+- `ow` • osadzona wysoko — 72 użyć
+- `ktow` • koronę tworzą wieloletnie odrosty — 70 użyć
+- `zow` • zamiera od wierzchołka — 68 użyć
+- `fnw` • forma naturalna wielopniowa — 66 użyć
+- `por` • porośnięty — 64 użyć
+- `kr` • korona regularna — 62 użyć
+- `cp` • część przewodników — 60 użyć
+- `prp` • pnie rozchylone promieniście — 60 użyć
+- `sko4` • strefa korzeniowa ograniczona z 4 stron przez zagęszczenie podłoża — 58 użyć
+- `cpz` • część przewodników zamiera — 53 użyć
+
+## 5a. Frazy z opisów spoza słownika (706 szablonów, 1993 wystąpień)
+
+Pisane ręcznie albo ze słownika innej wersji. Połowę wystąpień daje 29 najczęstszych szablonów (pełna lista: `frazy_spoza_slownika.tsv`).
+
+| n | szablon | przykład |
+|---|---|---|
+| 261 | do §cm srednicy | do 6cm średnicy |
+| 106 | silne | silne |
+| 105 | gruby §% | gruby 60% |
+| 53 | krzywizna pnia | krzywizna pnia |
+| 46 | zdeformowana | zdeformowana |
+| 42 | n | N |
+| 40 | e | E |
+| 31 | korone tworza czesciowo odrosty | koronę tworzą czesciowo odrosty |
+| 22 | uszkodzenia §% systemu korzeniowego | uszkodzenia 10% systemu korzeniowego |
+| 22 | pien nr § | pień nr 1 |
+| 21 | ne | NE |
+| 21 | §% obwodu pnia | 100% obwodu pnia |
+| 20 | se | SE |
+| 17 | pomiar obwodow pni na wysokosci §m | pomiar obwodow pni na wysokości 1m |
+| 17 | pojedyncze odrosty z pnia | pojedyncze odrosty z pnia |
+| 16 | gruby §% fizjologiczny | gruby 60% fizjologiczny |
+| 15 | redukowana w przeszlosci | redukowana w przeszłości |
+| 15 | nw | NW |
+| 15 | pozostalosci scietego pnia o srednicy § cm | pozostałości ściętego pnia o średnicy 10 cm |
+| 14 | powyzej | powyżej |
+| 14 | lub | lub |
+| 14 | miejscami zredukowana | miejscami zredukowana |
+| 13 | do §% obwodu pnia | do 50% obwodu pnia |
+| 11 | wyrasta w dawnym zywoplocie | wyrasta w dawnym żywopłocie |
+| 10 | pozostalosci scietego pnia o srednicy §cm | pozostałości ściętego pnia o średnicy 12cm |
+| 10 | w otoczeniu drzewa trwaja prace budowlane | w otoczeniu drzewa trwają prace budowlane |
+| 10 | mlode | młode |
+| 9 | §m | 3m |
+| 9 | wyrasta w ogrodzeniu | wyrasta w ogrodzeniu |
+| 8 | §cm srednicy | 20cm średnicy |
 
 ## 6. Pytania do oceny (AI + kurator)
 
