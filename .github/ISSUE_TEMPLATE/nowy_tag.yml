@@ -1,0 +1,66 @@
+name: Propozycja wpisu albo pojęcia
+description: Nowe brzmienie, nowy skrót albo nowe pojęcie do słownictwa OpenVTA
+title: "[propozycja] "
+labels: ["propozycja"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Najpierw sprawdź `tools/harvest.py` — klasyfikuje kandydata mechanicznie (alias, wariant, nowa forma, opisowe).
+        Nowe **pojęcie** wymaga zakotwiczenia w szkielecie: organ, rola w łańcuchu, ewentualny sprawca (takson).
+  - type: input
+    id: shortcut
+    attributes:
+      label: Skrót
+      placeholder: np. kzn
+    validations:
+      required: true
+  - type: input
+    id: text
+    attributes:
+      label: Tekst (rozwinięcie)
+      placeholder: "• kora z licznymi naroślami"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Co to jest
+      options:
+        - nowy skrót do istniejącego wpisu (alias)
+        - inne brzmienie istniejącego wpisu (wariant)
+        - nowe brzmienie znanego pojęcia (znacznik x_*)
+        - nowe pojęcie opisowe
+        - takson (drzewo, grzyb, szkodnik)
+    validations:
+      required: true
+  - type: dropdown
+    id: zone
+    attributes:
+      label: Organ / strefa
+      options: ["S — korzenie i stanowisko", "P — pień", "K — korona", "B — całe drzewo, biotyczne", "W — całe drzewo, ocena", "nie dotyczy"]
+  - type: dropdown
+    id: role
+    attributes:
+      label: Rola w łańcuchu
+      options: ["stressor_input", "structural_mediator", "endogenous_response", "vitality_state", "management", "status", "nie dotyczy"]
+  - type: input
+    id: taxon
+    attributes:
+      label: Sprawca (nazwa łacińska), jeśli jest
+  - type: dropdown
+    id: zal5
+    attributes:
+      label: Czy ma wpływać na grupę zał. 5?
+      description: Jeśli tak, potrzebna reguła w mappings/ i test zgodności z konwerterem.
+      options: ["nie — tylko opis", "tak — propozycja reguły poniżej"]
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Uzasadnienie i przykłady użycia
+      description: Ile opisów, ilu wykonawców, przykładowe opisy drzew, najbliższe istniejące wpisy.
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Proponowany stopień
+      options: ["core — uniwersalny", "local — tylko dla zespołu albo projektu"]

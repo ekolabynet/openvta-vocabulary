@@ -1,0 +1,26 @@
+name: validate
+on:
+  push:
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kontrola słownictwa
+        run: |
+          overlays=$(find overlays -name entries.tsv -printf ' --overlay %p')
+          python3 tools/validate.py $overlays
+      - name: Słownik v1.7 nie zgubiony
+        run: python3 tests/test_roundtrip.py
+      - name: Zbiórka i decyzje na danych syntetycznych
+        run: python3 tests/test_harvest.py
+      - name: Słownik do pobrania
+        run: python3 tools/build_outputs.py --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openvta-dictionary
+          path: dist/

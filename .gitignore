@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/
+harvest/
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm

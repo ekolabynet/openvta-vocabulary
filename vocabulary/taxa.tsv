@@ -1,0 +1,173 @@
+# Taksony: drzewa ze skrótów słownika, grzyby z tabeli grzybów v1.1. Klucze GBIF: tools/resolve_gbif.py.
+taxon_id	kind	name_latin	name_pl	gbif_key	gbif_name	gbif_rank	gbif_status	gbif_accepted	gbif_match	gbif_confidence	name_source	note
+armillaria_mellea	fungus	Armillaria mellea	opieńka miodowa	2536891	Armillaria mellea (Vahl) P.Kumm.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f15: https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8badfc7e-3285-4ca7-8b93-2c16a310b86b/c/25.pdf	
+armillaria_spp	fungus	Armillaria spp.	ryzomorfy (opieńka)	2526021	Armillaria (Fr.) Staude	GENUS	ACCEPTED		EXACT	98	grzyby v1.1 f30: https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8badfc7e-3285-4ca7-8b93-2c16a310b86b/c/25.pdf (rodzaj)	dopasowano jako „Armillaria”
+cerioporus_squamosus	fungus	Cerioporus squamosus	żagwiak łuskowaty	2547092	Cerioporus squamosus (Huds.) Quél.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f25: https://tt.ibt.lt/index/category/1606-polyporus-squamosus-zvynuotoji-skyletabude; [L1] (jako żagiew łuskowata, Polyporus squamosus)	Cerioporus squamosus (syn. Polyporus squamosus)
+daedalea_quercina	fungus	Daedalea quercina	gmatwek dębowy	8879395	Daedalea quercina (L.) Pers.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f10: [L1]	
+fistulina_hepatica	fungus	Fistulina hepatica	ozorek dębowy	2531012	Fistulina hepatica (Schaeff.) With.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f07: [L1]	
+flammulina_velutipes	fungus	Flammulina velutipes	płomiennica zimowa	3341441	Flammulina velutipes (Curtis) Singer	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f32: https://www.national-geographic.pl/przyroda/plomiennica-zimowa-jadalny-grzyb-ktory-rosnie-podczas-mrozow/; https://en.wikipedia.org/wiki/Flammulina_velutipes	
+fomes_fomentarius	fungus	Fomes fomentarius	hubiak pospolity	8068867	Fomes fomentarius (L.) Fr.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f24: [L1]; https://spn.gov.pl/pliki-do-pobrania/otworz/3933b5b0-df1e-4b9a-bd0b-aa95ec62991b.pdf	
+fomitiporia_robusta	fungus	Fomitiporia robusta	guzoczyrka dębowa	2520459	Fomitiporia robusta (P.Karst.) Fiasson & Niemelä	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f13: [L2]; https://lasy.gov.pl/pl/publikacje/copy_of_gospodarka-lesna/ochrona_lasu/rozpoznawanie-chorob-infekcyjnych-drzew-lesnych	Fomitiporia robusta (syn. Phellinus robustus)
+fomitopsis_betulina	fungus	Fomitopsis betulina	pniarek brzozowy	9819973	Fomitopsis betulina (Bull.) B.K.Cui, M.L.Han & Y.C.Dai	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f27: [L2]; https://pmc.ncbi.nlm.nih.gov/articles/PMC5380686	Fomitopsis betulina (syn. Piptoporus betulinus)
+fomitopsis_pinicola	fungus	Fomitopsis pinicola	pniarek obrzeżony	2542395	Fomitopsis pinicola (Sw.) P.Karst.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f11: [L1]; agro.icm 2009	
+ganoderma_adspersum	fungus	Ganoderma adspersum	lakownica europejska	2549570	Ganoderma adspersum (Schulzer) Donk	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f17: https://gbif.org/species/2549570; [L2]	
+ganoderma_applanatum	fungus	Ganoderma applanatum	lakownica spłaszczona	2549834	Ganoderma applanatum (Pers.) Pat.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f04: [L1]; https://spn.gov.pl/pliki-do-pobrania/otworz/3933b5b0-df1e-4b9a-bd0b-aa95ec62991b.pdf	
+ganoderma_resinaceum	fungus	Ganoderma resinaceum	lakownica jasnomiąższowa	2549683	Ganoderma resinaceum Boud.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f05: https://gbif.org/species/2549683; [L2]	
+grifola_frondosa	fungus	Grifola frondosa	żagwica listkowata	2540800	Grifola frondosa (Dicks.) Gray	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f03: [L1]; [L2]	
+heterobasidion_abietinum	fungus	Heterobasidion abietinum	korzeniowiec jodłowy	2552006	Heterobasidion abietinum Niemelä & Korhonen	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f20: [L2]	
+heterobasidion_annosum	fungus	Heterobasidion annosum	korzeniowiec sosnowy	2551968	Heterobasidion annosum (Fr.) Bref.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f18: [L1]	
+heterobasidion_parviporum	fungus	Heterobasidion parviporum	korzeniowiec drobnopory	2552009	Heterobasidion parviporum Niemelä & Korhonen	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f19: [L1]; [L2]	
+inonotus_hispidus	fungus	Inonotus hispidus	błyskoporek szczotkowaty	2521208	Inonotus hispidus (Bull.) P.Karst.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f28: https://gbif.org/species/2521208; [L2]	
+kretzschmaria_deusta	fungus	Kretzschmaria deusta	zgliszczak pospolity	2577023	Kretzschmaria deusta (Hoffm.) P.M.D.Martin	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f21: https://gbif.org/species/2577023; [L2]	Kretzschmaria deusta (syn. Ustulina deusta)
+laetiporus_sulphureus	fungus	Laetiporus sulphureus	żółciak siarkowy	9072021	Laetiporus sulphureus (Bull.) Murrill	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f08: [L1]; https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-1cee5d7a-bec9-422e-9462-674066158c29/c/2009_08_548au.pdf	
+meripilus_giganteus	fungus	Meripilus giganteus	wachlarzowiec olbrzymi	2540761	Meripilus giganteus (Pers.) P.Karst.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f16: https://gbif.org/species/2540761	
+oxyporus_populinus	fungus	Oxyporus populinus	napień omszony	5239325	Oxyporus populinus (Schumach.) Donk	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f06: [L1]	
+perenniporia_fraxinea	fungus	Perenniporia fraxinea	trwałoporka jesionowa	2549202	Perenniporia fraxinea (Bull.) Ryvarden	SPECIES	SYNONYM	2549204	EXACT	100	grzyby v1.1 f23: https://gbif.org/species/2549202; https://kp.org.pl/pdf/pp/pdf2/PP_nr%202-2018_NOTATKA_Szczepkowski.pdf	
+phaeolus_schweinitzii	fungus	Phaeolus schweinitzii	murszak rdzawy	2542126	Phaeolus schweinitzii (Fr.) Pat.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f22: https://tt.ibt.lt/index/category/1610-phaeolus-schweinitzii-sveinico-rudapinte; https://dbpedia.org/page/Phaeolus_schweinitzii	
+phellinus_igniarius	fungus	Phellinus igniarius	czyreń ogniowy	2520862	Phellinus igniarius (L.) Quél.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f09: [L1]; [L2]	
+phellinus_pomaceus	fungus	Phellinus pomaceus	czyreń śliwowy	2520205	Phellinus pomaceus (Pers.) Maire	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f31: https://gbif.org/species/2520205; https://gd.eppo.int/taxon/PHELPO; [L1] (jako Phellinus tuberculosus)	Phellinus pomaceus (syn. Phellinus tuberculosus)
+pholiota_aurivella	fungus	Pholiota aurivella	łuskwiak złotawy	2534102	Pholiota aurivella (Batsch) P.Kumm.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f02: https://www.wildfooduk.com/mushroom-guide/golden-scalycap/; https://download.osmand.net/wiki/Category:Pholiota_aurivella	
+pholiota_squarrosa	fungus	Pholiota squarrosa	łuskwiak nastroszony	2534205	Pholiota squarrosa (Vahl) P.Kumm.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f01: https://commons.wikimedia.org/wiki/File:Łuskwiak_nastroszony_(Pholiota_squarrosa).jpg; https://dev.ling.pl/slownik/polsko-angielski/łuskwiak nastroszony	
+pleurotus_ostreatus	fungus	Pleurotus ostreatus	boczniak ostrygowaty	2526530	Pleurotus ostreatus (Jacq.) P.Kumm.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f12: https://apcz.umk.pl/HERB/article/download/73417/46713/244044; [L2]	
+porodaedalea_pini	fungus	Porodaedalea pini	czyrogmatwica sosnowa	9035469	Porodaedalea pini (Brot.) Murrill	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f26: https://www.grzyby.pl/gatunki/Phellinus_pini.htm; https://gbif.org/species/9035469; [L2]; [L1] (jako czyreń sosnowy)	Porodaedalea pini (syn. Phellinus pini)
+trametes_gibbosa	fungus	Trametes gibbosa	wrośniak garbaty	9208081	Trametes gibbosa (Pers.) Fr.	SPECIES	ACCEPTED		EXACT	100	grzyby v1.1 f14: [L1]; [L2]	
+abies_alba	tree	Abies alba		2685484	Abies alba Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+abies_concolor	tree	Abies concolor		2685580	Abies concolor (Gordon) Lindl. ex Hildebr.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+abies_koreana	tree	Abies koreana		2685681	Abies koreana E.H.Wilson	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+abies_nordmanniana	tree	Abies nordmanniana		2685552	Abies nordmanniana (Steven) Spach	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_campestre	tree	Acer campestre		3189863	Acer campestre L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_negundo	tree	Acer negundo		3189866	Acer negundo L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_platanoides	tree	Acer platanoides		3189846	Acer platanoides L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_pseudoplatanus	tree	Acer pseudoplatanus		3189870	Acer pseudoplatanus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_pseudoplatanus_purpureum	tree	Acer pseudoplatanus 'Purpureum'		3189870	Acer pseudoplatanus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Acer pseudoplatanus”
+acer_rubrum	tree	Acer rubrum		3189883	Acer rubrum L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_saccharinum	tree	Acer saccharinum		3189837	Acer saccharinum L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+acer_tataricum	tree	Acer tataricum		3189843	Acer tataricum L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+aesculus_hippocastanum	tree	Aesculus hippocastanum		3189815	Aesculus hippocastanum L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+ailanthus_altissima	tree	Ailanthus altissima		3190653	Ailanthus altissima (Mill.) Swingle	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+alnus_glutinosa	tree	Alnus glutinosa		2876213	Alnus glutinosa (L.) Gaertn.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+berberis_thunbergii	tree	Berberis thunbergii		3033896	Berberis thunbergii DC.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+berberis_vulgaris	tree	Berberis vulgaris		3033894	Berberis vulgaris L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+betula_pendula	tree	Betula pendula		5331916	Betula pendula Roth	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+betula_pubescens	tree	Betula pubescens		9118014	Betula pubescens Ehrh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+buxus_sempervirens	tree	Buxus sempervirens		2984671	Buxus sempervirens L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+carpinus_betulus	tree	Carpinus betulus		2875818	Carpinus betulus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+celtis_occidentalis	tree	Celtis occidentalis		2984481	Celtis occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+chaenomeles_speciosa	tree	Chaenomeles speciosa		3000679	Chaenomeles speciosa (Sweet) Nakai	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+chamaecyparis_lawsoniana	tree	Chamaecyparis lawsoniana		2683866	Chamaecyparis lawsoniana (A.Murray bis) Parl.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+chamaecyparis_nootkatensis	tree	Chamaecyparis nootkatensis		2683900	Chamaecyparis nootkatensis (D.Don) Spach	SPECIES	SYNONYM	2683894	EXACT	100	słownik v1.6 (skrót gatunku)	
+chamaecyparis_pisifera	tree	Chamaecyparis pisifera		2683880	Chamaecyparis pisifera (Siebold & Zucc.) Endl.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+clematis_vitalba	tree	Clematis vitalba		3033558	Clematis vitalba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+cornus_alba	tree	Cornus alba		8365953	Cornus alba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+cornus_sanguinea	tree	Cornus sanguinea		3082234	Cornus sanguinea L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+corylus_avellana	tree	Corylus avellana		2875979	Corylus avellana L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+corylus_colurna	tree	Corylus colurna		2875968	Corylus colurna L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+cotoneaster_horizontalis	tree	Cotoneaster horizontalis		3025617	Cotoneaster horizontalis Decne.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+cotoneaster_lucidus	tree	Cotoneaster lucidus		3025769	Cotoneaster lucidus Schltdl.	SPECIES	SYNONYM	3025770	EXACT	100	słownik v1.6 (skrót gatunku)	
+cotoneaster_sp	tree	Cotoneaster sp.		3025563	Cotoneaster Medik.	GENUS	ACCEPTED		EXACT	97	słownik v1.6 (skrót gatunku)	dopasowano jako „Cotoneaster”
+crataegus_monogyna	tree	Crataegus monogyna		9220780	Crataegus monogyna Jacq.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+elaeagnus_angustifolia	tree	Elaeagnus angustifolia		3039269	Elaeagnus angustifolia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+euonymus	tree	Euonymus		3169115	Euonymus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Euonymous
+euonymus_europaeus	tree	Euonymus europaeus		3169131	Euonymus europaeus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Euonymous europaea
+euonymus_verrucosus	tree	Euonymus verrucosus		7723078	Euonymus verrucosus Scop.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Euonymous verrucosa
+fagus_sylvatica	tree	Fagus sylvatica		2882316	Fagus sylvatica L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+forsythia_intermedia	tree	Forsythia intermedia		5415054	Forsythia × intermedia Zabel	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+fraxinus_excelsior	tree	Fraxinus excelsior		3172358	Fraxinus excelsior L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+fraxinus_pennsylvanica	tree	Fraxinus pennsylvanica		3172348	Fraxinus pennsylvanica Marshall	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+ginkgo_biloba	tree	Ginkgo biloba		2687885	Ginkgo biloba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+gleditsia_triacanthos	tree	Gleditsia triacanthos		2959443	Gleditsia triacanthos L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+hedera_helix	tree	Hedera helix		8351737	Hedera helix L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+hippophae_rhamnoides	tree	Hippophae rhamnoides		3039285	Hippophae rhamnoides L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+juglans_regia	tree	Juglans regia		3054368	Juglans regia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+juniperus_communis	tree	Juniperus communis		2684709	Juniperus communis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+juniperus_squamata	tree	Juniperus squamata		2684690	Juniperus squamata Buch.-Ham. ex D.Don	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+juniperus_x_pfitzeriana	tree	Juniperus × pfitzeriana		4939210	Juniperus × pfitzeriana (Späth) P.A.Schmidt	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Juniperus ×'Pfitzeriana'
+larix_decidua	tree	Larix decidua		2686212	Larix decidua Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Larix europaea
+larix_decidua_subsp_polonica	tree	Larix decidua subsp. polonica		6409296	Larix decidua subsp. polonica (Racib.) A.E.Murray, 1982	SUBSPECIES	SYNONYM	2686226	EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Larix europaea subsp. polonica
+larix_kaempferi	tree	Larix kaempferi		2686157	Larix kaempferi (Lamb.) Carrière	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Larix kaemfderi
+ligustrum_vulgare	tree	Ligustrum vulgare		3172300	Ligustrum vulgare L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+malus_baccata	tree	Malus baccata		3001362	Malus baccata (L.) Borkh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+malus_domestica	tree	Malus domestica		3001244	Malus domestica (Suckow) Borkh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+malus_purpurea	tree	Malus purpurea		3001270	Malus × purpurea (A.Barbier) Rehder	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+malus_sylvestris	tree	Malus sylvestris		3001509	Malus sylvestris Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+morus_alba	tree	Morus alba		5361889	Morus alba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+parthenocissus_inserta	tree	Parthenocissus inserta		3039203	Parthenocissus inserta (A.Kern.) Fritsch	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+parthenocissus_quinquefolia	tree	Parthenocissus quinquefolia		3039194	Parthenocissus quinquefolia (L.) Planch.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+philadelphus_coronarius	tree	Philadelphus coronarius		2986045	Philadelphus coronarius L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+physocarpus_opulifolius	tree	Physocarpus opulifolius		2988354	Physocarpus opulifolius (L.) Maxim.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+picea_abies	tree	Picea abies		5284884	Picea abies (L.) H.Karst.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+picea_omorika	tree	Picea omorika		5284950	Picea omorika (Pancic) Purk.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+picea_pungens	tree	Picea pungens		5284871	Picea pungens Engelm.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+picea_pungens_glauca	tree	Picea pungens 'Glauca'		5284871	Picea pungens Engelm.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Picea pungens”
+pinus_nigra	tree	Pinus nigra		5284809	Pinus nigra J.F.Arnold	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+pinus_sylvestris	tree	Pinus sylvestris		5285637	Pinus sylvestris L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Pinus silvestris
+platanus_x_hispanica	tree	Platanus x hispanica		7400250	Platanus × hispanica Mill. ex Münchh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+populus	tree	Populus		3040183	Populus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	
+populus_alba	tree	Populus alba		3040233	Populus alba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+populus_nigra	tree	Populus nigra		3040227	Populus nigra L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+populus_nigra_italica	tree	Populus nigra 'Italica'		3040227	Populus nigra L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Populus nigra”
+populus_simonii	tree	Populus simonii		3040231	Populus simonii Carrière	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+populus_tremula	tree	Populus tremula		3040249	Populus tremula L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+populus_x_canescens	tree	Populus x canescens		3040185	Populus × canescens (Aiton) Sm.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+populus_x_canadensis	tree	Populus × canadensis		8190077	Populus × canadensis Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Populus × euramericana
+populus_x_canadensis_serotina	tree	Populus × canadensis 'Serotina'		8190077	Populus × canadensis Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Populus × canadensis”
+populus_x_berolinensis	tree	Populus ×'Berolinensis'		3040183	Populus L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	dopasowano jako „Populus ×”
+prunus_avium	tree	Prunus avium		3020791	Prunus avium (L.) L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_cerasifera	tree	Prunus cerasifera		3021730	Prunus cerasifera Ehrh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_cerasus	tree	Prunus cerasus		3021922	Prunus cerasus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_domestica	tree	Prunus domestica		7931731	Prunus domestica L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_padus	tree	Prunus padus		3021037	Prunus padus L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_serotina	tree	Prunus serotina		3021850	Prunus serotina Ehrh.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_serrulata	tree	Prunus serrulata		3022609	Prunus serrulata Lindl.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+prunus_serrulata_kanzan	tree	Prunus serrulata 'Kanzan'		3022609	Prunus serrulata Lindl.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Prunus serrulata”
+prunus_serrulata_royal_burgundy	tree	Prunus serrulata 'Royal Burgundy'		3022609	Prunus serrulata Lindl.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Prunus serrulata”
+prunus_spinosa	tree	Prunus spinosa		3023221	Prunus spinosa L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+pseudotsuga_menziesii	tree	Pseudotsuga menziesii		2685796	Pseudotsuga menziesii (Mirb.) Franco	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+pyracantha_coccinea	tree	Pyracantha coccinea		2988188	Pyracantha coccinea M.Roem.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+pyrus_communis	tree	Pyrus communis		5362573	Pyrus communis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+quercus_petraea	tree	Quercus petraea		2880130	Quercus petraea (Matt.) Liebl.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+quercus_robur	tree	Quercus robur		2878688	Quercus robur L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+quercus_rubra	tree	Quercus rubra		2880539	Quercus rubra L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+rhamnus_cathartica	tree	Rhamnus cathartica		3039491	Rhamnus cathartica L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+rhus_typhina	tree	Rhus typhina		3190538	Rhus typhina L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+ribes_alpinum	tree	Ribes alpinum		2986184	Ribes alpinum L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+robinia_pseudoacacia	tree	Robinia pseudoacacia		5352251	Robinia pseudoacacia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+rosa_canina	tree	Rosa canina		3002461	Rosa canina L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+rosa_multiflora	tree	Rosa multiflora		3003244	Rosa multiflora Thunb.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix	tree	Salix		3039576	Salix L.	GENUS	ACCEPTED		EXACT	96	słownik v1.6 (skrót gatunku)	
+salix_alba	tree	Salix alba		5372513	Salix alba L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix_caprea	tree	Salix caprea		5372952	Salix caprea L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix_cinerea	tree	Salix cinerea		5372605	Salix cinerea L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix_fragilis	tree	Salix fragilis		5372829	Salix fragilis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix_pentandra	tree	Salix pentandra		5372647	Salix pentandra L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix_viminalis	tree	Salix viminalis		5372933	Salix viminalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+salix_x_sepulcralis_chrysocoma	tree	Salix × sepulcralis 'Chrysocoma'		5373037	Salix × sepulcralis Simonk.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Salix × sepulcralis”
+sambucus_nigra	tree	Sambucus nigra		2888728	Sambucus nigra L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+sorbus_aucuparia	tree	Sorbus aucuparia		3012167	Sorbus aucuparia L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+sorbus_intermedia	tree	Sorbus intermedia							HIGHERRANK	100	słownik v1.6 (skrót gatunku)	
+spiraea_x_vanhouttei	tree	Spiraea x vanhouttei		3026622	Spiraea × vanhouttei (Briot) Zabel	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+styphnolobium_japonicum	tree	Styphnolobium japonicum		2963569	Styphnolobium japonicum (L.) Schott	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Sophora japonica
+symphoricarpos_albus	tree	Symphoricarpos albus		8012439	Symphoricarpos albus (L.) K.Koch	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+symphoricarpos_orbiculatus	tree	Symphoricarpos orbiculatus		2888636	Symphoricarpos orbiculatus Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+syringa_vulgaris	tree	Syringa vulgaris		5415039	Syringa vulgaris L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+taxus_baccata	tree	Taxus baccata		5284517	Taxus baccata L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+taxus_baccata_f_kolumnowa	tree	Taxus baccata f. kolumnowa							NONE		słownik v1.6 (skrót gatunku)	
+taxus_x_media	tree	Taxus x media		6420771	Taxus × media Rehder	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+taxus_xmedia	tree	Taxus ×media		6420771	Taxus × media Rehder	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+thuja_occidentalis	tree	Thuja occidentalis		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+thuja_occidentalis_aurescens	tree	Thuja occidentalis 'Aurescens'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
+thuja_occidentalis_columna	tree	Thuja occidentalis 'Columna'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
+thuja_occidentalis_globosa	tree	Thuja occidentalis 'Globosa'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
+thuja_occidentalis_smaragd	tree	Thuja occidentalis 'Smaragd'		2684178	Thuja occidentalis L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Thuja occidentalis”
+thuja_plicata	tree	Thuja plicata		2684171	Thuja plicata Donn ex D.Don	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+tilia_euchlora	tree	Tilia 'Euchlora'		3152041	Tilia L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	pisownia w słowniku: Tilia euchlora | dopasowano jako „Tilia”
+tilia_americana	tree	Tilia americana		3152042	Tilia americana L.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+tilia_cordata	tree	Tilia cordata		3152047	Tilia cordata Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+tilia_cordata_greenspire	tree	Tilia cordata 'Greenspire'		3152047	Tilia cordata Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Tilia cordata”
+tilia_platyphyllos	tree	Tilia platyphyllos		3152048	Tilia platyphyllos Scop.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+tilia_tomentosa	tree	Tilia tomentosa		4259350	Tilia tomentosa Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+tilia_tomentosa_brabant	tree	Tilia tomentosa 'Brabant'		4259350	Tilia tomentosa Moench	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	dopasowano jako „Tilia tomentosa”
+ulmus_laevis	tree	Ulmus laevis		7303616	Ulmus laevis Pall.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+ulmus_minor	tree	Ulmus minor		5361865	Ulmus minor Mill.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	
+vitis	tree	Vitis		7467468	Vitis L.	GENUS	ACCEPTED		EXACT	98	słownik v1.6 (skrót gatunku)	
+vitis_riparia	tree	Vitis riparia		5372385	Vitis riparia Michx.	SPECIES	ACCEPTED		EXACT	100	słownik v1.6 (skrót gatunku)	

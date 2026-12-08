@@ -1,0 +1,34 @@
+# Wyciąg z openvta/grzyby_standard688_openvta_v1_1.tsv (projekt „Relative Biology Of Trees”, 2026-12-07): kolumny potrzebne do taksonów.
+# Łacina tylko ze źródeł w zrodlo_laciny (sprawdzone wyszukiwaniem 2026-12-07). Grupy zał. 5 zostają w mappings/ (profil).
+id	gatunek_PL	synonimy_PL	lacina_zweryfikowana	zrodlo_laciny	regex_korpusu
+f01	łuskwiak nastroszony		Pholiota squarrosa	https://commons.wikimedia.org/wiki/File:Łuskwiak_nastroszony_(Pholiota_squarrosa).jpg; https://dev.ling.pl/slownik/polsko-angielski/łuskwiak nastroszony	łuskwiak nastroszon
+f02	łuskwiak złotawy		Pholiota aurivella	https://www.wildfooduk.com/mushroom-guide/golden-scalycap/; https://download.osmand.net/wiki/Category:Pholiota_aurivella	łuskwiak złot
+f03	żagwica listkowata		Grifola frondosa	[L1]; [L2]	żagwic
+f04	lakownica spłaszczona		Ganoderma applanatum	[L1]; https://spn.gov.pl/pliki-do-pobrania/otworz/3933b5b0-df1e-4b9a-bd0b-aa95ec62991b.pdf	lakownica spłaszcz
+f05	lakownica jasnomiąższowa		Ganoderma resinaceum	https://gbif.org/species/2549683; [L2]	jasnomiąższ
+f06	napień omszony		Oxyporus populinus	[L1]	napie[nń] omszon
+f07	ozorek dębowy		Fistulina hepatica	[L1]	ozor
+f08	żółciak siarkowy		Laetiporus sulphureus	[L1]; https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-1cee5d7a-bec9-422e-9462-674066158c29/c/2009_08_548au.pdf	żółciak
+f09	czyreń ogniowy		Phellinus igniarius	[L1]; [L2]	czyre[nń] ogniow
+f10	gmatwek dębowy		Daedalea quercina	[L1]	gmatwek
+f11	pniarek obrzeżony		Fomitopsis pinicola	[L1]; agro.icm 2009	pniarek obrze
+f12	boczniak ostrygowaty		Pleurotus ostreatus	https://apcz.umk.pl/HERB/article/download/73417/46713/244044; [L2]	boczniak
+f13	guzoczyrka dębowa	czyreń dębowy	Fomitiporia robusta (syn. Phellinus robustus)	[L2]; https://lasy.gov.pl/pl/publikacje/copy_of_gospodarka-lesna/ochrona_lasu/rozpoznawanie-chorob-infekcyjnych-drzew-lesnych	guzoczyr|czyre[nń] dębow
+f14	wrośniak garbaty		Trametes gibbosa	[L1]; [L2]	wrośniak
+f15	opieńka miodowa		Armillaria mellea	https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8badfc7e-3285-4ca7-8b93-2c16a310b86b/c/25.pdf	opie[nń]k
+f16	wachlarzowiec olbrzymi		Meripilus giganteus	https://gbif.org/species/2540761	wachlarzow
+f17	lakownica europejska		Ganoderma adspersum	https://gbif.org/species/2549570; [L2]	lakownica europ
+f18	korzeniowiec sosnowy		Heterobasidion annosum	[L1]	korzeniowiec sosn
+f19	korzeniowiec drobnopory		Heterobasidion parviporum	[L1]; [L2]	drobnopor
+f20	korzeniowiec jodłowy		Heterobasidion abietinum	[L2]	korzeniowiec jodł
+f21	zgliszczak pospolity		Kretzschmaria deusta (syn. Ustulina deusta)	https://gbif.org/species/2577023; [L2]	zgliszcz
+f22	murszak rdzawy		Phaeolus schweinitzii	https://tt.ibt.lt/index/category/1610-phaeolus-schweinitzii-sveinico-rudapinte; https://dbpedia.org/page/Phaeolus_schweinitzii	murszak
+f23	trwałoporka jesionowa		Perenniporia fraxinea	https://gbif.org/species/2549202; https://kp.org.pl/pdf/pp/pdf2/PP_nr%202-2018_NOTATKA_Szczepkowski.pdf	trwałopor
+f24	hubiak pospolity		Fomes fomentarius	[L1]; https://spn.gov.pl/pliki-do-pobrania/otworz/3933b5b0-df1e-4b9a-bd0b-aa95ec62991b.pdf	hubiak
+f25	żagwiak łuskowaty	żagiew łuskowata	Cerioporus squamosus (syn. Polyporus squamosus)	https://tt.ibt.lt/index/category/1606-polyporus-squamosus-zvynuotoji-skyletabude; [L1] (jako żagiew łuskowata, Polyporus squamosus)	żagwiak|żagiew łuskow
+f26	czyrogmatwica sosnowa	czyreń sosnowy	Porodaedalea pini (syn. Phellinus pini)	https://www.grzyby.pl/gatunki/Phellinus_pini.htm; https://gbif.org/species/9035469; [L2]; [L1] (jako czyreń sosnowy)	czyre[nń]\w* sosnow|czyrogmatw
+f27	pniarek brzozowy	białoporek brzozowy; porek brzozowy	Fomitopsis betulina (syn. Piptoporus betulinus)	[L2]; https://pmc.ncbi.nlm.nih.gov/articles/PMC5380686	pniarek brzoz|porek brzoz
+f28	błyskoporek szczotkowaty	włóknouszek szczotkowaty	Inonotus hispidus	https://gbif.org/species/2521208; [L2]	błyskopor
+f30	ryzomorfy (opieńka)		Armillaria spp.	https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8badfc7e-3285-4ca7-8b93-2c16a310b86b/c/25.pdf (rodzaj)	ryzomorf
+f31	czyreń śliwowy		Phellinus pomaceus (syn. Phellinus tuberculosus)	https://gbif.org/species/2520205; https://gd.eppo.int/taxon/PHELPO; [L1] (jako Phellinus tuberculosus)	czyre[nń]\w* śliwow
+f32	płomiennica zimowa		Flammulina velutipes	https://www.national-geographic.pl/przyroda/plomiennica-zimowa-jadalny-grzyb-ktory-rosnie-podczas-mrozow/; https://en.wikipedia.org/wiki/Flammulina_velutipes	p[łl]omien+ica|zimówk

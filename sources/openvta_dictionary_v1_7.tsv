@@ -1,0 +1,704 @@
+shortcut	text	language	role	type	status	source
+czso	(czyreń sosnowy)	pl-PL	dopina	fraza	active	v1.6
+pob	(pniarek obrzeżony)	pl-PL	dopina	fraza	active	v1.6
+pop	20% obwodu pnia	pl-PL	dopina	fraza	active	v1.6
+aba	Abies alba	pl-PL	takson	takson	active	v1.6
+abc	Abies concolor	pl-PL	takson	takson	active	v1.6
+abk	Abies koreana	pl-PL	takson	takson	active	v1.6
+abn	Abies nordmanniana	pl-PL	takson	takson	active	v1.6
+aca	Acer campestre	pl-PL	takson	takson	active	v1.6
+an	Acer negundo	pl-PL	takson	takson	active	v1.6
+apl	Acer platanoides	pl-PL	takson	takson	active	v1.6
+aps	Acer pseudoplatanus	pl-PL	takson	takson	active	v1.6
+apsp	Acer pseudoplatanus 'Purpureum'	pl-PL	takson	takson	active	v1.6
+acr	Acer rubrum	pl-PL	takson	takson	active	v1.6
+acs	Acer saccharinum	pl-PL	takson	takson	active	v1.6
+act	Acer tataricum	pl-PL	takson	takson	active	v1.6
+at	Acer tataricum	pl-PL	takson	takson	active	v1.6
+ah	Aesculus hippocastanum	pl-PL	takson	takson	active	v1.6
+aila	Ailanthus altissima	pl-PL	takson	takson	active	v1.6
+alg	Alnus glutinosa	pl-PL	takson	takson	active	v1.6
+ag	Alnus glutinosa	pl-PL	takson	takson	active	v1.6
+bet	Berberis thunbergii	pl-PL	takson	takson	active	v1.6
+bev	Berberis vulgaris	pl-PL	takson	takson	active	v1.6
+bp	Betula pendula	pl-PL	takson	takson	active	v1.6
+bpu	Betula pubescens	pl-PL	takson	takson	active	v1.6
+bus	Buxus sempervirens	pl-PL	takson	takson	active	v1.6
+cb	Carpinus betulus	pl-PL	takson	takson	active	v1.6
+celo	Celtis occidentalis	pl-PL	takson	takson	active	v1.6
+chs	Chaenomeles speciosa	pl-PL	takson	takson	active	v1.6
+chl	Chamaecyparis lawsoniana	pl-PL	takson	takson	active	v1.6
+chn	Chamaecyparis nootkatensis	pl-PL	takson	takson	active	v1.6
+chp	Chamaecyparis pisifera	pl-PL	takson	takson	active	v1.6
+clev	Clematis vitalba	pl-PL	takson	takson	active	v1.6
+coa	Cornus alba	pl-PL	takson	takson	active	v1.6
+cos	Cornus sanguinea	pl-PL	takson	takson	active	v1.6
+csa	Cornus sanguinea	pl-PL	takson	takson	active	v1.6
+ca	Corylus avellana	pl-PL	takson	takson	active	v1.6
+cco	Corylus colurna	pl-PL	takson	takson	active	v1.6
+coh	Cotoneaster horizontalis	pl-PL	takson	takson	active	v1.6
+col	Cotoneaster lucidus	pl-PL	takson	takson	active	v1.6
+cot	Cotoneaster sp.	pl-PL	takson	takson	active	v1.6
+crm	Crataegus monogyna	pl-PL	takson	takson	active	v1.6
+cm	Crataegus monogyna	pl-PL	takson	takson	active	v1.6
+ela	Elaeagnus angustifolia	pl-PL	takson	takson	active	v1.6
+euo	Euonymous	pl-PL	takson	takson	active	v1.6
+eve	Euonymous europaea	pl-PL	takson	takson	active	v1.6
+euoe	Euonymous europaea	pl-PL	takson	takson	active	v1.6
+evv	Euonymous verrucosa	pl-PL	takson	takson	active	v1.6
+euov	Euonymous verrucosa	pl-PL	takson	takson	active	v1.6
+fs	Fagus sylvatica	pl-PL	takson	takson	active	v1.6
+foi	Forsythia intermedia	pl-PL	takson	takson	active	v1.6
+fe	Fraxinus excelsior	pl-PL	takson	takson	active	v1.6
+fp	Fraxinus pennsylvanica	pl-PL	takson	takson	active	v1.6
+gb	Ginkgo biloba	pl-PL	takson	takson	active	v1.6
+glt	Gleditsia triacanthos	pl-PL	takson	takson	active	v1.6
+heh	Hedera helix	pl-PL	takson	takson	active	v1.6
+hir	Hippophae rhamnoides	pl-PL	takson	takson	active	v1.6
+jr	Juglans regia	pl-PL	takson	takson	active	v1.6
+juc	Juniperus communis	pl-PL	takson	takson	active	v1.6
+jc	Juniperus communis	pl-PL	takson	takson	active	v1.6
+jus	Juniperus squamata	pl-PL	takson	takson	active	v1.6
+jup	Juniperus ×'Pfitzeriana'	pl-PL	takson	takson	active	v1.6
+ld	Larix decidua	pl-PL	takson	takson	active	v1.6
+lae	Larix europaea	pl-PL	takson	takson	active	v1.6
+laep	Larix europaea subsp. polonica	pl-PL	takson	takson	active	v1.6
+lak	Larix kaemfderi	pl-PL	takson	takson	active	v1.6
+liv	Ligustrum vulgare	pl-PL	takson	takson	active	v1.6
+mba	Malus baccata	pl-PL	takson	takson	active	v1.6
+md	Malus domestica	pl-PL	takson	takson	active	v1.6
+map	Malus purpurea	pl-PL	takson	takson	active	v1.6
+mp	Malus purpurea	pl-PL	takson	takson	active	v1.6
+ms	Malus sylvestris	pl-PL	takson	takson	active	v1.6
+moa	Morus alba	pl-PL	takson	takson	active	v1.6
+pai	Parthenocissus inserta	pl-PL	takson	takson	active	v1.6
+pari	Parthenocissus inserta	pl-PL	takson	takson	active	v1.6
+parq	Parthenocissus quinquefolia	pl-PL	takson	takson	active	v1.6
+phc	Philadelphus coronarius	pl-PL	takson	takson	active	v1.6
+pho	Physocarpus opulifolius	pl-PL	takson	takson	active	v1.6
+pia	Picea abies	pl-PL	takson	takson	active	v1.6
+pio	Picea omorika	pl-PL	takson	takson	active	v1.6
+pip	Picea pungens	pl-PL	takson	takson	active	v1.6
+pipg	Picea pungens 'Glauca'	pl-PL	takson	takson	active	v1.6
+pin	Pinus nigra	pl-PL	takson	takson	active	v1.6
+pis	Pinus silvestris	pl-PL	takson	takson	active	v1.6
+plh	Platanus x hispanica	pl-PL	takson	takson	active	v1.6
+pa	Populus alba	pl-PL	takson	takson	active	v1.6
+pccs	Populus × canadensis 'Serotina'	pl-PL	takson	takson	active	v1.6
+pn	Populus nigra	pl-PL	takson	takson	active	v1.6
+pni	Populus nigra 'Italica'	pl-PL	takson	takson	active	v1.6
+pos	Populus simonii	pl-PL	takson	takson	active	v1.6
+pot	Populus tremula	pl-PL	takson	takson	active	v1.6
+pt	Populus tremula	pl-PL	takson	takson	active	v1.6
+pxs	Populus x canadensis 'Serotina'	pl-PL	takson	takson	active	v1.6
+poc	Populus x canescens	pl-PL	takson	takson	active	v1.6
+pc	Populus x canescens	pl-PL	takson	takson	active	v1.6
+pe	Populus × euramericana	pl-PL	takson	takson	active	v1.6
+pbe	Populus ×'Berolinensis'	pl-PL	takson	takson	active	v1.6
+pra	Prunus avium	pl-PL	takson	takson	active	v1.6
+prc	Prunus cerasifera	pl-PL	takson	takson	active	v1.6
+pce	Prunus cerasifera	pl-PL	takson	takson	active	v1.6
+prcs	Prunus cerasus	pl-PL	takson	takson	active	v1.6
+prd	Prunus domestica	pl-PL	takson	takson	active	v1.6
+prpa	Prunus padus	pl-PL	takson	takson	active	v1.6
+prse	Prunus serotina	pl-PL	takson	takson	active	v1.6
+prser	Prunus serrulata	pl-PL	takson	takson	active	v1.6
+prserk	Prunus serrulata 'Kanzan'	pl-PL	takson	takson	active	v1.6
+prserrb	Prunus serrulata 'Royal Burgundy'	pl-PL	takson	takson	active	v1.6
+prsp	Prunus spinosa	pl-PL	takson	takson	active	v1.6
+psm	Pseudotsuga menziesii	pl-PL	takson	takson	active	v1.6
+pyco	Pyracantha coccinea	pl-PL	takson	takson	active	v1.6
+pyc	Pyrus communis	pl-PL	takson	takson	active	v1.6
+qp	Quercus petraea	pl-PL	takson	takson	active	v1.6
+qr	Quercus robur	pl-PL	takson	takson	active	v1.6
+qru	Quercus rubra	pl-PL	takson	takson	active	v1.6
+rhc	Rhamnus cathartica	pl-PL	takson	takson	active	v1.6
+rht	Rhus typhina	pl-PL	takson	takson	active	v1.6
+ria	Ribes alpinum	pl-PL	takson	takson	active	v1.6
+rp	Robinia pseudoacacia	pl-PL	takson	takson	active	v1.6
+rpa	Robinia pseudoacacia	pl-PL	takson	takson	active	v1.6
+rop	Robinia pseudoacacia	pl-PL	takson	takson	active	v1.6
+roc	Rosa canina	pl-PL	takson	takson	active	v1.6
+rom	Rosa multiflora	pl-PL	takson	takson	active	v1.6
+s	Salix	pl-PL	takson	takson	active	v1.6
+salalb	Salix alba	pl-PL	dopina	fraza	active	v1.6
+sal	Salix alba	pl-PL	takson	takson	active	v1.6
+sac	Salix caprea	pl-PL	takson	takson	active	v1.6
+sc	Salix caprea	pl-PL	takson	takson	active	v1.6
+sci	Salix cinerea	pl-PL	takson	takson	active	v1.6
+saf	Salix fragilis	pl-PL	takson	takson	active	v1.6
+sf	Salix fragilis	pl-PL	takson	takson	active	v1.6
+sap	Salix pentandra	pl-PL	takson	takson	active	v1.6
+sav	Salix viminalis	pl-PL	takson	takson	active	v1.6
+ssc	Salix × sepulcralis 'Chrysocoma'	pl-PL	takson	takson	active	v1.6
+san	Sambucus nigra	pl-PL	takson	takson	active	v1.6
+sn	Sambucus nigra	pl-PL	takson	takson	active	v1.6
+soj	Sophora japonica	pl-PL	takson	takson	active	v1.6
+sa	Sorbus aucuparia	pl-PL	takson	takson	active	v1.6
+sau	Sorbus aucuparia	pl-PL	takson	takson	active	v1.6
+soi	Sorbus intermedia	pl-PL	takson	takson	active	v1.6
+spv	Spiraea x vanhouttei	pl-PL	takson	takson	active	v1.6
+sya	Symphoricarpos albus	pl-PL	takson	takson	active	v1.6
+syo	Symphoricarpos orbiculatus	pl-PL	takson	takson	active	v1.6
+syv	Syringa vulgaris	pl-PL	takson	takson	active	v1.6
+tab	Taxus baccata	pl-PL	takson	takson	active	v1.6
+tb	Taxus baccata f. kolumnowa	pl-PL	takson	takson	active	v1.6
+tam	Taxus x media	pl-PL	takson	takson	active	v1.6
+txm	Taxus ×media	pl-PL	takson	takson	active	v1.6
+tho	Thuja occidentalis	pl-PL	takson	takson	active	v1.6
+thoa	Thuja occidentalis 'Aurescens'	pl-PL	takson	takson	active	v1.6
+thoc	Thuja occidentalis 'Columna'	pl-PL	takson	takson	active	v1.6
+thog	Thuja occidentalis 'Globosa'	pl-PL	takson	takson	active	v1.6
+thos	Thuja occidentalis 'Smaragd'	pl-PL	takson	takson	active	v1.6
+thp	Thuja plicata	pl-PL	takson	takson	active	v1.6
+ta	Tilia americana	pl-PL	takson	takson	active	v1.6
+tc	Tilia cordata	pl-PL	takson	takson	active	v1.6
+tcg	Tilia cordata 'Greenspire'	pl-PL	takson	takson	active	v1.6
+te	Tilia euchlora	pl-PL	takson	takson	active	v1.6
+tp	Tilia platyphyllos	pl-PL	takson	takson	active	v1.6
+tt	Tilia tomentosa	pl-PL	takson	takson	active	v1.6
+ttb	Tilia tomentosa 'Brabant'	pl-PL	takson	takson	active	v1.6
+ul	Ulmus laevis	pl-PL	takson	takson	active	v1.6
+um	Ulmus minor	pl-PL	takson	takson	active	v1.6
+viti	Vitis	pl-PL	takson	takson	active	v1.6
+vitir	Vitis riparia	pl-PL	takson	takson	active	v1.6
+zzw	Zarząd Zieleni Warszawy	pl-PL	dopina	fraza	active	v1.6
+br	baranie rogi	pl-PL	dopina	fraza	active	v1.6
+brl	bardzo rozległy	pl-PL	dopina	fraza	active	v1.6
+bw	bardzo wysokie	pl-PL	dopina	fraza	active	v1.6
+co	cokół ogrodzenia	pl-PL	dopina	fraza	active	v1.6
+czs	czyreń śliwowy	pl-PL	dopina	fraza	active	v1.6
+doue	do ewentualnego usunięcia	pl-PL	dopina	fraza	active	v1.6
+doze	do ewentualnego zachowania	pl-PL	dopina	fraza	active	v1.6
+dou	do usunięcia	pl-PL	dopina	fraza	active	v1.6
+doz	do zachowania	pl-PL	dopina	fraza	active	v1.6
+dkd	• drzewo o kruchym drewnie	pl-PL	otwiera	fraza	active	v1.6
+ds	drzewo sąsiednie	pl-PL	dopina	fraza	active	v1.6
+fi	fizjologiczny	pl-PL	dopina	fraza	active	v1.6
+fb	fundament budynku	pl-PL	dopina	fraza	active	v1.6
+fu	fundament urządzeń	pl-PL	dopina	fraza	active	v1.6
+iod	i odgięty do 15°N od wysokości 2m	pl-PL	dopina	fraza	active	v1.6
+iop	i odgięty do pionu od wysokości 2m	pl-PL	dopina	fraza	active	v1.6
+iood	i odgięty ostro do 15°N od wysokości 2m	pl-PL	dopina	fraza	active	v1.6
+kpw	• karpa po wyciętym drzewie	pl-PL	otwiera	fraza	active	v1.6
+ka	• korona asymetryczna	pl-PL	otwiera	fraza	active	v1.6
+kgl	• korona górą luźna	pl-PL	otwiera	fraza	active	v1.6
+kaz	• korona ażurowa	pl-PL	otwiera	fraza	active	v1.6
+kda	• korona dołem asymetryczna	pl-PL	otwiera	fraza	active	v1.6
+kdl	• korona dołem luźna	pl-PL	otwiera	fraza	active	v1.6
+kg	• korona gęsta	pl-PL	otwiera	fraza	active	v1.6
+kj	• korona jednostronna	pl-PL	otwiera	fraza	active	v1.6
+kml	• korona miejscami luźna,	pl-PL	otwiera	fraza	active	v1.6
+kn	• korona nieregularna	pl-PL	otwiera	fraza	active	v1.6
+kng	• korona nieregularna, • gęsta,	pl-PL	kilka_fraz	fraza	active	v1.6
+knl	• korona nieregularna, • luźna,	pl-PL	kilka_fraz	fraza	active	v1.6
+kow	• korona osadzona wysoko	pl-PL	otwiera	fraza	active	v1.6
+kr	• korona regularna	pl-PL	otwiera	fraza	active	v1.6
+krg	• korona regularna, • gęsta,	pl-PL	kilka_fraz	fraza	active	v1.6
+krl	• korona regularna, • luźna,	pl-PL	kilka_fraz	fraza	active	v1.6
+ksa	• korona silnie asymetryczna	pl-PL	otwiera	fraza	active	v1.6
+kk	• korona skondensowana	pl-PL	otwiera	fraza	active	v1.6
+ksp	• korona spłaszczona w osi N-S	pl-PL	otwiera	fraza	active	v1.6
+ks	• korona szczątkowa	pl-PL	otwiera	fraza	active	v1.6
+koz	• korą złuszczona na wysokości od 0.0 do 2.5m od strony N po stronie przeciwnej do pochylenia,	pl-PL	otwiera	fraza	active	v1.6
+li	liczny	pl-PL	dopina	fraza	active	v1.6
+lkro	luźne zakrzewienie z runem okrajowym	pl-PL	dopina	fraza	active	v1.6
+mb	materiały budowlane	pl-PL	dopina	fraza	active	v1.6
+mc	mur ceglany	pl-PL	dopina	fraza	active	v1.6
+m	• męski	pl-PL	otwiera	fraza	active	v1.6
+n	na pniu nr	pl-PL	dopina	fraza	active	v1.6
+zsr	• na pniu nr 1 założone śrubunki fi 14 (3szt),	pl-PL	otwiera	fraza	active	v1.6
+nw	na wysokości	pl-PL	dopina	fraza	active	v1.6
+nw	na wysokości 1m	pl-PL	dopina	fraza	active	v1.6
+na	nawierzchnię asfaltową	pl-PL	dopina	fraza	active	v1.6
+nb	nawierzchnię betonową	pl-PL	dopina	fraza	active	v1.6
+nt	nawierzchnię tłuczniową	pl-PL	dopina	fraza	active	v1.6
+nkb	nawierzchnię z kostki betonowej	pl-PL	dopina	fraza	active	v1.6
+npb	nawierzchnię z płyt betonowych	pl-PL	dopina	fraza	active	v1.6
+npba	nawierzchnię z płyt betonowych ażurowych	pl-PL	dopina	fraza	active	v1.6
+nz	nawierzchnię żwirową	pl-PL	dopina	fraza	active	v1.6
+nli	nieliczne	pl-PL	dopina	fraza	active	v1.6
+op	odpady pobudowlane	pl-PL	dopina	fraza	active	v1.6
+ops	oszacowane na podstawie średnicy	pl-PL	dopina	fraza	active	v1.6
+p	pień	pl-PL	dopina	fraza	active	v1.6
+odw	• pień oczyszczony z posuszu do wysokości	pl-PL	otwiera	fraza	active	v1.6
+plo	• pień łukowato odchylony do 15°W	pl-PL	otwiera	fraza	active	v1.6
+ple	pod linią energetyczną	pl-PL	dopina	fraza	active	v1.6
+pow	powierzchniowy	pl-PL	dopina	fraza	active	v1.6
+pgds	przygnieciony przez drzewo sąsiednie	pl-PL	dopina	fraza	active	v1.6
+pje	próchnieje	pl-PL	dopina	fraza	active	v1.6
+pna	płytkie nasypy	pl-PL	dopina	fraza	active	v1.6
+rnsw	• rośnie na stoku zbiornika wodnego 1m nad poziomem lustra wody	pl-PL	otwiera	fraza	active	v1.6
+si	silnie	pl-PL	dopina	fraza	active	v1.6
+siy	silny	pl-PL	dopina	fraza	active	v1.6
+smb	składowanie materiałów budowlanych	pl-PL	dopina	fraza	active	v1.6
+sb	słup betonowy	pl-PL	dopina	fraza	active	v1.6
+twm	tylko w miejscu obserwacji	pl-PL	dopina	fraza	active	v1.6
+tdg	typowe dla gatunku	pl-PL	dopina	fraza	active	v1.6
+u	ubytek	pl-PL	dopina	fraza	active	v1.6
+kz	w kolizji z	pl-PL	dopina	fraza	active	v1.6
+wmk	w miejscu kolizji	pl-PL	dopina	fraza	active	v1.6
+wo	w odziomku	pl-PL	dopina	fraza	active	v1.6
+wwa	wielopniowa	pl-PL	dopina	fraza	active	v1.6
+wma	• większość masy korony położona asymetrycznie	pl-PL	otwiera	fraza	active	v1.6
+wkl	wklęśnięcia	pl-PL	dopina	fraza	active	v1.6
+wzw	• wskazane założenie wiązań	pl-PL	otwiera	fraza	active	v1.6
+wyb	wybrzuszenia	pl-PL	dopina	fraza	active	v1.6
+mpd	z możliwymi płytkimi dziuplami	pl-PL	dopina	fraza	active	v1.6
+zmc	z murem ceglanym	pl-PL	dopina	fraza	active	v1.6
+zwz	z wyciekiem żywicy	pl-PL	dopina	fraza	active	v1.6
+zoro	zadrzewienie ozdobne z runem okrajowym	pl-PL	dopina	fraza	active	v1.6
+zsro	zadrzewienie spontaniczne z runem okrajowym	pl-PL	dopina	fraza	active	v1.6
+zp	zagęszczenie podłoża	pl-PL	dopina	fraza	active	v1.6
+zak	zakorek	pl-PL	dopina	fraza	active	v1.6
+zkro	zwarte zakrzewienie z runem okrajowym na obrzeżach	pl-PL	dopina	fraza	active	v1.6
+snp	średnica najgrubszego pedu 23cm,	pl-PL	dopina	fraza	active	v1.6
+zf	żywopłot formowany	pl-PL	dopina	fraza	active	v1.6
+wiw	wklęśnięcia i wybrzuszenia	pl-PL	dopina	fraza	active	v1.6
+as	• asymetryczna	pl-PL	otwiera	fraza	active	v1.6
+az	• ażurowa	pl-PL	otwiera	fraza	active	v1.6
+ba	bardzo	pl-PL	dopina	fraza	active	v1.6
+blu	• bardzo luźna	pl-PL	otwiera	fraza	active	v1.6
+dpnb	• bardzo silne deformacje pnia	pl-PL	otwiera	fraza	active	v1.6
+pgzpkg	• bardzo wysokie potencjalne zagrożenie złamaniem pnia, konarów i gałęzi	pl-PL	otwiera	fraza	active	v1.6
+pgza	• bardzo wysokie potencjalne zagrożenie złamaniem pnia, konarów i gałęzi	pl-PL	otwiera	fraza	active	v1.6
+blw	• budka lęgowa typu A na wysokości 4m	pl-PL	otwiera	fraza	active	v1.6
+blw	• budka lęgowa typu A na wysokości 5m	pl-PL	otwiera	fraza	active	v1.6
+bzp	• butelkowate zgrubienie pnia u podstawy	pl-PL	otwiera	fraza	active	v1.6
+cpp	• częściowo porośnięty Humulus lupulus	pl-PL	otwiera	fraza	active	v1.6
+cp	• część przewodników	pl-PL	otwiera	fraza	active	v1.6
+cpm	• część przewodników martwa	pl-PL	otwiera	fraza	active	v1.6
+cpz	• część przewodników zamiera	pl-PL	otwiera	fraza	active	v1.6
+cpzow	• część przewodników zamiera od wierzchołka	pl-PL	otwiera	fraza	active	v1.6
+dn	• deformacje nawierzchni w odległości do 5m w stronę	pl-PL	otwiera	fraza	active	v1.6
+dpn	• deformacje pnia	pl-PL	otwiera	fraza	active	v1.6
+dpnww	• deformacje pnia (wklęśnięcia i wybrzuszenia)	pl-PL	otwiera	fraza	active	v1.6
+dpnw	• deformacje pnia (wklęśnięcia)	pl-PL	otwiera	fraza	active	v1.6
+dpnzo	• deformacje pnia (zrakowacenia i odrosty)	pl-PL	otwiera	fraza	active	v1.6
+dpnz	• deformacje pnia (zrakowacenia)	pl-PL	otwiera	fraza	active	v1.6
+dpnu	• deformacje pnia przechodzące w ubytki powierzchniowe	pl-PL	otwiera	fraza	active	v1.6
+dpnp	• deformacje podłużne pnia	pl-PL	otwiera	fraza	active	v1.6
+dpnpp	• deformacje poprzeczne pnia	pl-PL	otwiera	fraza	active	v1.6
+dpw	• deformacje przewodnika	pl-PL	otwiera	fraza	active	v1.6
+dl	• dołem luźna	pl-PL	otwiera	fraza	active	v1.6
+dm	• drzewo martwe	pl-PL	otwiera	fraza	active	v1.6
+dmu	• drzewo martwe, wskazane usunięcie	pl-PL	otwiera	fraza	active	v1.6
+dni	• drzewo nie istnieje	pl-PL	otwiera	fraza	active	v1.6
+dkdb	• drzewo o bardzo kruchym drewnie	pl-PL	otwiera	fraza	active	v1.6
+do	• drzewo osłabione	pl-PL	otwiera	fraza	active	v1.6
+dppd	• drzewo poza pasem drogowym	pl-PL	otwiera	fraza	active	v1.6
+dsw	• drzewo stanowi wywrot w stronę W	pl-PL	otwiera	fraza	active	v1.6
+dsc	• drzewo szczególnie cenne,	pl-PL	otwiera	fraza	active	v1.6
+du	• drzewo usunięte z korzeniami	pl-PL	otwiera	fraza	active	v1.6
+dzf	• drzewo w złym stanie fitosanitarnym, • wskazane usunięcie	pl-PL	kilka_fraz	fraza	active	v1.6
+dw	• drzewo wycięte	pl-PL	otwiera	fraza	active	v1.6
+dzz	• drzewo zaczyna zamierać	pl-PL	otwiera	fraza	active	v1.6
+dz	• drzewo zamiera	pl-PL	otwiera	fraza	active	v1.6
+dzmf	• drzewo zrośnięte z dwóch osobnikow (męski i żeński)	pl-PL	otwiera	fraza	active	v1.6
+dzfm	• drzewo zrośnięte z dwóch osobnikow (żeński i męski)	pl-PL	otwiera	fraza	active	v1.6
+dlp	• drzewostan lokalnie przegęszczony,	pl-PL	otwiera	fraza	active	v1.6
+usp	• duże prawdopodobieństwo ubytku szczelinowego	pl-PL	otwiera	fraza	active	v1.6
+dpp	• dwustronne pęknięcie pnia na wysokości od 0.5 do 1.3m	pl-PL	otwiera	fraza	active	v1.6
+dnw	• dziupla na wysokości	pl-PL	otwiera	fraza	active	v1.6
+fk	• forma krzewiasta	pl-PL	otwiera	fraza	active	v1.6
+fn	• forma naturalna	pl-PL	otwiera	fraza	active	v1.6
+fnw	• forma naturalna wielopniowa	pl-PL	otwiera	fraza	active	v1.6
+fpin	• forma niskopienna,	pl-PL	otwiera	fraza	active	v1.6
+fod	• forma odroślowa	pl-PL	otwiera	fraza	active	v1.6
+fo	• forma odroślowa po wielokrotnym ogłowieniu,	pl-PL	otwiera	fraza	active	v1.6
+fpiw	• forma pienna wielopniowa,	pl-PL	otwiera	fraza	active	v1.6
+fpi	• forma pienna,	pl-PL	otwiera	fraza	active	v1.6
+fpw	• forma pienna,	pl-PL	otwiera	fraza	active	v1.6
+gww	• gniazdo wikłacza na wysokości 2.5m	pl-PL	otwiera	fraza	active	v1.6
+grw	• gniazdowate rozgałęzienie po ogłowieniu na wysokości 3m	pl-PL	otwiera	fraza	active	v1.6
+grp	• gniazdowate rozgałęzienie po ogłowieniu u podstawy	pl-PL	otwiera	fraza	active	v1.6
+gd	• grupy drzew	pl-PL	otwiera	fraza	active	v1.6
+gk	• grupy krzewów	pl-PL	otwiera	fraza	active	v1.6
+jpz	• jeden z przewodników złamany na wysokości 4m	pl-PL	otwiera	fraza	active	v1.6
+jps	• jeden z przewodników ścięty na wysokości 4m	pl-PL	otwiera	fraza	active	v1.6
+j	• jednostronna	pl-PL	otwiera	fraza	active	v1.6
+js	jednostronne	pl-PL	dopina	fraza	active	v1.6
+jpp	• jednostronne pęknięcie pnia na wysokości od 0.5 do 1.3m	pl-PL	otwiera	fraza	active	v1.6
+j10	• jemioła 1-10 osobników w koronie	pl-PL	otwiera	fraza	active	v1.6
+j20	• jemioła 10-20 osobników w koronie	pl-PL	otwiera	fraza	active	v1.6
+kmpn	• kolizje między pniami	pl-PL	otwiera	fraza	active	v1.6
+kmp	• kolizje między przewodnikami	pl-PL	otwiera	fraza	active	v1.6
+kw	• konar wygoniony na wysokości 5m w stronę	pl-PL	otwiera	fraza	active	v1.6
+k	• korona	pl-PL	otwiera	fraza	active	v1.6
+kdr	• korona do redukcji	pl-PL	otwiera	fraza	active	v1.6
+knw	• korona na wysokości	pl-PL	otwiera	fraza	active	v1.6
+kkzb	• korona w kolizji z budynkiem	pl-PL	otwiera	fraza	active	v1.6
+kkze	• korona w kolizji z elewacją	pl-PL	otwiera	fraza	active	v1.6
+kwo	• korona w odległości 4m od podstawy	pl-PL	otwiera	fraza	active	v1.6
+kwy	• korona wychylona do 10N, 8E, 6S, 3W,	pl-PL	otwiera	fraza	active	v1.6
+kwy	• korona wychylona do 5N, 5E, 5S, 5W,	pl-PL	otwiera	fraza	active	v1.6
+kde	• korona zdeformowana przez cięcia pod linią EN	pl-PL	otwiera	fraza	active	v1.6
+kz2c	• korona złożona z 2 części (3+6m)	pl-PL	otwiera	fraza	active	v1.6
+kl	• korona luźna	pl-PL	otwiera	fraza	active	v1.6
+ktoc	• koronę częściowo tworzą odrosty	pl-PL	otwiera	fraza	active	v1.6
+kto	• koronę tworzą odrosty	pl-PL	otwiera	fraza	active	v1.6
+ktow	• koronę tworzą wieloletnie odrosty	pl-PL	otwiera	fraza	active	v1.6
+kp	• korzenie powierzchniowe w promieniu 1.0m	pl-PL	otwiera	fraza	active	v1.6
+kp	• korzenie powierzchniowe w promieniu 1.0m na NW i W	pl-PL	otwiera	fraza	active	v1.6
+kd	• korzeń duszący od strony N	pl-PL	otwiera	fraza	active	v1.6
+luwd	• liczne drobne ubytki wgłębne po wypróchniałych gałęziach	pl-PL	otwiera	fraza	active	v1.6
+lpekd	• liczne nietypowe drobne i długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+lpek	• liczne nietypowe drobne pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+lpekz	• liczne nietypowe drobne pęknięcia z wyciekiem żywicy na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+lpekw	• liczne nietypowe drobne pęknięcia z wyciekiem żywicy na wysokości od 0.5 do 5m,	pl-PL	otwiera	fraza	active	v1.6
+lped	• liczne nietypowe długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+lon	• liczne odrosty u podstawy	pl-PL	otwiera	fraza	active	v1.6
+lor	• liczne ostre rozwidlenia z wadami budowy z zakorkiem na wysokości 0.3 do 2m	pl-PL	otwiera	fraza	active	v1.6
+log	• liczne owocniki grzybów	pl-PL	otwiera	fraza	active	v1.6
+lzow	• liczne pędy zamierają od wierzchołka	pl-PL	otwiera	fraza	active	v1.6
+lupe	• liczne ubytki powierzchniowe	pl-PL	otwiera	fraza	active	v1.6
+lup	• liczne ubytki powierzchniowe na wysokości od 0 do 1.5m, do 3cm szerokości	pl-PL	otwiera	fraza	active	v1.6
+lun	• liczne ubytki powierzchniowe u podstawy, łącznie 10 cm szerokości	pl-PL	otwiera	fraza	active	v1.6
+luwk	• liczne ubytki wgłębne po wypróchniałych gałęziach	pl-PL	otwiera	fraza	active	v1.6
+luk	• liczne ubytki po wyciętych konarach z wypróchnieniem	pl-PL	otwiera	fraza	active	v1.6
+lusg	• liczne ubytki po ściętych gałeziach	pl-PL	otwiera	fraza	active	v1.6
+lpg	• liczne ubytki po ściętych gałęziach, zarastajace	pl-PL	otwiera	fraza	active	v1.6
+lpgw	• liczne ubytki po ściętych gałęziach, zarastajace, z wypróchnieniem	pl-PL	otwiera	fraza	active	v1.6
+lupp	• liczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	otwiera	fraza	active	v1.6
+wlp	• liczne wysięki z pnia	pl-PL	otwiera	fraza	active	v1.6
+lsd	• liczne ślady rozkucia przez dzięcioły	pl-PL	otwiera	fraza	active	v1.6
+lsrd	• liczne ślady rozkucia przez dzięcioły na wysokości 5m	pl-PL	otwiera	fraza	active	v1.6
+lsb	• liczne ślady uszkodzeń przez bobry na wysokości od 0 do 1.0m	pl-PL	otwiera	fraza	active	v1.6
+lk	• liście karłowate	pl-PL	otwiera	fraza	active	v1.6
+lu	• luźna	pl-PL	otwiera	fraza	active	v1.6
+msn	• miejsce szczepienia u nasady	pl-PL	otwiera	fraza	active	v1.6
+msw	• miejsce szczepieńia na wysokości 1m	pl-PL	otwiera	fraza	active	v1.6
+mprz	• silnie ażurowa	pl-PL	otwiera	fraza	active	v1.6
+pms	• możliwa pozostałość miejsca szczepienia,	pl-PL	otwiera	fraza	active	v1.6
+mn	• możliwy nasyp w strefie korzeniowej od strony N, W, S,	pl-PL	otwiera	fraza	active	v1.6
+mdr	• młode drzewo	pl-PL	otwiera	fraza	active	v1.6
+mno	• młode nasadzenie, opalikowanie	pl-PL	otwiera	fraza	active	v1.6
+mnou	• młode nasadzenie, opalikowanie uszkodzone	pl-PL	otwiera	fraza	active	v1.6
+mln	• młode nasadzenie, opalikowanie, opaski luźne	pl-PL	otwiera	fraza	active	v1.6
+mnow	• młode nasadzenie, opalikowanie, opaski wrzynają się w pień	pl-PL	otwiera	fraza	active	v1.6
+mpz	• młode przyrosty zamierają	pl-PL	otwiera	fraza	active	v1.6
+nkt	• nabiegi korzeniowe typowe dla gatunku,	pl-PL	otwiera	fraza	active	v1.6
+nku	• nabiegi korzeniowe uszkodzone od strony	pl-PL	otwiera	fraza	active	v1.6
+np	• nasadzenia prywatne	pl-PL	otwiera	fraza	active	v1.6
+no	• naturalny odrost korzeniowy drzewa sąsiedniego,	pl-PL	otwiera	fraza	active	v1.6
+nss	• nie stanowi skupiska w myśl ustawy o ochronie przyrody,	pl-PL	otwiera	fraza	active	v1.6
+npekd	• nieliczne nietypowe drobne i długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+npek	• nieliczne nietypowe drobne pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+nped	• nieliczne nietypowe długie pęknięcia na wysokości od 0.1 do 2.5m,	pl-PL	otwiera	fraza	active	v1.6
+nzow	• nieliczne pędy zamierają od wierzchołka	pl-PL	otwiera	fraza	active	v1.6
+nupo	• nieliczne ubytki powierzchniowe po oczyszczeniu, do 3cm średnicy	pl-PL	otwiera	fraza	active	v1.6
+nupp	• nieliczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	otwiera	fraza	active	v1.6
+ng	• nieregularna, • gęsta	pl-PL	kilka_fraz	fraza	active	v1.6
+nl	• nieregularna, • luźna	pl-PL	kilka_fraz	fraza	active	v1.6
+nla	• nieregularna, • luźna, • ażurowa	pl-PL	kilka_fraz	fraza	active	v1.6
+nn	• nowe nasadzenia	pl-PL	otwiera	fraza	active	v1.6
+nnoz	• nowe nasadzenia, • opalikowanie zdemontowane	pl-PL	kilka_fraz	fraza	active	v1.6
+nno	• nowe nasadzenia, • opalikowanie, • opasek brak	pl-PL	kilka_fraz	fraza	active	v1.6
+otk	• obniżenie terenu wokół pnia na głębokość ok. 20cm,	pl-PL	otwiera	fraza	active	v1.6
+ooo	• obwody pni oszacowane na podstawie średnicy	pl-PL	otwiera	fraza	active	v1.6
+od	• odgięty do 15°N na wysokości 2m	pl-PL	otwiera	fraza	active	v1.6
+odp	• odgięty do pionu na wysokości 2m	pl-PL	otwiera	fraza	active	v1.6
+oup	• odrosty u podstawy	pl-PL	otwiera	fraza	active	v1.6
+ozp	• odrosty z pnia	pl-PL	otwiera	fraza	active	v1.6
+nko	• odsłonięte nabiegi korzeniowe,	pl-PL	otwiera	fraza	active	v1.6
+osk	• odsłonięty system korzeniowy	pl-PL	otwiera	fraza	active	v1.6
+okzb	• odziomek w kolizji z budynkiem	pl-PL	otwiera	fraza	active	v1.6
+okze	• odziomek w kolizji z elewacją	pl-PL	otwiera	fraza	active	v1.6
+oglw	• ogłowiony na wysokości 3m,	pl-PL	otwiera	fraza	active	v1.6
+ozd	• opaska z drutu stalowego na wysokości 3m,	pl-PL	otwiera	fraza	active	v1.6
+ozk	• opaska z kabla dwużyłowego na wysokości 3m,	pl-PL	otwiera	fraza	active	v1.6
+ozw	• opaska zaciskowa wrzyna się w pień	pl-PL	otwiera	fraza	active	v1.6
+owp	• opaska ze sznurka do bielizny wrośnięta w pień na wysokości 1.6m,	pl-PL	otwiera	fraza	active	v1.6
+ozss	• opaska ze sznurka do bielizny z linka stalową na wysokości 3m,	pl-PL	otwiera	fraza	active	v1.6
+ow	• osadzona wysoko	pl-PL	otwiera	fraza	active	v1.6
+opo	• osobnik po dawnym ogłowieniu	pl-PL	otwiera	fraza	active	v1.6
+opm	• ostatni pień martwy	pl-PL	otwiera	fraza	active	v1.6
+orw	• ostre rozwidlenie na wysokości 0.5m	pl-PL	otwiera	fraza	active	v1.6
+orw	• ostre rozwidlenie na wysokości 2.5m	pl-PL	otwiera	fraza	active	v1.6
+orww	• ostre rozwidlenie na wysokości 3m, • wady budowy w rozwidleniu (zakorek, wybrzuszenia),	pl-PL	kilka_fraz	fraza	active	v1.6
+orp	• ostre rozwidlenie u podstawy	pl-PL	otwiera	fraza	active	v1.6
+orws	• ostre rozwidlenie z silnymi wadami budowy (zakorek, wybrzuszenia, wklęśnięcia) na wysokości 3m,	pl-PL	otwiera	fraza	active	v1.6
+orw	• ostre rozwidlenie z wadami budowy na wysokości 0.5m	pl-PL	otwiera	fraza	active	v1.6
+ozb	• otoczenie zakryte przez odpady pobudowlane	pl-PL	otwiera	fraza	active	v1.6
+ogw	• owocniki grzybów na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	active	v1.6
+ogwp	• owocniki grzybów pasożytniczych na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	active	v1.6
+ogws	• owocniki grzybów saprotroficznych na wysokości od 0.5 do 3.0m	pl-PL	otwiera	fraza	active	v1.6
+ok	• owocowanie kompensacyjne	pl-PL	otwiera	fraza	active	v1.6
+pkzb	• pien w kolizji z budynkiem	pl-PL	otwiera	fraza	active	v1.6
+p	• pień	pl-PL	otwiera	fraza	active	v1.6
+pon	• pień odchylony do 15°N od wysokości 2m	pl-PL	otwiera	fraza	active	v1.6
+ppn	• pień pochylony 15°N	pl-PL	otwiera	fraza	active	v1.6
+ppno	• pień pochylony 15°N i odgięty W	pl-PL	otwiera	fraza	active	v1.6
+pps	• pień przerasta przez siatkę ogrodzeniową na wysokości od 0.2 do 2.0m	pl-PL	otwiera	fraza	active	v1.6
+pkze	• pień w kolizji z elewacją	pl-PL	otwiera	fraza	active	v1.6
+ppks	• pień w potencjalnej kolizji ze skrajnią drogową	pl-PL	otwiera	fraza	active	v1.6
+pwn	• pień wypróchniały u nasady,	pl-PL	otwiera	fraza	active	v1.6
+plw	• pień łukowato wygięty na wysokości 1m	pl-PL	otwiera	fraza	active	v1.6
+plp	• pień łukowato wygięty u podstawy w stronę	pl-PL	otwiera	fraza	active	v1.6
+ozzp	• pnie 2-5 stanowią odrosty z poziomego zakorzenionego pnia w stronę W w odległości do 1m	pl-PL	otwiera	fraza	active	v1.6
+ppne	• pnie pochylone 15-30°N	pl-PL	otwiera	fraza	active	v1.6
+ppse	• pnie przerastają przez siatkę ogrodzeniową na wysokości od 0.2 do 2.0m	pl-PL	otwiera	fraza	active	v1.6
+prs	• pnie rozchylają się 15°N+S	pl-PL	otwiera	fraza	active	v1.6
+ppr	• pnie rozchylone promieniscie pod kątem 15°	pl-PL	otwiera	fraza	active	v1.6
+prp	• pnie rozchylone promieniście	pl-PL	otwiera	fraza	active	v1.6
+prp	• pnie rozchylone promieniście pod kątem 15°	pl-PL	otwiera	fraza	active	v1.6
+pss	• pnie skręcone spiralnie	pl-PL	otwiera	fraza	active	v1.6
+pwop	• pnie wypróchniałe od podstawy	pl-PL	otwiera	fraza	active	v1.6
+plnn	• pnie łukowato wygięte u nasady	pl-PL	otwiera	fraza	active	v1.6
+pckd	• po cięciach korygujących w dolnej części korony	pl-PL	otwiera	fraza	active	v1.6
+pcs	• po cięciach sanitarnych	pl-PL	otwiera	fraza	active	v1.6
+kprc	• po częściowej redukcji	pl-PL	otwiera	fraza	active	v1.6
+pnr	• po niedawnej redukcji w górnej części korony	pl-PL	otwiera	fraza	active	v1.6
+kprg	• po redukcji od góry	pl-PL	otwiera	fraza	active	v1.6
+kprgl	• po redukcji od góry pod linią energetyczną	pl-PL	otwiera	fraza	active	v1.6
+kpr	• po redukcji w całej objętości	pl-PL	otwiera	fraza	active	v1.6
+kprs	• po silnej redukcji w całej objętości	pl-PL	otwiera	fraza	active	v1.6
+ppp	po stronie przeciwnej do pochylenia	pl-PL	dopina	fraza	active	v1.6
+pum	po uszkodzeniu mechanicznym	pl-PL	dopina	fraza	active	v1.6
+kpo	• po wielokrotnym ogłowieniu	pl-PL	otwiera	fraza	active	v1.6
+pwk	• po wyłamanym konarze	pl-PL	otwiera	fraza	active	v1.6
+pcd	• podejrzenie choroby drewna	pl-PL	otwiera	fraza	active	v1.6
+pcdc	• podejrzenie choroby drewna (czyreń sosnowy)	pl-PL	otwiera	fraza	active	v1.6
+pcdz	• podejrzenie choroby drewna w zaawansowanym stadium	pl-PL	otwiera	fraza	active	v1.6
+pcdw	• podejrzenie choroby drewna we wczesnym stadium	pl-PL	otwiera	fraza	active	v1.6
+puko	• podejrzenie ubytku kominowego	pl-PL	otwiera	fraza	active	v1.6
+pcdz	• podejrzenie zaawansowanej choroby drewna	pl-PL	otwiera	fraza	active	v1.6
+pczz	• podejrzenie zasiedlenia przez czyrenia sosnowego w zaawansowan stadium,	pl-PL	otwiera	fraza	active	v1.6
+pczw	• podejrzenie zasiedlenia przez czyrenia sosnowego we wczesnym stadium,	pl-PL	otwiera	fraza	active	v1.6
+pdw	• podkrzesany do wysokości	pl-PL	otwiera	fraza	active	v1.6
+pdws	• podkrzesany do wysokości 5m od strony ścieżki	pl-PL	otwiera	fraza	active	v1.6
+pdws	• podkrzesany do wysokości 5m od strony ścieżki rowerowej	pl-PL	otwiera	fraza	active	v1.6
+pw	• podlewany workiem	pl-PL	otwiera	fraza	active	v1.6
+pkzd	• podstawa w kolizji z drzewem sąsiednim	pl-PL	otwiera	fraza	active	v1.6
+pzz	• podstawa zasypana ziemią	pl-PL	otwiera	fraza	active	v1.6
+ppd	• podłużne dwustronne pęknięcie pnia na wysokości od 0.2 do 3m od strony S i N	pl-PL	otwiera	fraza	active	v1.6
+ppj	• podłużne jednostronne pęknięcie pnia na wysokości od 0.2 do 3m od strony S	pl-PL	otwiera	fraza	active	v1.6
+pln	• pomiar lokalizacji pnia od strony N	pl-PL	otwiera	fraza	active	v1.6
+pls	• pomiar lokalizacji pnia od strony S	pl-PL	otwiera	fraza	active	v1.6
+pnw	• pomiar obwodow pni na wysokości 0.5m	pl-PL	otwiera	fraza	active	v1.6
+pzpp	• pomiar obwodow pni łącznie z pędami pnącza	pl-PL	otwiera	fraza	active	v1.6
+pwr	• pomiar obwodów pni w promieniu 1.3m od punktu zakorzenienia	pl-PL	otwiera	fraza	active	v1.6
+por	• porośnięty	pl-PL	otwiera	fraza	active	v1.6
+pch	• porośnięty chmielem 50%	pl-PL	otwiera	fraza	active	v1.6
+ppcv	• porośnięty przez Clematis vitalba	pl-PL	otwiera	fraza	active	v1.6
+ppef	• porośnięty przez Euonymus fortunei	pl-PL	otwiera	fraza	active	v1.6
+pphh	• porośnięty przez Hedera helix	pl-PL	otwiera	fraza	active	v1.6
+pphl	• porośnięty przez Humulus lupulus	pl-PL	otwiera	fraza	active	v1.6
+pppi	• porośnięty przez Parthenocissus inserta	pl-PL	otwiera	fraza	active	v1.6
+ppi	• porośnięty przez Parthenocissus inserta w 50%	pl-PL	otwiera	fraza	active	v1.6
+pzp	• postawa zasypana przez	pl-PL	otwiera	fraza	active	v1.6
+pzz	• postawa zasypana ziemią z nasypu	pl-PL	otwiera	fraza	active	v1.6
+c50	• posusz drobny 50%	pl-PL	otwiera	fraza	active	v1.6
+c	• posusz drobny 5%	pl-PL	otwiera	fraza	active	v1.6
+c1	• posusz drobny <5%	pl-PL	otwiera	fraza	active	v1.6
+cs	• posusz drobny i średni 10%	pl-PL	otwiera	fraza	active	v1.6
+csg	• posusz drobny, średni, gruby 10%	pl-PL	otwiera	fraza	active	v1.6
+pdk	• posusz w dolnej części korony	pl-PL	otwiera	fraza	active	v1.6
+sg	• posusz średni i gruby 10%	pl-PL	otwiera	fraza	active	v1.6
+pgrz	• potencjalne zagrożenie rozłamaniem	pl-PL	otwiera	fraza	active	v1.6
+pzw	• potencjalne zagrożenie wywrotem	pl-PL	otwiera	fraza	active	v1.6
+pgw	• potencjalne zagrożenie wywrotem	pl-PL	otwiera	fraza	active	v1.6
+pgz	• potencjalne zagrożenie złamaniem	pl-PL	otwiera	fraza	active	v1.6
+pgzk	• potencjalne zagrożenie złamaniem konarów	pl-PL	otwiera	fraza	active	v1.6
+pgzp	• potencjalne zagrożenie złamaniem pnia	pl-PL	otwiera	fraza	active	v1.6
+pgzs	• potencjalne zagrożenie złamaniem posuszu	pl-PL	otwiera	fraza	active	v1.6
+puk	• potencjalny ubytek kieszeniowy w rozwidleniu	pl-PL	otwiera	fraza	active	v1.6
+puko	• potencjalny ubytek kominowy wewnątrz pnia	pl-PL	otwiera	fraza	active	v1.6
+pto	• poza terenem opracowania	pl-PL	otwiera	fraza	active	v1.6
+psp1b	• pozostałości ściętego przez bobry pnia o średnicy 5 cm	pl-PL	otwiera	fraza	active	v1.6
+gnw	• pozostałości gniazda na wysokości 5m	pl-PL	otwiera	fraza	active	v1.6
+pmp1	• pozostałości martwego pnia o średnicy	pl-PL	otwiera	fraza	active	v1.6
+pmp	• pozostałości martwych pni o średnicy	pl-PL	otwiera	fraza	active	v1.6
+swp	• pozostałości siatki metalowej wrośnięte w pień na wysokości od 0.0 do 1.5m	pl-PL	otwiera	fraza	active	v1.6
+pwp1	• pozostałości wypróchniałego pnia o średnicy 20 cm	pl-PL	otwiera	fraza	active	v1.6
+pwp	• pozostałości wypróchniałych pni o srednicach	pl-PL	otwiera	fraza	active	v1.6
+pwlp	• pozostałości wyłamanych pni o średnicy	pl-PL	otwiera	fraza	active	v1.6
+zrt	• pozostałości zmian rzędnych terenu w strefie korzeniowej (nasyp +0.3m)	pl-PL	otwiera	fraza	active	v1.6
+zrtn	• pozostałości zmian rzędnych terenu w strefie korzeniowej (nasyp +0.3m)	pl-PL	otwiera	fraza	active	v1.6
+zrtw	• pozostałości zmian rzędnych terenu w strefie korzeniowej (wykop -0.3m)	pl-PL	otwiera	fraza	active	v1.6
+pzgk	• pozostałości złamanych gałęzi i konarów na wysokości od 18m,	pl-PL	otwiera	fraza	active	v1.6
+pzk	• pozostałości złamanych konarów	pl-PL	otwiera	fraza	active	v1.6
+psp1	• pozostałości ściętego pnia o średnicy 5 cm	pl-PL	otwiera	fraza	active	v1.6
+psp	• pozostałości ściętych pni o średnicy	pl-PL	otwiera	fraza	active	v1.6
+pfw	• prowadzenie w formie wielopniowej	pl-PL	otwiera	fraza	active	v1.6
+pup	przechodzące w ubytki powierzchniowe	pl-PL	dopina	fraza	active	v1.6
+pusz	przechodzące w ubytki szczelinowe	pl-PL	dopina	fraza	active	v1.6
+pus	przechodzące w ubytki szczelinowe	pl-PL	dopina	fraza	active	v1.6
+puww	przechodzące w ubytki wgłębne	pl-PL	dopina	fraza	active	v1.6
+puw	przechodzące w ubytki wgłębne	pl-PL	dopina	fraza	active	v1.6
+pkp	• przecięte korzenie powierzchniowe w odległości 1m od pnia w stronę	pl-PL	otwiera	fraza	active	v1.6
+pks	• przecięte korzenie szkieletowe w odległości 0.5m od strony N	pl-PL	otwiera	fraza	active	v1.6
+pol	• przedwcześnie opadłe liście	pl-PL	otwiera	fraza	active	v1.6
+ppso	• przerasta przez siatkę ogrodzeniową,	pl-PL	otwiera	fraza	active	v1.6
+pm	• przewodnik martwy	pl-PL	otwiera	fraza	active	v1.6
+pu	• przewodnik uszkodzony	pl-PL	otwiera	fraza	active	v1.6
+pz	• przewodnik zdeformowany	pl-PL	otwiera	fraza	active	v1.6
+pk	• przyrosty karłowate	pl-PL	otwiera	fraza	active	v1.6
+psi	• przyrosty silne	pl-PL	otwiera	fraza	active	v1.6
+ps	• przyrosty słabe	pl-PL	otwiera	fraza	active	v1.6
+pwo	• próchnieje w odziomku	pl-PL	otwiera	fraza	active	v1.6
+rg	• regularna, • gęsta	pl-PL	kilka_fraz	fraza	active	v1.6
+rl	• regularna, • luźna	pl-PL	kilka_fraz	fraza	active	v1.6
+rla	• regularna, • luźna, • ażurowa	pl-PL	kilka_fraz	fraza	active	v1.6
+rbk	• resztki pobudowlane w zasięgu korony	pl-PL	otwiera	fraza	active	v1.6
+upwr	• rozległy ubytek powierzchniowy na wysokości od 0.1 do 2.5m, 10% obwodu pnia	pl-PL	otwiera	fraza	active	v1.6
+uwwr	• rozległy ubytek z wypróchnieniem na wysokości 1m,	pl-PL	otwiera	fraza	active	v1.6
+rnw	• rozłamany na wysokości 0.5m na 2 części,	pl-PL	otwiera	fraza	active	v1.6
+rnk	• rośnie na krawędzi niewielkiego wzniesienia	pl-PL	otwiera	fraza	active	v1.6
+rnkw	• rośnie na krawędzi stoku zbiornika wodnego	pl-PL	otwiera	fraza	active	v1.6
+rns	• rośnie na skarpie niewielkiego wzniesienia	pl-PL	otwiera	fraza	active	v1.6
+rnsr	• rośnie na skarpie rowu	pl-PL	otwiera	fraza	active	v1.6
+rnsz	• rośnie na szczycie niewielkiego wzniesienia	pl-PL	otwiera	fraza	active	v1.6
+pokk	• rośnie pod koronami drzew sąsiednich	pl-PL	otwiera	fraza	active	v1.6
+pok	• rośnie pod koroną drzewa sąsiedniego	pl-PL	otwiera	fraza	active	v1.6
+rup	• rośnie u podstawy niewielkiego wzniesienia	pl-PL	otwiera	fraza	active	v1.6
+zwc	• rośnie w częściowym zwarciu	pl-PL	otwiera	fraza	active	v1.6
+zw	• rośnie w zwarciu	pl-PL	otwiera	fraza	active	v1.6
+sam	• samosiew	pl-PL	otwiera	fraza	active	v1.6
+dpns	• silne deformacje pnia	pl-PL	otwiera	fraza	active	v1.6
+asi	• silnie asymetryczna	pl-PL	otwiera	fraza	active	v1.6
+ssz	• slad szczepienia na wysokości 1.8m	pl-PL	otwiera	fraza	active	v1.6
+szr	• slady złamania lub redukcji przewodników na wysokości 4m	pl-PL	otwiera	fraza	active	v1.6
+skb	• strefa korzeniowa bez ograniczeń	pl-PL	otwiera	fraza	active	v1.6
+sko	• strefa korzeniowa ograniczona	pl-PL	otwiera	fraza	active	v1.6
+sko1b	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez budynek	pl-PL	otwiera	fraza	active	v1.6
+sko2	• strefa korzeniowa ograniczona z 2 stron silnie w odległości 0.5m przez przedept i nawierzchnię	pl-PL	otwiera	fraza	active	v1.6
+skoz	• strefa korzeniowa ograniczona z 1 strony przez zagęszczenie podłoża	pl-PL	otwiera	fraza	active	v1.6
+sko1o	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez cokół ogrodzenia	pl-PL	otwiera	fraza	active	v1.6
+sko1d	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez drzewo sąsiednie	pl-PL	otwiera	fraza	active	v1.6
+sko1ns	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nasyp	pl-PL	otwiera	fraza	active	v1.6
+sko1na	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię asfaltową	pl-PL	otwiera	fraza	active	v1.6
+sko1n	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez nawierzchnię betonową	pl-PL	otwiera	fraza	active	v1.6
+sko1nkb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez kostkę betonową	pl-PL	otwiera	fraza	active	v1.6
+sko1p	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez przedept	pl-PL	otwiera	fraza	active	v1.6
+sko1sb	• strefa korzeniowa ograniczona z 1 strony silnie w odległości 0.5m przez słup betonowy	pl-PL	otwiera	fraza	active	v1.6
+sko3	• strefa korzeniowa ograniczona z 3 stron silnie w odległości 0.5m przez kostkę betonową	pl-PL	otwiera	fraza	active	v1.6
+sko4o	• strefa korzeniowa ograniczona z 4 stron przez odpady pobudowlane	pl-PL	otwiera	fraza	active	v1.6
+sko4	• strefa korzeniowa ograniczona z 4 stron przez zagęszczenie podłoża	pl-PL	otwiera	fraza	active	v1.6
+sko2z	• strefa korzeniowa ograniczona z dwóch stron przez zagęszczenie podłoża	pl-PL	otwiera	fraza	active	v1.6
+sko4pb	• strefa korzeniowa silnie ograniczona z 4 stron przez odpady pobudowlane,	pl-PL	otwiera	fraza	active	v1.6
+sykoc	• system korzeniowy częściowo odsłonięty	pl-PL	otwiera	fraza	active	v1.6
+syko	• system korzeniowy odsłonięty w 40% od strony W	pl-PL	otwiera	fraza	active	v1.6
+sykw	• system korzeniowy wyniesiony po stronie N	pl-PL	otwiera	fraza	active	v1.6
+sz	• szczątkowa	pl-PL	otwiera	fraza	active	v1.6
+twp	• teren wyniesiony po stronie przeciwnej do pochylenia	pl-PL	otwiera	fraza	active	v1.6
+two	• tworzona przez odrosty	pl-PL	otwiera	fraza	active	v1.6
+usg	• ubytek po ściętej gałęzi,na wysokości 2m, średnica 5cm, próchnieje	pl-PL	otwiera	fraza	active	v1.6
+upsp	• ubytek po ściętym pniu o średnicy 15cm na wysokości 1m	pl-PL	otwiera	fraza	active	v1.6
+up	• ubytek powierzchniowy	pl-PL	otwiera	fraza	active	v1.6
+upp	• ubytek powierzchniowy u podstawy	pl-PL	otwiera	fraza	active	v1.6
+upwc	• ubytek powierzchniowy na wysokości od 0.1 do 1.5m, 10cm szerokości	pl-PL	otwiera	fraza	active	v1.6
+upw	• ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 10% obwodu pnia	pl-PL	otwiera	fraza	active	v1.6
+uwwz	• ubytek wgłębny na wysokości od 0.1 do 0.6m, 5cm, zarastajacy	pl-PL	otwiera	fraza	active	v1.6
+uww	• ubytek wgłębny na wysokości od 0.5 do 0.8m, 10% obwodu pnia	pl-PL	otwiera	fraza	active	v1.6
+uwwk	• ubytek wgłębny na wysokości od 0.5 do 0.8m, 30% obwodu pnia, po wyłamanym konarze	pl-PL	otwiera	fraza	active	v1.6
+uwd	• ubytek wgłębny z deformacją pnia po kolizji z elementem betonowym na wysokości 1m,	pl-PL	otwiera	fraza	active	v1.6
+upuk	• ubytki powierzchniowe po usunięciu konarów	pl-PL	otwiera	fraza	active	v1.6
+upukw	• ubytki powierzchniowe po usunięciu konarów z początkiem wypróchnienia	pl-PL	otwiera	fraza	active	v1.6
+uwwy	• ubytki wgłębne z wypróchnieniem na wysokości od 0.5 do 0 6m, 10% obwodu pnia	pl-PL	otwiera	fraza	active	v1.6
+ukp	• uszkodzone korzenie powierzchniowe w odległości 1m od pnia w stronę	pl-PL	otwiera	fraza	active	v1.6
+ukp2	• uszkodzone korzenie powierzchniowe w odległości 2m od pnia	pl-PL	otwiera	fraza	active	v1.6
+umb	• uszkodzone mechanicznie przez bobry	pl-PL	otwiera	fraza	active	v1.6
+kzd	w kolizji z drzewem sąsiednim	pl-PL	dopina	fraza	active	v1.6
+kzb	w kolizji z fundamentami budynku	pl-PL	dopina	fraza	active	v1.6
+kzl	w kolizji z latarnią	pl-PL	dopina	fraza	active	v1.6
+kzle	w kolizji z linią energetyczną	pl-PL	dopina	fraza	active	v1.6
+kzlt	w kolizji z linią telefoniczną	pl-PL	dopina	fraza	active	v1.6
+kzdm	w kolizji z martwym przewodnikiem drzewa sąsiedniego	pl-PL	dopina	fraza	active	v1.6
+kznk	w kolizji z nawierzchnią z kostki betonowej	pl-PL	dopina	fraza	active	v1.6
+kzo	w kolizji z ogrodzeniem	pl-PL	dopina	fraza	active	v1.6
+kzp	w kolizji z przewodami	pl-PL	dopina	fraza	active	v1.6
+kzda	w kolizji ze dachem	pl-PL	dopina	fraza	active	v1.6
+kzop	w kolizji ze oprawą oświetleniową	pl-PL	dopina	fraza	active	v1.6
+kzs	w kolizji ze słupem	pl-PL	dopina	fraza	active	v1.6
+pkz	w potencjalnej kolizji z	pl-PL	dopina	fraza	active	v1.6
+kzdp	w potencjalnej kolizji z drzewem sąsiednim	pl-PL	dopina	fraza	active	v1.6
+kzlep	w potencjalnej kolizji z linią energetyczną	pl-PL	dopina	fraza	active	v1.6
+wbd	• wady budowy w rozwidleniu	pl-PL	otwiera	fraza	active	v1.6
+wfo	• wielopniowa forma odroślowa po ogłowieniu u podstawy	pl-PL	otwiera	fraza	active	v1.6
+wd	• wierzchołek zdeformowany	pl-PL	otwiera	fraza	active	v1.6
+wpzow	• większość przewodników zamiera od wierzchołka	pl-PL	otwiera	fraza	active	v1.6
+we	• wskazana ekspertyza	pl-PL	otwiera	fraza	active	v1.6
+wob	• wskazana obserwacja	pl-PL	otwiera	fraza	active	v1.6
+wrk	• wskazana redukcja korony	pl-PL	otwiera	fraza	active	v1.6
+wck	• wskazane cięcia korekcyjne	pl-PL	otwiera	fraza	active	v1.6
+wcku	• wskazane cięcia korekcyjne (usunięcie pnia nr. )	pl-PL	otwiera	fraza	active	v1.6
+wcr	• wskazane cięcia redukcyjne	pl-PL	otwiera	fraza	active	v1.6
+wog	• wskazane cięcia redukcyjne (ogłowienie) i prowadzenie w formie odroślowej	pl-PL	otwiera	fraza	active	v1.6
+wcs	• wskazane cięcia sanitarne	pl-PL	otwiera	fraza	active	v1.6
+wlrd	• wskazane lokalne rozgęszczenie drzewostanu	pl-PL	otwiera	fraza	active	v1.6
+woo	• wskazane odnowienie metodą odroślową	pl-PL	otwiera	fraza	active	v1.6
+wrd	• wskazane rozgęszczenie drzewostanu wokół korony,	pl-PL	otwiera	fraza	active	v1.6
+wcrs	• wskazane silne cięcia redukcyjne	pl-PL	otwiera	fraza	active	v1.6
+wu	• wskazane usunięcie	pl-PL	otwiera	fraza	active	v1.6
+wupr	• wskazane uwzględnienie przy przerzedzeniu drzewostanu	pl-PL	otwiera	fraza	active	v1.6
+wws	• wskazane wyznaczenie strefy bezpieczeństwa	pl-PL	otwiera	fraza	active	v1.6
+wwsb	• wskazane wyznaczenie strefy bezpieczeństwa	pl-PL	otwiera	fraza	active	v1.6
+wdm	• wskazany dalszy monitoring	pl-PL	otwiera	fraza	active	v1.6
+wm	• wskazany monitoring	pl-PL	otwiera	fraza	active	v1.6
+wnk	• wydatne nabiegi korzeniowe	pl-PL	otwiera	fraza	active	v1.6
+ws	• wysięk	pl-PL	otwiera	fraza	active	v1.6
+wzp	• wysięki z pnia	pl-PL	otwiera	fraza	active	v1.6
+wwo	• wzrost na wierzchołku osłabiony	pl-PL	otwiera	fraza	active	v1.6
+zdw	• zaburzona dominacja wierzchołkowa	pl-PL	otwiera	fraza	active	v1.6
+za	• zamiera	pl-PL	otwiera	fraza	active	v1.6
+zow	• zamiera od wierzchołka	pl-PL	otwiera	fraza	active	v1.6
+upwz	• zarastający ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 20%obwodu pnia	pl-PL	otwiera	fraza	active	v1.6
+upwzc	• zarastający ubytek powierzchniowy na wysokości od 0.2 do 0.5m, 20cm szerokości	pl-PL	otwiera	fraza	active	v1.6
+zgw	• zawieszona gałąź na wysokości 6m	pl-PL	otwiera	fraza	active	v1.6
+zs5	• założone sączki fi 5mm	pl-PL	otwiera	fraza	active	v1.6
+zwe	• założone wiązania elastyczne	pl-PL	otwiera	fraza	active	v1.6
+zws	• założone wiązania sztywne	pl-PL	otwiera	fraza	active	v1.6
+zfo	• zdeformowana forma odroślowa po wielokrotnym ogławianiu u podstawy	pl-PL	otwiera	fraza	active	v1.6
+zprc	• zdeformowana po częściowej redukcji	pl-PL	otwiera	fraza	active	v1.6
+zpo	• zdeformowana po ogłowieniu	pl-PL	otwiera	fraza	active	v1.6
+zpr	• zdeformowana po redukcji	pl-PL	otwiera	fraza	active	v1.6
+zsw	ze smolistym wysiękiem	pl-PL	dopina	fraza	active	v1.6
+znw	• złamany na wysokości	pl-PL	otwiera	fraza	active	v1.6
+z2c	• złożona z 2 części	pl-PL	otwiera	fraza	active	v1.6
+z3c	• złożona z 3 części	pl-PL	otwiera	fraza	active	v1.6
+z4c	• złożona z 4 części	pl-PL	otwiera	fraza	active	v1.6
+zzwc	• złożona z wielu części	pl-PL	otwiera	fraza	active	v1.6
+snw	• ścięty na wysokości 2m	pl-PL	otwiera	fraza	active	v1.6
+snw	• ścięty na wysokości 3m,	pl-PL	otwiera	fraza	active	v1.6
+spo	• ślady po ogłowieniu na wysokości płotu 2.2m	pl-PL	otwiera	fraza	active	v1.6
+szk	• ślady po złamanych konarach na wysokości 10m,	pl-PL	otwiera	fraza	active	v1.6
+srb	• ślady robót budowlanych w zasięgu strefy korzeniowej	pl-PL	otwiera	fraza	active	v1.6
+srz	• ślady robót ziemnych w strefie korzeniowej,	pl-PL	otwiera	fraza	active	v1.6
+srd	• ślady rozkucia przez dzięcioły na wysokości 5m	pl-PL	otwiera	fraza	active	v1.6
+z	• żeński	pl-PL	otwiera	fraza	active	v1.6
+znwb	z niewielkimi wadami budowy	pl-PL	dopina	fraza	active	v1.6
+zswb	z silnymi wadami budowy	pl-PL	dopina	fraza	active	v1.6
+zbswb	z bardzo silnymi wadami budowy	pl-PL	dopina	fraza	active	v1.6
+rwz	z zakorkiem	pl-PL	dopina	fraza	active	v1.6
+rwk	z kieszenią	pl-PL	dopina	fraza	active	v1.6
+rwp	z pęknięciem	pl-PL	dopina	fraza	active	v1.6
+rwr	z rozkładem	pl-PL	dopina	fraza	active	v1.6
+rww	z wyciekiem	pl-PL	dopina	fraza	active	v1.6
+wys	wysokie	pl-PL	dopina	fraza	active	v1.6
+popu	Populus	pl-PL	takson	takson	active	v1.6
+opmi	(opieńka miodowa)	pl-PL	dopina	fraza	active	v1.6
+zols	(żółciak siarkowy)	pl-PL	dopina	fraza	active	v1.6
+plzi	(płomiennica zimowa)	pl-PL	dopina	fraza	active	v1.6
+pds	• podstawa	pl-PL	otwiera	fraza	active	v1.6
+odz	• odziomek	pl-PL	otwiera	fraza	active	v1.6
+kon	• konar	pl-PL	otwiera	fraza	active	v1.6
+prz	• przewodnik	pl-PL	otwiera	fraza	active	v1.6
+kor	• korzenie	pl-PL	otwiera	fraza	active	v1.6
+sk	• strefa korzeniowa	pl-PL	otwiera	fraza	active	v1.6
+bcd	• bez cech diagnostycznych (strefa korzeniowa, pień, korona obejrzane)	pl-PL	otwiera	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+zso	z 1 strony w odległości 2m przez	pl-PL	dopina	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+kwp	• krzywizna wielostronna pnia	pl-PL	otwiera	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+wwst	we wczesnym stadium	pl-PL	dopina	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+wzst	w zaawansowanym stadium	pl-PL	dopina	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+idp	i deformacjami pnia	pl-PL	dopina	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+kig	konarów i gałęzi	pl-PL	dopina	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+usk	• uszkodzenia 5% systemu korzeniowego	pl-PL	otwiera	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+wcsm	• wskazane cięcia sanitarne, • wskazany monitoring	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+cswc	• posusz drobny i średni 10%, • wskazane cięcia sanitarne	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+zwp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+zwpp	• rośnie w zwarciu, • rośnie pod koroną drzewa sąsiedniego, • pień pochylony 15°N	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+pdwn	• podkrzesany do wysokości 3m, • nieliczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+pdwl	• podkrzesany do wysokości 3m, • liczne ubytki powierzchniowe po podkrzesaniu, do 8cm średnicy	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+dlpu	• drzewostan lokalnie przegęszczony, • wskazane usunięcie	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
+zwzc	z wyciekiem żywicy na wysokości od 0.1 do 2.5m, • podejrzenie choroby drewna (czyreń sosnowy)	pl-PL	kilka_fraz	fraza	active	dictionary_dopiski_czat4_v1_2.txt
